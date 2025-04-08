@@ -65,7 +65,7 @@ st.markdown(
 )
 
 if "scenarios" not in st.session_state:
-    st.session_state.scenarios = ["Scenario 1", "Scenario 2", "Scenario 3"]
+    st.session_state.scenarios = ["Scenario 1", "Scenario 2", "Scenario 3", "Scenario 4"]
 
 if "selected_scenario" not in st.session_state:
     st.session_state.selected_scenario = st.session_state.scenarios[0]
