@@ -1,2 +1,93 @@
-# project-echo
-HELLO WILL IS DEPLOYING THIS
+# Project Echo
+
+Project Echo is a conversational assistant powered by Streamlit and CrewAI.  
+It enables real-time interactions via a user-friendly interface.
+
+## 🚀 Getting Started
+
+Follow these steps to set up and run the project locally.
+
+### 1. Clone the Repository
+
+```bash
+git clone git@github.com:tpximpact/project-echo-ui.git
+cd project-echo-ui
+```
+
+### 2. Create a Virtual Environment
+
+It’s strongly recommended to use a virtual environment.
+
+```bash
+# Create virtual environment
+python -m venv venv
+
+# Activate virtual environment
+# On Windows
+venv\Scripts\activate
+
+# On macOS/Linux
+source venv/bin/activate
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the Streamlit App
+
+Use the following command to launch the app in your browser.
+
+```bash
+streamlit run Chatbot.py --server.runOnSave true
+```
+
+---
+
+## 🛠️ Requirements
+
+- Python 3.11
+- Streamlit
+- CrewAI
+
+---
+
+## Environment Variables
+
+Create a `.env` file in the root and add:
+
+```
+AZURE_API_KEY=your-azure-api-key
+AZURE_API_BASE=your-azure-api-base
+AZURE_API_VERSION=your-azure-api-version
+```
+
+You can use the file `.env.example`.
+
+---
+
+## Debug
+
+You can debug the application locally using the vscode. On the left side menu, click on `Run and Debug`, then create a new debug configuration (`launch.json`) with the following content:
+
+```
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python:Streamlit",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "streamlit",
+      "args": ["run", "Chatbot.py", "--server.runOnSave", "true"]
+    }
+  ]
+}
+
+```
+
+Now you can add breakpoints and debug the code.
+
+---
