@@ -136,3 +136,5 @@ frontend/cypress/snapshots/linux/1x
 **/.benchmarks/
 
 .env
+.vscode
+requirements-dev.txt
