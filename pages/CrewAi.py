@@ -1,3 +1,7 @@
+__import__('pysqlite3')
+import sys
+sys.modules['sqlite3'] = sys.modules.pop('pysqlite3')
+
 import os
 from typing import Any, Dict
 
@@ -20,6 +24,10 @@ class CustomHandler(BaseCallbackHandler):
     def __init__(self, agent_name: str):
         super().__init__()
         self.agent_name = agent_name
+
+    def __call__(self, *args, **kwargs):
+        # This makes the class instance callable
+        pass
 
     def on_chain_start(
         self,
@@ -45,6 +53,7 @@ class CustomHandler(BaseCallbackHandler):
             {'role': self.agent_name, 'content': outputs['output']}
         )
         st.chat_message(self.agent_name).write(outputs['output'])
+
 
 long_time_resident = Agent(
     role="Longtime resident of Smallfields in Tandridge. Your key concerns are likely to be fear of change and worries about plans that could reduce the value of your house, though you won't directly state you are concerned about house prices.",
