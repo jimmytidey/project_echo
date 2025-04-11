@@ -2,5 +2,4 @@ streamlit==1.44.1
 crewai==0.114.0
 langchain-core==0.3.51
 python-dotenv==1.1.0
-pysqlite3-binary==0.5.4
 crewai[tools]>=0.114.0,<1.0.0

@@ -1,0 +1,5 @@
+**Longtime Resident:**  
+"Well, to be honest, I’m quite worried about the Smallfields development. I’ve lived here for decades, and I love the peaceful, close-knit feel of the village. Adding more houses could change that. The roads are already busy, and we don’t have enough facilities like schools or doctors. I’m also concerned about losing our green spaces—they’re part of what makes Smallfields special. I understand the need for housing, but I hope the council considers how this will affect us. It’s a big change, and I’m not sure it’s the right one for our village."
+
+**Recent Arrival:**  
+"As a new resident with a young family, I have mixed feelings about the development. I get the need for more housing—affordable options are hard to find. But I’m worried about whether the village can handle more people. Amenities like play areas, schools, and doctors already feel stretched. If the development happens, it needs parks, better roads, and facilities for kids. I love the community feel here and don’t want it lost due to poor planning. I’m cautiously open to it, but only if it’s done thoughtfully."
