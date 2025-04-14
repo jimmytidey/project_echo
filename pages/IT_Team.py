@@ -15,6 +15,16 @@ markdown_files = [
     "final_responses.md",
 ]
 
+
+def parse_multiple_responses(content):
+    """
+    Parses content with *Name*\nMessage format into (name, message) pairs.
+    """
+    pattern = r"\*(.+?)\*\s*\n(.+?)(?=(\n\*|$))"
+    matches = re.findall(pattern, content, re.DOTALL)
+    return [(name.strip(), msg.strip()) for name, msg, _ in matches]
+
+
 load_dotenv()
 
 st.markdown(
@@ -68,7 +78,10 @@ if run_button:
                         file_path = os.path.join(folder, file_name)
                         with open(file_path, "r", encoding="utf-8") as file:
                             content = file.read()
-                            st.markdown(content)
+                            responses = parse_multiple_responses(content)
+                            for name, message in responses:
+                                with st.chat_message(name):
+                                    st.markdown(message)
 
                 except Exception as format_error:
                     st.warning(

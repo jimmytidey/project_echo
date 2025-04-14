@@ -109,9 +109,7 @@ class CrewAi:
 
     @task
     def feedback_response(self) -> Task:
-        return Task(
-            config=self.tasks_config["feedback_response"],
-        )
+        return Task(config=self.tasks_config["feedback_response"])
 
     @crew
     def crew(self) -> Crew:

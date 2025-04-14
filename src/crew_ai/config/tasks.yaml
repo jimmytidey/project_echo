@@ -6,6 +6,7 @@ gather_responses:
     Write it up the discussuion as a conversation between only residents.
     Write it like a converstaion, so the words are coming from that person.
     Summarise each persons answer into less tha 100 words.
+    Have only agent name in italics at top (don't include response in this line).
   agent: task_distributer
   output_file: output/inital_responses.md
 
@@ -17,6 +18,7 @@ application_expertise:
     The developers response to particpiants concerns based on evidence.
     Write it so the words are coming from the developer with title developers response.
     Summarise the answer into less tha 100 words.
+    Have only agent name in italics at top (don't include response in this line).
   agent: developer
   context:
     - gather_responses
@@ -31,6 +33,7 @@ policy_expertise:
     The planning policy advisors response to particpiants concerns against the local and national polcies.
     Write it so the words are coming from the planning policy advisor with title planning policy advisor response.
     Summarise the answer into less tha 100 words.
+    Have only agent name in italics at top (don't include response in this line).
   agent: planning_policy_advisor
   context:
     - gather_responses
@@ -43,6 +46,7 @@ feedback_response:
   expected_output: >
     The responses from the residents based on feedback from policy advsior and developer.
     Write so the words are coming from the residents.
+    Have only agent name in italics at top (don't include response in this line).
   agent: task_distributer
   context:
     - application_expertise
