@@ -12,20 +12,17 @@ load_dotenv()
 class CrewAi:
     """CrewAi crew"""
 
-    pdf_paths = [
-        "Green Belt Assessment Part 1 2015.pdf",
+    resident_paths = ["smallfield_development_summary.md"]
+    resident_ks = TextFileKnowledgeSource(file_paths=resident_paths)
+
+    policy_paths = [
         "Local Plan Policy 2017-2018.pdf",
         "NPPF_December_2024.pdf",
         "Tandridge Core Strategy.pdf",
-        "Tandridge Economic Needs Assessment Update 2017.pdf",
         "Tandridge local plan policies.pdf",
-        "Tandridge Retail Leisure Study Update 2018.pdf",
     ]
-    PDF_ks = PDFKnowledgeSource(file_paths=pdf_paths)
 
-    txt_paths = ["newspaper_article.txt"]
-
-    TXT_ks = TextFileKnowledgeSource(file_paths=txt_paths)
+    policy_ks = PDFKnowledgeSource(file_paths=policy_paths)
 
     developer_paths = [
         "planning_statment-developer_mitigations.md",
@@ -93,6 +90,7 @@ class CrewAi:
     def gather_responses(self) -> Task:
         return Task(
             config=self.tasks_config["gather_responses"],
+            knowledge_sources=[self.resident_ks],
         )
 
     @task
@@ -106,7 +104,7 @@ class CrewAi:
     def policy_expertise(self) -> Task:
         return Task(
             config=self.tasks_config["policy_expertise"],
-            knowledge_sources=[self.developer_ks],
+            knowledge_sources=[self.policy_ks],
         )
 
     @task
@@ -126,6 +124,5 @@ class CrewAi:
             tasks=self.tasks,  # Automatically created by the @task decorator
             process=Process.sequential,
             verbose=True,
-            knowledge_sources=[self.PDF_ks, self.TXT_ks],
             # process=Process.hierarchical, # In case you wanna use that instead https://docs.crewai.com/how-to/Hierarchical/
         )
