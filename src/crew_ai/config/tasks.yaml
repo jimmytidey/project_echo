@@ -1,54 +1,33 @@
 gather_responses:
   description: >
     Get all the residents to answer {question}.
-    Ensure there responses are in plain English.
+    Ensure there responses are in plain English, ensure each response is less than 100 words.
   expected_output: >
-    Write it up the discussuion as a conversation between only residents.
-    Write it like a converstaion, so the words are coming from that person.
-    Summarise each persons answer into less tha 100 words.
-    Have only agent name in italics at top (don't include response in this line).
+    Write it up like a response from each resident.
+    Write it so the words are coming from the residents with title of the agents name.
+    Keep answer to 150 words.
+    Have only agent name in italics at top followed by their response in the following line.
   agent: task_distributer
-  output_file: output/inital_responses.md
+  output_file: output/resident_responses.md
 
 application_expertise:
   description: >
-    Compare the responses from each resident against the evidence based assessments and the developer responses highlighted in developer mitigations document.
-    Ensure to highlight any contradictions against the evidence and keep repsonse clear and concise.
+    Answer {question} based on evidence based assessments and the developer responses highlighted in developer mitigations document.
   expected_output: >
-    The developers response to particpiants concerns based on evidence.
+    The developers response to the users question based on evidence.
     Write it so the words are coming from the developer with title developers response.
-    Summarise the answer into less tha 100 words.
-    Have only agent name in italics at top (don't include response in this line).
+    Keep answer to 150 words.
+    Have only agent name in italics at top (don't include response in this line)
   agent: developer
-  context:
-    - gather_responses
   output_file: output/developer_response.md
 
 policy_expertise:
   description: >
-    Compare the responses from each resident against the local and national polcies.
-    Ensure to highlight any contradictions in repsonses against the policy documents.
-    Keep response to 100 words.
+    Answer {question} against the local and national polcies.
   expected_output: >
-    The planning policy advisors response to particpiants concerns against the local and national polcies.
+    The planning policy advisors response to users question against the local and national polcies.
     Write it so the words are coming from the planning policy advisor with title planning policy advisor response.
-    Summarise the answer into less tha 100 words.
-    Have only agent name in italics at top (don't include response in this line).
+    Keep answer to 150 words.
+    Have only agent name in italics at top (don't include response in this line)
   agent: planning_policy_advisor
-  context:
-    - gather_responses
   output_file: output/advisor_response.md
-
-feedback_response:
-  description: >
-    Give each of the residents the opportunity to respond to the feedback provided. This is not essential.
-    Ensure each response is less than 100 words.
-  expected_output: >
-    The responses from the residents based on feedback from policy advsior and developer.
-    Write so the words are coming from the residents.
-    Have only agent name in italics at top (don't include response in this line).
-  agent: task_distributer
-  context:
-    - application_expertise
-    - policy_expertise
-  output_file: output/final_responses.md

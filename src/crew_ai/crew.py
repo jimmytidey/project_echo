@@ -107,10 +107,6 @@ class CrewAi:
             knowledge_sources=[self.policy_ks],
         )
 
-    @task
-    def feedback_response(self) -> Task:
-        return Task(config=self.tasks_config["feedback_response"])
-
     @crew
     def crew(self) -> Crew:
         """Creates the CrewAi crew"""
@@ -120,7 +116,6 @@ class CrewAi:
         return Crew(
             agents=self.agents,  # Automatically created by the @agent decorator
             tasks=self.tasks,  # Automatically created by the @task decorator
-            process=Process.sequential,
             verbose=True,
             # process=Process.hierarchical, # In case you wanna use that instead https://docs.crewai.com/how-to/Hierarchical/
         )

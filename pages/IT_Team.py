@@ -9,10 +9,9 @@ from src.crew_ai.crew import CrewAi
 
 folder = "output"
 markdown_files = [
-    "inital_responses.md",
+    "resident_responses.md",
     "developer_response.md",
     "advisor_response.md",
-    "final_responses.md",
 ]
 
 

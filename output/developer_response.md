@@ -1,3 +1,7 @@
-*Developer's Response:*  
+*Developer's Response*  
 
-We understand residents' concerns about the impact of the proposed development on Smallfields' character, traffic, and local services. Based on evidence, traffic assessments confirm that planned road improvements will mitigate congestion, particularly during peak times. Additionally, the development includes contributions to enhance local infrastructure, such as GP surgeries, schools, and recreational spaces, ensuring services meet increased demand. The design prioritizes maintaining the village's character by incorporating green spaces and community-focused planning. We value community input and are committed to preserving Smallfields' unique spirit while addressing housing needs.
+We understand the concerns regarding traffic and have conducted a comprehensive Transport Assessment as part of the planning process. The assessment indicates that while there will be an increase in vehicle movements, the impact on local traffic flow will be manageable with the proposed mitigation measures. These include junction improvements, enhanced pedestrian crossings, and traffic calming measures to ensure safety and efficiency.  
+
+Additionally, the development incorporates sustainable transport initiatives, such as improved cycling and walking routes, and contributions to local public transport services to reduce reliance on private vehicles. Parking provisions have been carefully planned to meet demand without exacerbating existing issues.  
+
+We are committed to working closely with the local council and residents to monitor traffic impacts post-development and implement further adjustments if necessary. Our goal is to ensure that the development integrates seamlessly into the community while maintaining the quality of life for all residents.
