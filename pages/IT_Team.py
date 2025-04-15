@@ -2,16 +2,34 @@ import json
 import streamlit as st
 import re
 import os
+import yaml
 
 from dotenv import load_dotenv
 
 from src.crew_ai.crew import CrewAi
 
+# def get_agent_data():
+#     agents_file_location = os.path.join('...', 'src', 'crew_ai', 'config', 'agents.yaml')
+#     with open(agents_file_location, 'r') as file:
+#         return yaml.safe_load(file)
+agents_file_location = os.path.join('src', 'crew_ai', 'config', 'agents.yaml')
+with open (agents_file_location, 'r') as file:
+    agent_file_data = yaml.safe_load(file)
+
+
 st.sidebar.title('Agents')
-enabled_responses = {
-    "resident_responses.md": st.sidebar.toggle("Resident's Response"),
-    "advisor_response.md": st.sidebar.toggle("Policy Advisor"),
-    "developer_response.md": st.sidebar.toggle("Planning Developer")}
+
+enabled_responses = {}
+for agent_name, data in agent_file_data.items():
+    role = data.get('role', agent_name)
+    enabled_responses[agent_name] = st.sidebar.toggle(role)
+
+
+markdown_files = [
+     "resident_responses.md",
+     "developer_response.md",
+     "advisor_response.md",
+ ]
 
 folder = "output"
 
@@ -73,15 +91,14 @@ if run_button:
 
                 try:
                     st.markdown("## Discussion")
-                    for agent_name, state in enabled_responses.items():
-                        if state:
-                            file_path = os.path.join(folder, agent_name)
-                            with open(file_path, "r", encoding="utf-8") as file:
-                                content = file.read()
-                                responses = parse_multiple_responses(content)
-                                for name, message in responses:
-                                    with st.chat_message(name):
-                                        st.markdown(message)
+                    for file_name in markdown_files:
+                         file_path = os.path.join(folder, file_name)
+                         with open(file_path, "r", encoding="utf-8") as file:
+                             content = file.read()
+                             responses = parse_multiple_responses(content)
+                             for name, message in responses:
+                                 with st.chat_message(name):
+                                     st.markdown(message)
 
                 except Exception as format_error:
                     st.warning(
