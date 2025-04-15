@@ -7,13 +7,13 @@ from dotenv import load_dotenv
 
 from src.crew_ai.crew import CrewAi
 
-folder = "output"
-markdown_files = [
-    "resident_responses.md",
-    "developer_response.md",
-    "advisor_response.md",
-]
+st.sidebar.title('Agents')
+enabled_responses = {
+    "resident_responses.md": st.sidebar.toggle("Resident's Response"),
+    "advisor_response.md": st.sidebar.toggle("Policy Advisor"),
+    "developer_response.md": st.sidebar.toggle("Planning Developer")}
 
+folder = "output"
 
 def parse_multiple_responses(content):
     """
@@ -73,14 +73,15 @@ if run_button:
 
                 try:
                     st.markdown("## Discussion")
-                    for file_name in markdown_files:
-                        file_path = os.path.join(folder, file_name)
-                        with open(file_path, "r", encoding="utf-8") as file:
-                            content = file.read()
-                            responses = parse_multiple_responses(content)
-                            for name, message in responses:
-                                with st.chat_message(name):
-                                    st.markdown(message)
+                    for agent_name, state in enabled_responses.items():
+                        if state:
+                            file_path = os.path.join(folder, agent_name)
+                            with open(file_path, "r", encoding="utf-8") as file:
+                                content = file.read()
+                                responses = parse_multiple_responses(content)
+                                for name, message in responses:
+                                    with st.chat_message(name):
+                                        st.markdown(message)
 
                 except Exception as format_error:
                     st.warning(
