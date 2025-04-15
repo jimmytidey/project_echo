@@ -1,27 +1,33 @@
-gather_requirements:
+gather_responses:
   description: >
-    Analyze the user's request to {objective} using {language}. Generate clear technical requirements.
+    Get all the residents to answer {question}.
+    Ensure there responses are in plain English, ensure each response is less than 100 words.
   expected_output: >
-    A list of technical requirements based on the user's input.
-  agent: business_analyst
+    Write it up like a response from each resident.
+    Write it so the words are coming from the residents with title of the agents name.
+    Keep answer to 150 words.
+    Have only agent name in italics at top followed by their response in the following line.
+  agent: task_distributer
+  output_file: output/resident_responses.md
 
-write_code:
+application_expertise:
   description: >
-    Develop the feature: {objective} using {language}, following the requirements.
+    Answer {question} based on evidence based assessments and the developer responses highlighted in developer mitigations document.
   expected_output: >
-    Working code with brief documentation.
+    The developers response to the users question based on evidence.
+    Write it so the words are coming from the developer with title developers response.
+    Keep answer to 150 words.
+    Have only agent name in italics at top (don't include response in this line)
   agent: developer
+  output_file: output/developer_response.md
 
-test_code:
+policy_expertise:
   description: >
-    Test the implementation of {objective} in {language} for functionality, bugs, and edge cases.
+    Answer {question} against the local and national polcies.
   expected_output: >
-    A QA report with test results and any identified issues.
-  agent: qa_engineer
-
-review_and_finalize:
-  description: >
-    Review the full process, check if the solution meets the original request, and prepare a summary for the user.
-  expected_output: >
-    Final project summary with status, highlights, and any pending risks.
-  agent: project_manager
+    The planning policy advisors response to users question against the local and national polcies.
+    Write it so the words are coming from the planning policy advisor with title planning policy advisor response.
+    Keep answer to 150 words.
+    Have only agent name in italics at top (don't include response in this line)
+  agent: planning_policy_advisor
+  output_file: output/advisor_response.md

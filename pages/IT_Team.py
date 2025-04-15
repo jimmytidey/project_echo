@@ -1,83 +1,92 @@
 import json
 import streamlit as st
 import re
+import os
 
 from dotenv import load_dotenv
 
 from src.crew_ai.crew import CrewAi
 
+st.sidebar.title('Agents')
+enabled_responses = {
+    "resident_responses.md": st.sidebar.toggle("Resident's Response"),
+    "advisor_response.md": st.sidebar.toggle("Policy Advisor"),
+    "developer_response.md": st.sidebar.toggle("Planning Developer")}
+
+folder = "output"
+
+def parse_multiple_responses(content):
+    """
+    Parses content with *Name*\nMessage format into (name, message) pairs.
+    """
+    pattern = r"\*(.+?)\*\s*\n(.+?)(?=(\n\*|$))"
+    matches = re.findall(pattern, content, re.DOTALL)
+    return [(name.strip(), msg.strip()) for name, msg, _ in matches]
+
 
 load_dotenv()
 
-st.markdown("<h2 style='text-align: center;'>Start Your Code</h2>", unsafe_allow_html=True)
+st.markdown(
+    "<h2 style='text-align: center;'>Start Your Discussion</h2>", unsafe_allow_html=True
+)
 
-if 'topic' not in st.session_state:
+if "topic" not in st.session_state:
     st.session_state.topic = ""
-    
-language = st.text_input(
-    "Programming Language",
-    placeholder="e.g., Python, JavaScript, Java",
-    help="Specify the programming language you want to use",
-    key="language"
+
+question = st.text_input(
+    "Question",
+    help="Specify the question you would like the group to discuss.",
+    key="question",
 )
 
-objective = st.text_input(
-    "What do you want to build?",
-    placeholder="e.g., hello world, sum of two numbers, etc.",
-    help="Specify the objective of your code",
-    key="objective"  
-)
-
-run_button = st.button("🚀 Start Project", type="primary", use_container_width=True)
+run_button = st.button("🚀 Start Discussion", type="primary", use_container_width=True)
 
 st.write("")
 
 results_container = st.container()
 
-if 'results' not in st.session_state:
+if "results" not in st.session_state:
     st.session_state.results = None
 
 if run_button:
-    if not language or not objective:
-        st.error("Please enter both the programming language and the objective.")
+    if not question:
+        st.error("Please enter the question you would like to ask.")
     else:
-        with st.status("🤖 working... This may take several minutes.", expanded=True) as status:
+        with st.status(
+            "🤖 working... This may take several minutes.", expanded=True
+        ) as status:
             try:
                 code_gen_crew = CrewAi().crew()
 
                 results = code_gen_crew.kickoff(
                     inputs={
-                        'language': language,
-                        'objective': objective
+                        "question": question,
                     }
-                )              
+                )
 
                 st.session_state.results = results
-                status.update(label="✅ Code generation completed!", state="complete", expanded=True)                
-               
-                try:                    
-                    if isinstance(results, str):
-                        try:
-                            results_dict = json.loads(results)
-                        except:
-                            results_dict = results
-                    else:
-                        results_dict = results
+                status.update(
+                    label="✅ Discussion completed!",
+                    state="complete",
+                    expanded=True,
+                )
 
-                    content = results_dict.raw
-                    tasks = results_dict.tasks_output
-                  
-                    st.markdown("## 🤖 Project Summary")
-                    st.markdown(content)                    
-                   
-                    for task in tasks:
-                        st.markdown(f"### {task.agent}")
-                        if task.raw:                              
-                            st.markdown(task.raw)                            
-                        else:
-                           st.write(task)
+                try:
+                    st.markdown("## Discussion")
+                    for agent_name, state in enabled_responses.items():
+                        if state:
+                            file_path = os.path.join(folder, agent_name)
+                            with open(file_path, "r", encoding="utf-8") as file:
+                                content = file.read()
+                                responses = parse_multiple_responses(content)
+                                for name, message in responses:
+                                    with st.chat_message(name):
+                                        st.markdown(message)
+
                 except Exception as format_error:
-                    st.warning(f"Couldn't parse results nicely. Showing raw output: {str(format_error)}")
+                    st.warning(
+                        f"Couldn't parse results nicely. Showing raw output: {str(format_error)}"
+                    )
                     st.write(results)
             except Exception as e:
                 status.update(label="❌ Error occurred", state="error")
