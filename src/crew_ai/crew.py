@@ -54,7 +54,7 @@ class CrewAi:
     @agent
     def resident_association_rep(self) -> Agent:
         return Agent(
-            config=self.agents_config["resident_association_rep"],
+            config=self.agents_config["Resident Association Member"],
             llm=self.llm,
             allow_delegation=True,
         )
@@ -62,14 +62,14 @@ class CrewAi:
     @agent
     def developer(self) -> Agent:
         return Agent(
-            config=self.agents_config["developer"],
+            config=self.agents_config["Developer"],
             llm=self.llm,
         )
 
     @agent
     def planning_policy_advisor(self) -> Agent:
         return Agent(
-            config=self.agents_config["planning_policy_advisor"],
+            config=self.agents_config["Planning Policy Advisor"],
             llm=self.llm,
         )
 

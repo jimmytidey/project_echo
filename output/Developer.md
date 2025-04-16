@@ -1,7 +1,9 @@
 *Developer's Response*  
 
-The proposed development in Smallfield has been designed with a strong focus on environmental sustainability and compliance with both the National Planning Policy Framework and local policies. An Environmental Impact Assessment (EIA) has been conducted, identifying key areas of concern and proposing mitigation measures. To address the loss of greenfield land, the development incorporates green infrastructure, including new public green spaces and sustainable drainage systems to manage flood risks.  
+We understand and respect the concerns raised by the Smallfield Resident Association regarding the proposed development. The project has been carefully designed to balance the need for affordable housing with the preservation of Smallfield’s rural character.  
 
-Wildlife protection is a priority, with ecological surveys completed to safeguard habitats and ensure biodiversity net gain. Measures include creating wildlife corridors and enhancing existing habitats. To minimize air and noise pollution, construction activities will adhere to strict environmental management plans, and renewable energy sources will be integrated into the development.  
+To address traffic concerns, a comprehensive transport assessment has been conducted, and mitigation measures, including road improvements and enhanced public transport links, are planned. Regarding healthcare and schools, we are working closely with local authorities to ensure adequate funding and capacity expansions to meet the needs of the growing population.  
 
-Finally, lighting will be designed to minimize light pollution, using downward-facing fixtures and timers to protect nocturnal wildlife. These measures ensure the development aligns with environmental and community values.
+Green spaces are integral to the development, with over 40% of the site dedicated to open areas, biodiversity enhancements, and recreational facilities. Environmental protections will be strictly enforced, with measures such as tree retention, habitat creation, and sustainable drainage systems.  
+
+We remain committed to ongoing engagement with residents to ensure the development aligns with Smallfield’s identity and community priorities.

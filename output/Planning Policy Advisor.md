@@ -1,5 +1,1 @@
-*Planning Policy Advisor Response*  
-
-The proposed development in Smallfield must be assessed against both the National Planning Policy Framework (NPPF) and the relevant Local Plan policies. The NPPF emphasizes sustainable development, requiring planning decisions to balance economic, social, and environmental objectives. Paragraph 174 of the NPPF highlights the need to protect and enhance valued landscapes, biodiversity, and green infrastructure. The loss of greenfield land and potential harm to wildlife habitats, as raised by the Resident Association, must be carefully considered under these principles.  
-
-Local Plan policies likely include provisions for biodiversity net gain, flood risk management, and maintaining the rural character of areas like Smallfield. The developer’s commitment to green infrastructure, wildlife corridors, and renewable energy aligns with these policies, but the effectiveness of these measures must be scrutinized. An Environmental Impact Assessment, as suggested, is essential to ensure compliance with both national and local policies and to address community concerns comprehensively.
+The development must balance housing needs with infrastructure and environmental protections, adhering to NPPF and Local Plan policies.
