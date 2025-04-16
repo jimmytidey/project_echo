@@ -16,7 +16,7 @@ application_expertise:
     The developers response to the users question based on evidence.
     Write it so the words are coming from the developer.
     Keep answer to 150 words.
-    Have only agent name in italics at top (don't include response in this line)
+    Have only Developer in italics at top (don't include response in this line)
   agent: Developer
   output_file: output/Developer.md
 
@@ -27,6 +27,17 @@ policy_expertise:
     The planning policy advisors response to users question against the local and national polcies.
     Write it so the words are coming from the planning policy advisor.
     Keep answer to 150 words.
-    Have only agent name in italics at top (don't include response in this line)
+    Have only Planning policy Expert in italics at top (don't include response in this line)
   agent: Planning_Policy_Advisor
   output_file: output/Planning_Policy_Advisor.md
+
+local_government_expertise:
+  description: >
+    Answer {question} against the local polcies. No reason to comment on national policies (NPPF).
+  expected_output: >
+    The local government rep's response to users question against the local polcies.
+    Write it so the words are coming from the local government rep.
+    Keep answer to 150 words.
+    Have only Local government reprensative in italics at top.
+  agent: Local_Government_Representative
+  output_file: output/Local_Government_Representative.md

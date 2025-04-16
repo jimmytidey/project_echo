@@ -72,6 +72,13 @@ class CrewAi:
             config=self.agents_config["Planning_Policy_Advisor"],
             llm=self.llm,
         )
+    
+    @agent
+    def Local_Government_Representative(self) -> Agent:
+        return Agent(
+            config=self.agents_config["Local_Government_Representative"],
+            llm=self.llm,
+        )
 
     # To learn more about structured task outputs,
     # task dependencies, and task callbacks, check out the documentation:
@@ -96,6 +103,13 @@ class CrewAi:
     def Planning_Policy_Advisor_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["policy_expertise"],
+            knowledge_sources=[self.policy_ks],
+        )
+    
+    @task
+    def Local_Government_Representative_Expertise(self) -> Task:
+        return Task(
+            config=self.tasks_config["local_government_expertise"],
             knowledge_sources=[self.policy_ks],
         )
 

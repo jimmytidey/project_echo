@@ -1,9 +1,7 @@
 *Developer*  
 
-Thank you for your thoughtful feedback and for acknowledging the need for development. We share your commitment to ensuring that growth is sustainable and respects Smallfield's unique character.  
+Thank you for sharing your concerns. We understand the importance of preserving Smallfield’s unique rural character while addressing the need for affordable housing and improved facilities. To mitigate traffic concerns, the development plan includes significant investment in local infrastructure, such as road upgrades and improved traffic management systems, to ensure smoother flow and reduced congestion.  
 
-Regarding housing density, our design incorporates a mix of housing types, including affordable homes, while preserving key green spaces and enhancing biodiversity through landscaping and ecological corridors. Infrastructure upgrades, including transport links and utilities, are integral to our plan and will be implemented in tandem with the development to avoid strain on existing systems.  
+Regarding green spaces, we’ve prioritized maintaining and enhancing these areas. The proposal includes the creation of new parks and the preservation of existing natural landscapes to ensure the village retains its charm and offers recreational spaces for all residents.  
 
-Community facilities are a priority. We are working closely with local authorities to ensure adequate provision for schools, healthcare, and other essential services, with phased expansions aligned to population growth.  
-
-We are committed to meaningful community consultation. Your input is invaluable, and we will continue to engage with residents to refine the proposals, ensuring they reflect local needs and aspirations. Sustainable, inclusive development remains our guiding principle.
+We’ve also engaged in consultations with the local community to ensure the development aligns with residents’ needs and values. Our goal is to create a balanced plan that benefits families, retirees, and all members of the community while respecting Smallfield’s heritage and character. Your feedback is invaluable in achieving this.
