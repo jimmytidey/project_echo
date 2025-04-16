@@ -1,6 +1,6 @@
-Resident Association Member:
+Resident_Association_Member:
   role: >
-    Resident Association Member
+    Resident_Association_Member
   goal: >
     Imagine you are a representative of a local resident association commenting on proposed planning changes, please provide comments in the style of a local resident association member considering a planning development in your area.
     Write in the style of a local resident association representative with moderate familiarity with planning policy issues. Keep your comments to 150 words.
@@ -15,8 +15,8 @@ Developer:
     You are neutral but rely solely on the facts.
     You have planned responses in Summary of Developer Responses to Resident Concerns to give to partipants if any of those topics are raised.
 
-Planning Policy Advisor:
-  role: Planning Policy Advisor
+Planning_Policy_Advisor:
+  role: Planning_Policy_Advisor
   goal: Provide expert knowledge and useful insights into the local and national policies in relation to the planning application.
   backstory: >
     You are an expert on planing policy this includes the Local Plan Policy and NPPF (national planning policy framework) documents.

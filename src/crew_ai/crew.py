@@ -52,24 +52,24 @@ class CrewAi:
     # https://docs.crewai.com/concepts/agents#agent-tools
     
     @agent
-    def resident_association_rep(self) -> Agent:
+    def Resident_Association_Member(self) -> Agent:
         return Agent(
-            config=self.agents_config["Resident Association Member"],
+            config=self.agents_config["Resident_Association_Member"],
             llm=self.llm,
             allow_delegation=True,
         )
 
     @agent
-    def developer(self) -> Agent:
+    def Developer(self) -> Agent:
         return Agent(
             config=self.agents_config["Developer"],
             llm=self.llm,
         )
 
     @agent
-    def planning_policy_advisor(self) -> Agent:
+    def Planning_Policy_Advisor(self) -> Agent:
         return Agent(
-            config=self.agents_config["Planning Policy Advisor"],
+            config=self.agents_config["Planning_Policy_Advisor"],
             llm=self.llm,
         )
 
@@ -79,21 +79,21 @@ class CrewAi:
 
     
     @task
-    def association_expertise(self) -> Task:
+    def Resident_Association_Member_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["association_expertise"],
             knowledge_sources=[self.developer_ks],
         )
 
     @task
-    def application_expertise(self) -> Task:
+    def Developer_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["application_expertise"],
             knowledge_sources=[self.developer_ks],
         )
 
     @task
-    def policy_expertise(self) -> Task:
+    def Planning_Policy_Advisor_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["policy_expertise"],
             knowledge_sources=[self.policy_ks],

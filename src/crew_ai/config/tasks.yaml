@@ -6,8 +6,8 @@ association_expertise:
     Write it so the words are coming from the resident association rep with title Resident Association Response.
     Keep answer to 150 words.
     Have only agent name in italics at top (don't include response in this line)
-  agent: resident_association_rep
-  output_file: output/Resident Association Member.md
+  agent: Resident_Association_Member
+  output_file: output/Resident_Association_Member.md
 
 application_expertise:
   description: >
@@ -17,7 +17,7 @@ application_expertise:
     Write it so the words are coming from the developer with title developers response.
     Keep answer to 150 words.
     Have only agent name in italics at top (don't include response in this line)
-  agent: developer
+  agent: Developer
   output_file: output/Developer.md
 
 policy_expertise:
@@ -28,5 +28,5 @@ policy_expertise:
     Write it so the words are coming from the planning policy advisor with title planning policy advisor response.
     Keep answer to 150 words.
     Have only agent name in italics at top (don't include response in this line)
-  agent: planning_policy_advisor
-  output_file: output/Planning Policy Advisor.md
+  agent: Planning_Policy_Advisor
+  output_file: output/Planning_Policy_Advisor.md

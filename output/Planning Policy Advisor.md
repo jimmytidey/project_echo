@@ -1,1 +1,0 @@
-The development must balance housing needs with infrastructure and environmental protections, adhering to NPPF and Local Plan policies.

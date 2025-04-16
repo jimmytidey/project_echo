@@ -7,6 +7,7 @@ import yaml
 from dotenv import load_dotenv
 
 from src.crew_ai.crew import CrewAi
+from crewai import Crew
 
 agents_file_location = os.path.join('src', 'crew_ai', 'config', 'agents.yaml')
 with open (agents_file_location, 'r') as file:
@@ -23,8 +24,8 @@ for agent_name, data in agent_file_data.items():
 
 markdown_files = [
      "Developer.md",
-     "Planning Policy Advisor.md",
-     "Resident Association Member.md",
+     "Planning_Policy_Advisor.md",
+     "Resident_Association_Member.md",
  ]
 
 folder = "output"
@@ -77,13 +78,20 @@ if run_button:
                     print('Incoming Name:', agent_name)
                     if state:
                         used_files.append(f"{agent_name}.md")
+                        used_agents.append(agent_name)
+                        used_tasks.append(f"{agent_name}_Expertise")
 
                 # markdown_files = [
                 #     "Developer.md",
-                #     "Planning Policy Advisor.md",
-                #     "Resident Association Member.md",
-                # ]
-                code_gen_crew = CrewAi().crew()
+                #     "Planning_Policy_Advisor.md",
+                #     "Resident_Association_Member.md",
+                # ])
+                code_gen_crew = CrewAi()
+                selected_agents = [getattr(code_gen_crew, name)() for name in used_agents]
+                print('Selected agents are:', selected_agents)
+                selected_tasks = [getattr(code_gen_crew, name)() for name in used_tasks]
+                print('Selected tasks are:', selected_tasks)
+                code_gen_crew = Crew(agents = selected_agents, tasks = selected_tasks, verbose = True)
 
                 results = code_gen_crew.kickoff(
                     inputs={
