@@ -50,21 +50,11 @@ class CrewAi:
 
     # If you would like to add tools to your agents, you can learn more about it here:
     # https://docs.crewai.com/concepts/agents#agent-tools
+    
     @agent
-    def long_time_resident(self) -> Agent:
-        return Agent(config=self.agents_config["long_time_resident"], llm=self.llm)
-
-    @agent
-    def young_family_resident(self) -> Agent:
+    def resident_association_rep(self) -> Agent:
         return Agent(
-            config=self.agents_config["young_family_resident"],
-            llm=self.llm,
-        )
-
-    @agent
-    def task_distributer(self) -> Agent:
-        return Agent(
-            config=self.agents_config["task_distributer"],
+            config=self.agents_config["resident_association_rep"],
             llm=self.llm,
             allow_delegation=True,
         )
@@ -86,11 +76,13 @@ class CrewAi:
     # To learn more about structured task outputs,
     # task dependencies, and task callbacks, check out the documentation:
     # https://docs.crewai.com/concepts/tasks#overview-of-a-task
+
+    
     @task
-    def gather_responses(self) -> Task:
+    def association_expertise(self) -> Task:
         return Task(
-            config=self.tasks_config["gather_responses"],
-            knowledge_sources=[self.resident_ks],
+            config=self.tasks_config["association_expertise"],
+            knowledge_sources=[self.developer_ks],
         )
 
     @task

@@ -1,0 +1,5 @@
+*Resident Association Response*
+
+The proposed planning development in Smallfield raises significant environmental concerns. Firstly, the potential loss of greenfield land could diminish our community’s green spaces, which are vital for recreation and flood prevention. Increased urban sprawl may also erode Smallfield’s rural character. Secondly, local wildlife habitats, including those of protected species, could be at risk, threatening biodiversity. An ecological survey is essential to assess this impact. Thirdly, increased traffic and construction activities may worsen air quality and noise pollution, affecting residents’ health and the environment. Additionally, light pollution from new developments could disrupt nocturnal wildlife. 
+
+We urge planners to prioritize sustainable practices, such as green infrastructure, biodiversity net gain, and renewable energy use. Compliance with the National Planning Policy Framework and local policies is crucial to safeguarding Smallfield’s environment. A detailed Environmental Impact Assessment is necessary to address these concerns and ensure the development aligns with our community’s values.

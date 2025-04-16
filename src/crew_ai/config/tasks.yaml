@@ -1,14 +1,13 @@
-gather_responses:
+association_expertise:
   description: >
-    Get all the residents to answer {question}.
-    Ensure there responses are in plain English, ensure each response is less than 100 words.
+    Answer {question} based on the concerns of a member of a local resident association.
   expected_output: >
-    Write it up like a response from each resident.
-    Write it so the words are coming from the residents with title of the agents name.
+    The association members response is based on the concerns of an ordinary person living in Smallfield.
+    Write it so the words are coming from the resident association rep with title Resident Association Response.
     Keep answer to 150 words.
-    Have only agent name in italics at top followed by their response in the following line.
-  agent: task_distributer
-  output_file: output/resident_responses.md
+    Have only agent name in italics at top (don't include response in this line)
+  agent: resident_association_rep
+  output_file: output/Resident Association Member.md
 
 application_expertise:
   description: >
@@ -19,7 +18,7 @@ application_expertise:
     Keep answer to 150 words.
     Have only agent name in italics at top (don't include response in this line)
   agent: developer
-  output_file: output/developer_response.md
+  output_file: output/Developer.md
 
 policy_expertise:
   description: >
@@ -30,4 +29,4 @@ policy_expertise:
     Keep answer to 150 words.
     Have only agent name in italics at top (don't include response in this line)
   agent: planning_policy_advisor
-  output_file: output/advisor_response.md
+  output_file: output/Planning Policy Advisor.md

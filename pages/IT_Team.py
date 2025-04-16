@@ -8,10 +8,6 @@ from dotenv import load_dotenv
 
 from src.crew_ai.crew import CrewAi
 
-# def get_agent_data():
-#     agents_file_location = os.path.join('...', 'src', 'crew_ai', 'config', 'agents.yaml')
-#     with open(agents_file_location, 'r') as file:
-#         return yaml.safe_load(file)
 agents_file_location = os.path.join('src', 'crew_ai', 'config', 'agents.yaml')
 with open (agents_file_location, 'r') as file:
     agent_file_data = yaml.safe_load(file)
@@ -26,9 +22,9 @@ for agent_name, data in agent_file_data.items():
 
 
 markdown_files = [
-     "resident_responses.md",
-     "developer_response.md",
-     "advisor_response.md",
+     "Developer.md",
+     "Planning Policy Advisor.md",
+     "Resident Association Member.md",
  ]
 
 folder = "output"
@@ -74,6 +70,19 @@ if run_button:
             "🤖 working... This may take several minutes.", expanded=True
         ) as status:
             try:
+                used_agents = []
+                used_tasks = []
+                used_files = []
+                for agent_name, state in enabled_responses.items():
+                    print('Incoming Name:', agent_name)
+                    if state:
+                        used_files.append(f"{agent_name}.md")
+
+                # markdown_files = [
+                #     "Developer.md",
+                #     "Planning Policy Advisor.md",
+                #     "Resident Association Member.md",
+                # ]
                 code_gen_crew = CrewAi().crew()
 
                 results = code_gen_crew.kickoff(
@@ -91,7 +100,7 @@ if run_button:
 
                 try:
                     st.markdown("## Discussion")
-                    for file_name in markdown_files:
+                    for file_name in used_files:
                          file_path = os.path.join(folder, file_name)
                          with open(file_path, "r", encoding="utf-8") as file:
                              content = file.read()
