@@ -1,6 +1,6 @@
 # Project Echo
 
-Project Echo is a conversational assistant powered by Streamlit and CrewAI.  
+Project Echo is a conversational assistant powered by Streamlit, CrewAI and AutoGen.  
 It enables real-time interactions via a user-friendly interface.
 
 ## 🚀 Getting Started
@@ -41,16 +41,17 @@ pip install -r requirements.txt
 Use the following command to launch the app in your browser.
 
 ```bash
-streamlit run Chatbot.py --server.runOnSave true
+streamlit run CrewAI.py --server.runOnSave true
 ```
 
 ---
 
 ## 🛠️ Requirements
 
-- Python 3.11
+- Python 3.12
 - Streamlit
 - CrewAI
+- AutoGen
 
 ---
 
@@ -62,6 +63,7 @@ Create a `.env` file in the root and add:
 AZURE_API_KEY=your-azure-api-key
 AZURE_API_BASE=your-azure-api-base
 AZURE_API_VERSION=your-azure-api-version
+AZURE_MODEL_NAME=your-azure-model-name
 ```
 
 You can use the file `.env.example`.
@@ -81,7 +83,7 @@ You can debug the application locally using the vscode. On the left side menu, c
       "type": "debugpy",
       "request": "launch",
       "module": "streamlit",
-      "args": ["run", "Chatbot.py", "--server.runOnSave", "true"]
+      "args": ["run", "CrewAI.py", "--server.runOnSave", "true"]
     }
   ]
 }

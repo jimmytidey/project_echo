@@ -1,11 +1,9 @@
 *Local Government Representative*  
 
-Thank you for raising these concerns. In line with the policies outlined in the Smallfield and Tandridge summary documents, we are committed to addressing the potential traffic impacts of the proposed 50 homes.  
+The concerns raised about traffic impacts from the proposed 50 new homes in Smallfield are valid and are being addressed in alignment with local policies outlined in the Tandridge Local Plan and Smallfield-specific planning guidance.  
 
-Policy DP5 of the Tandridge Local Plan emphasizes the need for developments to provide safe and efficient access while minimizing impacts on the existing transport network. To this end, we are working with the developer to ensure that adequate traffic calming measures, such as pedestrian crossings and improved road safety features, are incorporated. These measures will prioritize the safety of children, cyclists, and pedestrians.  
+Policy TLP18 of the Tandridge Local Plan emphasizes the need for developments to mitigate transport impacts and promote sustainable travel. In this case, the developer has submitted a Transport Assessment, which includes measures such as improved road layouts, enhanced pedestrian crossings, and traffic calming features to ensure safety for all road users, particularly children and cyclists.  
 
-Additionally, Policy DP7 highlights the importance of sustainable transport. We are exploring opportunities to enhance public transport services in Smallfield, including discussions with bus service providers to improve frequency and reliability.  
+Additionally, Policy TLP19 supports sustainable transport initiatives. The development incorporates pedestrian and cycle-friendly pathways and explores enhancements to public transport services, such as increased bus frequency, to reduce car dependency.  
 
-Regarding parking, the development will comply with Policy DP8, ensuring sufficient off-street parking spaces to prevent overflow into existing village areas.  
-
-We aim to balance growth with maintaining Smallfield’s character and livability.
+Parking provisions will comply with Policy TLP20, ensuring sufficient on-site parking to prevent overspill into existing village areas. These measures collectively aim to manage traffic impacts while maintaining Smallfield’s safety and character.

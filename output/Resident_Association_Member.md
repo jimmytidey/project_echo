@@ -1,7 +1,5 @@
 *Resident Association Representative*  
 
-We’re really concerned about the traffic situation with these 50 extra homes. Smallfield’s roads are already pretty busy, especially during school runs and rush hours. Adding more cars without proper planning could make things worse for everyone. Have you thought about how this will impact safety, especially for kids walking to school or people cycling?  
+We’re really concerned about the traffic impact of adding 50 more homes to Smallfield. The roads here are already busy, especially during school runs and rush hours, and parking can be a nightmare in the village centre. Adding more cars without proper planning will just make things worse. Have you thought about how this will affect safety for kids walking to school or people cycling?  
 
-We’d like to know if there are plans for better road infrastructure, like widening roads or adding more pedestrian crossings. What about public transport? If there were better bus services, maybe fewer people would rely on cars.  
-
-Also, parking is already a nightmare in some parts of the village. Are there enough parking spaces planned for these new homes? We’re not against development, but we need to make sure it doesn’t make life harder for the people already living here. Please let us know how you’re addressing these concerns.
+We’d like to know what’s being done to manage this. Are there plans for better road layouts, extra parking, or maybe traffic calming measures? What about public transport improvements to reduce car use? It feels like these things need sorting before any building starts. We’re not against new homes, but we need to make sure the village can cope with the extra traffic. Please don’t let this become a problem for everyone living here.

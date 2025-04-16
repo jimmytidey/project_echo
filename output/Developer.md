@@ -1,11 +1,9 @@
 *Developer*  
 
-We understand the concerns regarding traffic and have taken a comprehensive approach to address these issues. Based on our traffic impact assessment, we are implementing several measures to mitigate the effects of the additional 50 homes.  
+We understand the concerns regarding traffic and have conducted a comprehensive Transport Assessment as part of the planning application. This assessment evaluates the potential impact of the additional 50 homes and outlines mitigation measures to address these concerns.  
 
-Firstly, we are working with local authorities to improve road infrastructure where necessary. This includes the potential addition of pedestrian crossings and traffic calming measures to ensure safety for children, cyclists, and pedestrians.  
+Firstly, we are proposing improvements to road layouts, including enhanced junction designs and pedestrian crossings, to ensure safety for all road users, particularly children walking to school and cyclists. Traffic calming measures, such as speed bumps and signage, are also being considered to maintain safe vehicle speeds within the village.  
 
-Secondly, we are advocating for enhancements to public transport services in the area. Discussions are underway with transport providers to explore increasing the frequency and reliability of bus services, which could reduce car dependency.  
+To reduce reliance on cars, we are working with local authorities to explore enhancements to public transport services, including increased bus frequency and improved connectivity. Additionally, we are incorporating pedestrian and cycle-friendly pathways within the development to encourage sustainable travel.  
 
-Regarding parking, each new home will have adequate off-street parking spaces in line with local planning guidelines, minimizing the risk of overflow into existing village areas.  
-
-Our goal is to ensure that this development integrates seamlessly into the community without compromising its character or livability.
+Finally, parking provisions within the development will meet local standards to prevent overspill into existing village areas. These measures aim to ensure the village remains safe and functional.
