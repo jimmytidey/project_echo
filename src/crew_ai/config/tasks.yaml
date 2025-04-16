@@ -5,7 +5,7 @@ association_expertise:
     The association members response is based on the concerns of an ordinary person living in Smallfield.
     Write it so the words are coming from the resident association rep.
     Keep answer to 150 words.
-    Have only agent name in italics at top (don't include response in this line)
+    Have only Resident Association Representative in italics at top (don't include response in this line)
   agent: Resident_Association_Member
   output_file: output/Resident_Association_Member.md
 

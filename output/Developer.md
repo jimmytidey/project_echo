@@ -1,9 +1,7 @@
 *Developer*  
 
-We understand your concerns regarding traffic and have taken a proactive approach to address them. Based on evidence from our transport assessment, the development includes several measures to mitigate the impact of additional traffic from the 50 new homes.  
+Thank you for your question. Protecting and enhancing local wildlife is a key priority for this project. Based on our ecological assessments, we have identified existing habitats and species in the area and designed the development to minimize disruption. Key measures include retaining and enhancing natural features such as trees, hedgerows, and watercourses, which are vital for local biodiversity.  
 
-Firstly, we are funding improvements to local road infrastructure, including upgrades to key junctions to ease congestion during peak hours. Additionally, pedestrian safety is a priority, and we are incorporating new crossings and improved footpaths to ensure safe access for walkers.  
+We are also creating new habitats, including wildflower meadows, ponds, and wildlife corridors, to support species movement and breeding. These corridors are particularly important for animals like hedgehogs and amphibians. Additionally, we are incorporating native and pollinator-friendly plants to benefit bees, butterflies, and other insects.  
 
-For cyclists, we are introducing dedicated cycle lanes where feasible, promoting sustainable travel options. Public transport enhancements are also part of our plan, with discussions underway to improve bus frequency and routes serving the area.  
-
-To address parking concerns, the development includes sufficient on-site parking to prevent overflow onto surrounding streets. We remain committed to working with the council and residents to ensure Smallfield remains a safe and pleasant community.
+To address nocturnal wildlife, such as bats, we are implementing low-impact lighting strategies to reduce light pollution. A long-term ecological management plan will ensure these measures are maintained and monitored over time. We are committed to fostering a thriving environment for wildlife.

@@ -21,7 +21,7 @@ st.sidebar.markdown("Turn the agents on or off to see how responses change")
 enabled_responses = {}
 for agent_name, data in agent_file_data.items():
     role = data.get('role', agent_name)
-    enabled_responses[agent_name] = st.sidebar.toggle(role, value = True)
+    enabled_responses[agent_name] = st.sidebar.toggle(role.replace("_", " "), value = True)
 
 folder = "output"
 
