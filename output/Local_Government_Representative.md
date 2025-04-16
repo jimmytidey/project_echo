@@ -1,11 +1,7 @@
 *Local Government Representative*  
 
-Thank you for raising your concerns regarding the proposed planning changes in Smallfield. Local policies within the Tandridge District Council’s Local Plan emphasize the importance of balancing development needs with the preservation of rural character and green spaces, as outlined in the Smallfield-specific policies.  
+The council acknowledges the concerns raised regarding traffic impacts from the proposed 50 new homes in Smallfield. In line with Policy DP5 of the Tandridge Local Plan, which emphasizes the need to mitigate transport impacts and promote sustainable travel, the developer has been required to submit a comprehensive transport assessment. This assessment identifies measures to address potential congestion and safety issues.  
 
-Policy DP7 (General Policy for New Development) ensures that any new development respects the character and appearance of the area, including its rural setting. This policy would require developers to demonstrate how their proposals maintain Smallfield’s charm and avoid overdevelopment.  
+To align with Policy DP7, which prioritizes safe and accessible environments, the development will include upgrades to local road infrastructure, such as improved junctions and new pedestrian crossings. Additionally, Policy DP21 supports sustainable transport, and as such, the proposal incorporates enhanced cycle paths and discussions are ongoing to improve bus services in the area.  
 
-Policy DP5 (Infrastructure Delivery) addresses your concerns about traffic and infrastructure. It mandates that developments must provide or contribute to necessary infrastructure improvements, including roads, to mitigate any adverse impacts on the local community.  
-
-Additionally, Policy DP19 (Green Infrastructure) protects existing green spaces and promotes the creation of new ones, ensuring that Smallfield retains its valued natural environment.  
-
-Your feedback is crucial, and the council will continue to engage with residents to ensure these policies are upheld.
+Parking provisions will comply with Policy DP22, ensuring sufficient on-site parking to prevent overspill onto local streets. The council remains committed to engaging with residents to ensure these measures meet community needs while preserving Smallfield’s character.

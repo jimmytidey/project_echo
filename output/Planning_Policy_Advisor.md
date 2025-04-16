@@ -1,9 +1,7 @@
 *Planning Policy Expert*  
 
-The concerns raised by the Resident Association Member align with key considerations under both local and national planning policies. The National Planning Policy Framework (NPPF) emphasizes the need to balance sustainable development with the protection of local character and green spaces. Paragraph 8 of the NPPF highlights the importance of achieving economic, social, and environmental objectives in tandem, ensuring developments meet housing needs while preserving the environment and community identity.  
+The National Planning Policy Framework (NPPF) provides clear guidance on managing the transport impacts of new developments. Paragraph 110 of the NPPF emphasizes that developments should ensure safe and suitable access for all users and mitigate any significant impacts on the transport network. In this case, the developer’s transport assessment aligns with NPPF requirements by proposing measures such as junction upgrades, pedestrian crossings, and improved footpaths to address safety and congestion concerns.  
 
-Traffic and infrastructure concerns are addressed under Paragraph 104, which stresses the need for developments to promote sustainable transport and mitigate highway impacts. Local plans must align with this by ensuring infrastructure improvements accompany housing growth.  
+Paragraph 104 of the NPPF also highlights the importance of promoting sustainable transport. The inclusion of cycle lanes and enhancements to public transport services, such as increased bus frequency, supports this objective by encouraging alternatives to car use.  
 
-Regarding green spaces, Paragraph 174 of the NPPF underscores the importance of conserving and enhancing the natural environment, including valued landscapes and biodiversity. Local policies should reflect this by safeguarding Smallfield’s rural charm and green spaces.  
-
-Community engagement, as per Paragraph 16, is vital to ensure developments reflect local needs and aspirations.
+Finally, the NPPF (Paragraph 112) stresses the need for developments to provide adequate parking and prioritize pedestrian and cyclist needs. The developer’s commitment to sufficient on-site parking and active travel infrastructure reflects compliance with these principles. Resident engagement remains vital to ensure these measures meet local needs.

@@ -1,7 +1,9 @@
 *Developer*  
 
-Thank you for sharing your concerns. We understand the importance of preserving Smallfield’s unique rural character while addressing the need for affordable housing and improved facilities. To mitigate traffic concerns, the development plan includes significant investment in local infrastructure, such as road upgrades and improved traffic management systems, to ensure smoother flow and reduced congestion.  
+We understand your concerns regarding traffic and have taken a proactive approach to address them. Based on evidence from our transport assessment, the development includes several measures to mitigate the impact of additional traffic from the 50 new homes.  
 
-Regarding green spaces, we’ve prioritized maintaining and enhancing these areas. The proposal includes the creation of new parks and the preservation of existing natural landscapes to ensure the village retains its charm and offers recreational spaces for all residents.  
+Firstly, we are funding improvements to local road infrastructure, including upgrades to key junctions to ease congestion during peak hours. Additionally, pedestrian safety is a priority, and we are incorporating new crossings and improved footpaths to ensure safe access for walkers.  
 
-We’ve also engaged in consultations with the local community to ensure the development aligns with residents’ needs and values. Our goal is to create a balanced plan that benefits families, retirees, and all members of the community while respecting Smallfield’s heritage and character. Your feedback is invaluable in achieving this.
+For cyclists, we are introducing dedicated cycle lanes where feasible, promoting sustainable travel options. Public transport enhancements are also part of our plan, with discussions underway to improve bus frequency and routes serving the area.  
+
+To address parking concerns, the development includes sufficient on-site parking to prevent overflow onto surrounding streets. We remain committed to working with the council and residents to ensure Smallfield remains a safe and pleasant community.

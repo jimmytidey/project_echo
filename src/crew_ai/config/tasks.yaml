@@ -11,7 +11,7 @@ association_expertise:
 
 application_expertise:
   description: >
-    Answer {question} based on evidence based assessments and the developer responses highlighted in developer mitigations document.
+    Answer {question} based on evidence based assessments, these can be found in the developer summary documents.
   expected_output: >
     The developers response to the users question based on evidence.
     Write it so the words are coming from the developer.
@@ -22,9 +22,9 @@ application_expertise:
 
 policy_expertise:
   description: >
-    Answer {question} against the local and national polcies.
+    Answer {question} against the national polcies.
   expected_output: >
-    The planning policy advisors response to users question against the local and national polcies.
+    The planning policy advisors response to users question against the national polcies, these can be found in NPPF summary.
     Write it so the words are coming from the planning policy advisor.
     Keep answer to 150 words.
     Have only Planning policy Expert in italics at top (don't include response in this line)
@@ -33,7 +33,7 @@ policy_expertise:
 
 local_government_expertise:
   description: >
-    Answer {question} against the local polcies. No reason to comment on national policies (NPPF).
+    Answer {question} against the local polcies, these can be found in policy tandridge or smallfield summary documents. No reason to comment on national policies (NPPF).
   expected_output: >
     The local government rep's response to users question against the local polcies.
     Write it so the words are coming from the local government rep.

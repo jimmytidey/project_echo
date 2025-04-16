@@ -12,22 +12,33 @@ load_dotenv()
 class CrewAi:
     """CrewAi crew"""
 
-    resident_paths = ["smallfield_development_summary.md"]
+    resident_paths = ["participant_web_comments.md"]
     resident_ks = TextFileKnowledgeSource(file_paths=resident_paths)
 
     policy_paths = [
-        "Local Plan Policy 2017-2018.pdf",
-        "NPPF_December_2024.pdf",
-        "Tandridge Core Strategy.pdf",
-        "Tandridge local plan policies.pdf",
+        "policy_NPPF_summary.md",
     ]
 
-    policy_ks = PDFKnowledgeSource(file_paths=policy_paths)
+    policy_ks = TextFileKnowledgeSource(file_paths=policy_paths)
+
+    local_policy_paths = [
+        "policy_smallfield_neighbourhood_plan_summary.md",
+        "policy_tandridge_core_strategy_summary.md",
+        "policy_tandridge_green_belt_assessment_summary.md",
+        "policy_tandridge_HELAA_summary.md",
+        "policy_tandridge_local_plan_policies_summary.md",
+    ]
+
+    local_policy_ks = TextFileKnowledgeSource(file_paths=local_policy_paths)
 
     developer_paths = [
-        "planning_statment-developer_mitigations.md",
-        "landscape_and_visual_impact_assessment_by_location.md",
-        "transport_assessment_by_location.md",
+        "developer_affordable_housing_summary.md",
+        "developer_design_code_summary.md",
+        "developer_environment_assessment_summary.md",
+        "developer_landscape_visual_impact_statement_summary.md",
+        "developer_planning_statement_summary.md",
+        "developer_sustainability_statement_summary.md",
+        "developer_transport_assessment_summary.md",
     ]
 
     developer_ks = TextFileKnowledgeSource(file_paths=developer_paths)
@@ -50,7 +61,7 @@ class CrewAi:
 
     # If you would like to add tools to your agents, you can learn more about it here:
     # https://docs.crewai.com/concepts/agents#agent-tools
-    
+
     @agent
     def Resident_Association_Member(self) -> Agent:
         return Agent(
@@ -72,7 +83,7 @@ class CrewAi:
             config=self.agents_config["Planning_Policy_Advisor"],
             llm=self.llm,
         )
-    
+
     @agent
     def Local_Government_Representative(self) -> Agent:
         return Agent(
@@ -84,12 +95,11 @@ class CrewAi:
     # task dependencies, and task callbacks, check out the documentation:
     # https://docs.crewai.com/concepts/tasks#overview-of-a-task
 
-    
     @task
     def Resident_Association_Member_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["association_expertise"],
-            knowledge_sources=[self.developer_ks],
+            knowledge_sources=[self.resident_ks],
         )
 
     @task
@@ -105,12 +115,12 @@ class CrewAi:
             config=self.tasks_config["policy_expertise"],
             knowledge_sources=[self.policy_ks],
         )
-    
+
     @task
     def Local_Government_Representative_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["local_government_expertise"],
-            knowledge_sources=[self.policy_ks],
+            knowledge_sources=[self.local_policy_ks],
         )
 
     @crew
