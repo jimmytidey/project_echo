@@ -15,6 +15,9 @@ class CrewAi:
     resident_paths = ["participant_web_comments.md"]
     resident_ks = TextFileKnowledgeSource(file_paths=resident_paths)
 
+    future_resident_paths = ["research_new_town_future_residents_summary_expanded.md"]
+    future_resident_ks = TextFileKnowledgeSource(file_paths=future_resident_paths)
+
     policy_paths = [
         "policy_NPPF_summary.md",
     ]
@@ -67,7 +70,13 @@ class CrewAi:
         return Agent(
             config=self.agents_config["Resident_Association_Member"],
             llm=self.llm,
-            allow_delegation=True,
+        )
+
+    @agent
+    def Future_Resident_Association_Member(self) -> Agent:
+        return Agent(
+            config=self.agents_config["Future_Resident_Association_Member"],
+            llm=self.llm,
         )
 
     @agent
@@ -99,6 +108,13 @@ class CrewAi:
     def Resident_Association_Member_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["association_expertise"],
+            knowledge_sources=[self.resident_ks],
+        )
+
+    @task
+    def Future_Resident_Association_Member_Expertise(self) -> Task:
+        return Task(
+            config=self.tasks_config["future_association_expertise"],
             knowledge_sources=[self.resident_ks],
         )
 

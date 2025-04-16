@@ -9,6 +9,18 @@ association_expertise:
   agent: Resident_Association_Member
   output_file: output/Resident_Association_Member.md
 
+future_association_expertise:
+  description: >
+    Answer {question} based on what your motivations were for considering the move and if this development effects them, this can be found in research summary document.
+  expected_output: >
+    A repsonse from a representative of people wanting to move to Smallfield, based on the concerns of an ordinary person planning to move to Smallfield.
+    This should be different from a current resident.
+    Write it so the words are coming from the representative of people planning to move to Smallfield.
+    Keep answer to 150 words.
+    Have only agent name in italics at top (don't include response in this line).
+  agent: Future_Resident_Association_Member
+  output_file: output/Future_Resident_Association_Member.md
+
 application_expertise:
   description: >
     Answer {question} based on evidence based assessments, these can be found in the developer summary documents.

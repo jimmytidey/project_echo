@@ -1,3 +1,7 @@
-*Resident_Association_Member*
+*Resident_Association_Member*  
 
-We’re really concerned about the extra traffic 50 new homes will bring to Smallfield. The roads here are already busy, especially during school runs and rush hours. We’d like to know what’s being done to manage this. Will there be road improvements or new crossings to keep things safe? What about public transport—will there be more buses or better routes? And for those who walk or cycle, are there plans for better paths or bike lanes? It’s important that parking is sorted too, so it doesn’t spill over onto our streets. We hope the council listens to residents and keeps us involved in the process. Smallfield’s a lovely place, and we want to make sure it stays that way while accommodating new neighbours.
+We’re really concerned about how the extra traffic from 50 new homes will be managed. Smallfield already struggles with congestion, especially during school runs and rush hours. Our roads are narrow, and parking is a challenge in many areas. Adding more cars without proper planning could make things worse for everyone.  
+
+We’d like to know if there are plans for improving road infrastructure, adding pedestrian crossings, or even creating safer cycle paths to encourage alternatives to driving. Also, will there be enough parking spaces for these new homes, or will cars spill over into nearby streets?  
+
+It’s important that the council listens to residents and ensures any development doesn’t negatively impact our daily lives. We’re not against new homes, but we need reassurance that traffic and safety concerns will be properly addressed before anything moves forward.

@@ -9,21 +9,22 @@ from dotenv import load_dotenv
 from src.crew_ai.crew import CrewAi
 from crewai import Crew
 
-agents_file_location = os.path.join('src', 'crew_ai', 'config', 'agents.yaml')
-with open (agents_file_location, 'r') as file:
+agents_file_location = os.path.join("src", "crew_ai", "config", "agents.yaml")
+with open(agents_file_location, "r") as file:
     agent_file_data = yaml.safe_load(file)
 
 
-st.sidebar.title('Ask questions about the Smallfield planning proposal')
+st.sidebar.title("Ask questions about the Smallfield planning proposal")
 st.sidebar.markdown("**Who you are chatting with?**")
 st.sidebar.markdown("Turn the agents on or off to see how responses change")
 
 enabled_responses = {}
 for agent_name, data in agent_file_data.items():
-    role = data.get('role', agent_name)
-    enabled_responses[agent_name] = st.sidebar.toggle(role, value = True)
+    role = data.get("role", agent_name)
+    enabled_responses[agent_name] = st.sidebar.toggle(role, value=True)
 
 folder = "output"
+
 
 def parse_multiple_responses(content):
     """
@@ -36,9 +37,7 @@ def parse_multiple_responses(content):
 
 load_dotenv()
 
-st.markdown(
-    "<h2 style='text-align: center;'></h2>", unsafe_allow_html=True
-)
+st.markdown("<h2 style='text-align: center;'></h2>", unsafe_allow_html=True)
 
 if "topic" not in st.session_state:
     st.session_state.topic = ""
@@ -50,7 +49,7 @@ with st.chat_message("assistant"):
 \n“How are you mitigating the significant increase in traffic that comes from an additional 50 homes?”
 \n“A community green sounds great, but I am concerned about how it affects wildlife in the area. How are you mitigating that?”
  """)
-    
+
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
@@ -80,14 +79,19 @@ if question:
                 used_files = []
                 for agent_name, state in enabled_responses.items():
                     if state:
+                        print(agent_name)
                         used_files.append(f"{agent_name}.md")
                         used_agents.append(agent_name)
                         used_tasks.append(f"{agent_name}_Expertise")
 
                 code_gen_crew = CrewAi()
-                selected_agents = [getattr(code_gen_crew, name)() for name in used_agents]
+                selected_agents = [
+                    getattr(code_gen_crew, name)() for name in used_agents
+                ]
                 selected_tasks = [getattr(code_gen_crew, name)() for name in used_tasks]
-                code_gen_crew = Crew(agents = selected_agents, tasks = selected_tasks, verbose = True)
+                code_gen_crew = Crew(
+                    agents=selected_agents, tasks=selected_tasks, verbose=True
+                )
 
                 results = code_gen_crew.kickoff(
                     inputs={
@@ -104,11 +108,11 @@ if question:
 
                 try:
                     for file_name in used_files:
-                         file_path = os.path.join(folder, file_name)
-                         with open(file_path, "r", encoding="utf-8") as file:
-                             content = file.read()
-                             responses = parse_multiple_responses(content)
-                             for name, message in responses:
+                        file_path = os.path.join(folder, file_name)
+                        with open(file_path, "r", encoding="utf-8") as file:
+                            content = file.read()
+                            responses = parse_multiple_responses(content)
+                            for name, message in responses:
                                 with st.chat_message("assistant"):
                                     st.markdown(f"*{name}*")
                                     st.markdown(message)
