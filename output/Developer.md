@@ -1,9 +1,7 @@
-*Developer*  
+*Developer*
 
-We understand the concerns regarding traffic and have conducted a comprehensive Transport Assessment as part of the planning application. This assessment evaluates the potential impact of the additional 50 homes and outlines mitigation measures to address these concerns.  
+We understand the concerns regarding flooding in Smallfield and take them very seriously. Our development plan includes a comprehensive flood risk assessment conducted by independent experts. We are committed to implementing robust mitigation strategies to ensure that the development does not exacerbate flooding issues.
 
-Firstly, we are proposing improvements to road layouts, including enhanced junction designs and pedestrian crossings, to ensure safety for all road users, particularly children walking to school and cyclists. Traffic calming measures, such as speed bumps and signage, are also being considered to maintain safe vehicle speeds within the village.  
+Key measures include the installation of sustainable urban drainage systems (SUDS) designed to manage surface water runoff effectively. These systems will include permeable pavements, green roofs, and retention basins to enhance water infiltration and storage. Additionally, we will upgrade the local drainage infrastructure to handle increased runoff and reduce the strain on existing systems.
 
-To reduce reliance on cars, we are working with local authorities to explore enhancements to public transport services, including increased bus frequency and improved connectivity. Additionally, we are incorporating pedestrian and cycle-friendly pathways within the development to encourage sustainable travel.  
-
-Finally, parking provisions within the development will meet local standards to prevent overspill into existing village areas. These measures aim to ensure the village remains safe and functional.
+We are also committed to ongoing monitoring and maintenance of these systems to ensure their long-term effectiveness. Our goal is to create a development that not only meets housing needs but also enhances the resilience of the community against flooding. We will continue to engage with residents to address any further concerns.

@@ -12,38 +12,19 @@ load_dotenv()
 class CrewAi:
     """CrewAi crew"""
 
-    resident_paths = ["participant_web_comments.md"]
+    resident_paths = ["omniscient.md", "resident_tone_of_voice.md"]
     resident_ks = TextFileKnowledgeSource(file_paths=resident_paths)
 
-    future_resident_paths = ["research_new_town_future_residents_summary_expanded.md"]
+    future_resident_paths = ["future_residents_association_knowledge.md"]
     future_resident_ks = TextFileKnowledgeSource(file_paths=future_resident_paths)
 
-    policy_paths = [
-        "policy_NPPF_summary.md",
-    ]
-
+    policy_paths = ["omniscient.md"]
     policy_ks = TextFileKnowledgeSource(file_paths=policy_paths)
 
-    local_policy_paths = [
-        "policy_smallfield_neighbourhood_plan_summary.md",
-        "policy_tandridge_core_strategy_summary.md",
-        "policy_tandridge_green_belt_assessment_summary.md",
-        "policy_tandridge_HELAA_summary.md",
-        "policy_tandridge_local_plan_policies_summary.md",
-    ]
-
+    local_policy_paths = ['omniscient.md']
     local_policy_ks = TextFileKnowledgeSource(file_paths=local_policy_paths)
 
-    developer_paths = [
-        "developer_affordable_housing_summary.md",
-        "developer_design_code_summary.md",
-        "developer_environment_assessment_summary.md",
-        "developer_landscape_visual_impact_statement_summary.md",
-        "developer_planning_statement_summary.md",
-        "developer_sustainability_statement_summary.md",
-        "developer_transport_assessment_summary.md",
-    ]
-
+    developer_paths = ['omniscient.md']
     developer_ks = TextFileKnowledgeSource(file_paths=developer_paths)
 
     # Add explicit LLM configuration

@@ -1,7 +1,9 @@
-*Planning Policy Expert*  
+*Planning policy Expert*
 
-The National Planning Policy Framework (NPPF) provides clear guidance on addressing transport impacts from new developments. Paragraph 110 of the NPPF states that developments should ensure safe and suitable access for all users and mitigate any significant impacts on the transport network. Additionally, Paragraph 111 specifies that development proposals should only be refused on transport grounds if the residual cumulative impacts on the road network are severe.  
+Flooding is a critical concern that must be addressed comprehensively in any new development, especially in areas like Smallfield with a history of flood risk. Residents can influence the proposed development by actively participating in the planning process and advocating for stringent flood mitigation measures.
 
-In this case, the developer’s Transport Assessment aligns with NPPF requirements by identifying potential traffic impacts and proposing mitigation measures. These include improvements to road layouts, pedestrian crossings, and traffic calming measures, which address safety concerns for children and cyclists. Furthermore, the NPPF encourages sustainable transport (Paragraph 104), and the developer’s plans to enhance public transport and provide pedestrian and cycle-friendly pathways support this objective.  
+Firstly, residents should review the National Planning Policy Framework (NPPF) which emphasizes the need for developments to avoid increasing flood risk. Specifically, Paragraphs 155-165 of the NPPF outline the requirements for flood risk assessments and the implementation of sustainable drainage systems (SUDS).
 
-Finally, parking provisions meeting local standards align with Paragraph 107, ensuring adequate parking without overspill. These measures collectively address traffic concerns while adhering to national policy.
+Residents can submit formal objections or comments during the public consultation phase, highlighting the inadequacies in the Environmental Impact Assessment and demanding a more detailed flood risk assessment. They should advocate for the inclusion of robust SUDS, such as permeable pavements, green roofs, and retention basins, as well as upgrades to the local drainage infrastructure.
+
+Additionally, engaging with local planning authorities and attending planning meetings can ensure that residents' concerns are heard and addressed. By leveraging both national and local planning policies, residents can push for a development that prioritizes flood resilience and protects the community from future flooding events.

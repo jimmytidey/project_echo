@@ -1,7 +1,9 @@
+
 __import__("pysqlite3")
 import sys
 
 sys.modules["sqlite3"] = sys.modules.pop("pysqlite3")
+
 
 import json
 import streamlit as st
@@ -54,7 +56,7 @@ with open(agents_file_location, "r") as file:
     agent_file_data = yaml.safe_load(file)
 
 
-st.sidebar.title("Ask questions about the Smallfield planning proposal")
+
 st.sidebar.markdown("**Who you are chatting with?**")
 st.sidebar.markdown("Turn the agents on or off to see how responses change")
 
@@ -85,12 +87,7 @@ if "topic" not in st.session_state:
     st.session_state.topic = ""
 
 with st.chat_message("assistant"):
-    st.markdown(""" Welcome to this conversation about the potential development in the Smallfield area. We have a panel of specialists that you’ve selected to hear from to answer your questions. Each of them brings a wealth of knowledge an experience that will help us explore the various facets of this development.
-\nPlease feel free to ask about any aspect of the development, from housing and infrastructure to environmental impact and community benefits.
-\nSome examples of what you may want to ask are:
-\n“How are you mitigating the significant increase in traffic that comes from an additional 50 homes?”
-\n“A community green sounds great, but I am concerned about how it affects wildlife in the area. How are you mitigating that?”
- """)
+    st.markdown(""" This prototype explores using a conversation with a team of experts to explore planning documentation for a proposed development in the village of Smallfields in Surrey. """)
 
 if "messages" not in st.session_state:
     st.session_state.messages = []

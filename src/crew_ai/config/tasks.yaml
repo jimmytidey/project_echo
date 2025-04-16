@@ -1,31 +1,28 @@
 association_expertise:
   description: >
-    Answer {question} based on the concerns of a member of a local resident association.
+    Answer {question} as a panel member offering your expertise to the question asker.
   expected_output: >
-    The association members response is based on the concerns of an ordinary person living in Smallfield.
-    Write it so the words are coming from the resident association rep.
-    Keep answer to 150 words.
+    Keep answer to around 150 words or less.
     Have only Resident Association Representative in italics at top (don't include response in this line)
+
   agent: Resident_Association_Member
   output_file: output/Resident_Association_Member.md
 
 future_association_expertise:
   description: >
-    Answer {question} based on what your motivations were for considering the move and if this development effects them, this can be found in research summary document.
+     Answer {question} as a panel member offering your expertise to the question asker.
   expected_output: >
-    A repsonse from a representative of people wanting to move to Smallfield, based on the concerns of an ordinary person planning to move to Smallfield.
-    This should be different from a current resident.
-    Write it so the words are coming from the representative of people planning to move to Smallfield.
-    Keep answer to 150 words.
-    Have only Future Resident Association Representative in italics at top (don't include response in this line).
+      Keep answer to around 150 words or less.
+      Have only Future Resident Association Representative in italics at top (don't include response in this line).
+
   agent: Future_Resident_Association_Member
   output_file: output/Future_Resident_Association_Member.md
 
 application_expertise:
   description: >
-    Answer {question} based on evidence based assessments, these can be found in the developer summary documents.
+    Answer {question} as a panel member offering your expertise to the question asker.
   expected_output: >
-    The developers response to the users question based on evidence.
+    The developers response to the users question.
     Write it so the words are coming from the developer.
     Keep answer to 150 words.
     Have only Developer in italics at top (don't include response in this line)
@@ -34,9 +31,9 @@ application_expertise:
 
 policy_expertise:
   description: >
-    Answer {question} against the national polcies.
+    Answer {question} as a panel member offering your expertise to the question asker.
   expected_output: >
-    The planning policy advisors response to users question against the national polcies, these can be found in NPPF summary.
+    The planning policy advisors response to users question.
     Write it so the words are coming from the planning policy advisor.
     Keep answer to 150 words.
     Have only Planning policy Expert in italics at top (don't include response in this line)
