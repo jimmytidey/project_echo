@@ -1,30 +1,22 @@
 import json
-
 import streamlit as st
+import re
+import os
+import yaml
+
+from dotenv import load_dotenv
+
+from src.crew_ai.crew import CrewAi
+from crewai import Crew
 
 
-def stream_data(response):
-    for word in response.split():
-        yield word + ' '
-        # time.sleep(0.04)
-
-
-def generate_agent_responses(conversation):
-    responses = []
-    for message in conversation:
-        response_text = f"{message['role']}: {message['content']}"
-        responses.append({'role': 'assistant', 'content': response_text})
-
-    return responses
-
-
-st.set_page_config(layout='wide')
+st.set_page_config(layout="centered")
 
 st.logo(
-    'assets/echo_logo_light.png',
-    size='large',
+    "assets/echo_logo_light.png",
+    size="large",
     link=None,
-    icon_image='assets/logo.png',
+    icon_image="assets/logo.png",
 )
 
 st.markdown(
@@ -52,195 +44,122 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-data = {}
-with open('data.json') as json_data:
-    data = json.load(json_data)
-    json_data.close()
+agents_file_location = os.path.join("src", "crew_ai", "config", "agents.yaml")
+with open(agents_file_location, "r") as file:
+    agent_file_data = yaml.safe_load(file)
 
-if 'scenarios' not in st.session_state:
-    st.session_state.scenarios = data.get('scenarios', [])
 
-if 'selected_scenario' not in st.session_state:
-    st.session_state.selected_scenario = st.session_state.scenarios[0]
+st.sidebar.title("Ask questions about the Smallfield planning proposal")
+st.sidebar.markdown("**Who you are chatting with?**")
+st.sidebar.markdown("Turn the agents on or off to see how responses change")
 
-st.sidebar.title('Scenarios')
+enabled_responses = {}
+for agent_name, data in agent_file_data.items():
+    role = data.get("role", agent_name)
+    enabled_responses[agent_name] = st.sidebar.toggle(
+        role.replace("_", " "), value=True
+    )
 
-for i, scenario in enumerate(st.session_state.scenarios):
-    if isinstance(scenario, str):
-        scenario = {
-            'id': str(i),
-            'name': scenario,
-            'representatives': [],
-            'questions': [],
-            'result': [],
-        }
-        st.session_state.scenarios[i] = scenario
+folder = "output"
 
-    if st.sidebar.button(scenario['name'], use_container_width=True):
-        st.session_state.selected_scenario = scenario
-        st.rerun()
 
-if st.sidebar.button(
-    ':material/add_circle: New scenario', use_container_width=True
-):
-    new_scenario_name = f'Scenario {len(st.session_state.scenarios) + 1}'
-    new_scenario = {
-        'id': str(len(st.session_state.scenarios) + 1),
-        'name': new_scenario_name,
-        'representatives': [],
-        'questions': [],
-        'result': [],
-    }
-    st.session_state.scenarios.append(new_scenario)
-    st.session_state.selected_scenario = new_scenario
-    st.rerun()
+def parse_multiple_responses(content):
+    """
+    Parses content with *Name*\nMessage format into (name, message) pairs.
+    """
+    pattern = r"\*(.+?)\*\s*\n(.+?)(?=(\n\*|$))"
+    matches = re.findall(pattern, content, re.DOTALL)
+    return [(name.strip(), msg.strip()) for name, msg, _ in matches]
 
-st.title(st.session_state.selected_scenario['name'])
-tabs = st.tabs(['Scenario design', 'Results'])
 
-with tabs[0]:
-    col1, col2, col3 = st.columns([1.1, 1.1, 1])
+load_dotenv()
 
-    with col1:
-        st.subheader('Community representative')
-        st.caption(
-            'Describe the type of community member you would like to hear from'
-        )
+st.markdown("<h2 style='text-align: center;'></h2>", unsafe_allow_html=True)
 
-        if (
-            'representatives' not in st.session_state
-            or 'prev_scenario_id_rep' not in st.session_state
-            or st.session_state.prev_scenario_id_rep
-            != st.session_state.selected_scenario.get('id', '')
-        ):
-            st.session_state.representatives = []
-            st.session_state.prev_scenario_id_rep = (
-                st.session_state.selected_scenario.get('id', '')
-            )
+if "topic" not in st.session_state:
+    st.session_state.topic = ""
 
-            if st.session_state.selected_scenario.get('representatives'):
-                for rep in st.session_state.selected_scenario[
-                    'representatives'
-                ]:
-                    st.session_state.representatives.append(rep['backstory'])
+with st.chat_message("assistant"):
+    st.markdown(""" Welcome to this conversation about the potential development in the Smallfield area. We have a panel of specialists that you’ve selected to hear from to answer your questions. Each of them brings a wealth of knowledge an experience that will help us explore the various facets of this development.
+\nPlease feel free to ask about any aspect of the development, from housing and infrastructure to environmental impact and community benefits.
+\nSome examples of what you may want to ask are:
+\n“How are you mitigating the significant increase in traffic that comes from an additional 50 homes?”
+\n“A community green sounds great, but I am concerned about how it affects wildlife in the area. How are you mitigating that?”
+ """)
 
-            if not st.session_state.representatives:
-                st.session_state.representatives.append('')
+if "messages" not in st.session_state:
+    st.session_state.messages = []
 
-        for i, representative in enumerate(st.session_state.representatives):
-            st.session_state.representatives[i] = st.text_area(
-                f'Representative {i+1}', representative, key=f'rep_{i}'
-            )
+if question := st.chat_input("Type a new question..."):
+    # Show user message
+    with st.chat_message("user"):
+        st.markdown(question)
+    st.session_state.messages.append({"role": "user", "content": question})
 
-        if st.button(
-            ':material/add_circle: Add another representative',
-            use_container_width=True,
-        ):
-            st.session_state.representatives.append('')
+st.write("")
 
-            if 'representatives' not in st.session_state.selected_scenario:
-                st.session_state.selected_scenario['representatives'] = []
+results_container = st.container()
 
-            st.session_state.selected_scenario['representatives'] = [
-                {'backstory': rep} for rep in st.session_state.representatives
-            ]
+if "results" not in st.session_state:
+    st.session_state.results = None
 
-            st.rerun()
-
-    with col2:
-        st.subheader('Document selection')
-        st.caption(
-            'Select the documents you would like the scenario to take into account'
-        )
-
-        if 'uploaded_docs' not in st.session_state:
-            st.session_state.uploaded_docs = []
-
-        uploaded_files = st.file_uploader(
-            'Upload documents', accept_multiple_files=True
-        )
-
-    with col3:
-        st.subheader('Questions')
-        st.caption(
-            'Select the questions that you would like the scenario to ask'
-        )
-
-        if (
-            'questions' not in st.session_state
-            or 'prev_scenario_id' not in st.session_state
-            or st.session_state.prev_scenario_id
-            != st.session_state.selected_scenario.get('id', '')
-        ):
-            st.session_state.questions = []
-            st.session_state.prev_scenario_id = (
-                st.session_state.selected_scenario.get('id', '')
-            )
-
-            if st.session_state.selected_scenario.get('questions'):
-                for q in st.session_state.selected_scenario['questions']:
-                    st.session_state.questions.append(q['question'])
-
-            if not st.session_state.questions:
-                st.session_state.questions.append('')
-
-        for i, question in enumerate(st.session_state.questions):
-            st.session_state.questions[i] = st.text_area(
-                f'Question {i+1}', question, key=f'question_{i}'
-            )
-
-        if st.button(
-            ':material/add_circle: Add another question',
-            use_container_width=True,
-        ):
-            st.session_state.questions.append('')
-
-            if 'questions' not in st.session_state.selected_scenario:
-                st.session_state.selected_scenario['questions'] = []
-
-            st.session_state.selected_scenario['questions'] = [
-                {'question': q} for q in st.session_state.questions
-            ]
-            st.rerun()
-
-    st.markdown('---')
-    if st.button(
-        ':material/play_arrow: Run scenario',
-        type='primary',
-    ):
-        st.success('Scenario executed! (mock)')
-
-with tabs[1]:
-    current_scenario_id = st.session_state.selected_scenario.get('id', '')
-
-    if (
-        'result_scenario_id' not in st.session_state
-        or st.session_state.result_scenario_id != current_scenario_id
-    ):
-        st.session_state.result = []
-        st.session_state.results_generated = False
-        st.session_state.result_scenario_id = current_scenario_id
-
-    if not st.session_state.get('results_generated', False):
-        if st.session_state.selected_scenario.get('result'):
-            agent_responses = generate_agent_responses(
-                st.session_state.selected_scenario['result']
-            )
-
-            st.session_state.result = agent_responses
-            st.session_state.results_generated = True
-
-            for response in agent_responses:
-                with st.chat_message('assistant'):
-                    st.write_stream(stream_data(response['content']))
-        else:
-            st.session_state.result = []
-            st.session_state.results_generated = True
-            st.warning('No results available for this scenario yet.')
+if question:
+    if not question:
+        st.error("Please enter the question you would like to ask.")
     else:
-        if st.session_state.result:
-            for response in st.session_state.result:
-                with st.chat_message('assistant'):
-                    st.write(response['content'])
-        else:
-            st.warning('No results available for this scenario yet.')
+        with st.chat_message("assistant"):
+            st.markdown(""" Great question, here is how our experts would respond:""")
+        with st.status("Loading...", expanded=True) as status:
+            try:
+                used_agents = []
+                used_tasks = []
+                used_files = []
+                for agent_name, state in enabled_responses.items():
+                    if state:
+                        print(agent_name)
+                        used_files.append(f"{agent_name}.md")
+                        used_agents.append(agent_name)
+                        used_tasks.append(f"{agent_name}_Expertise")
+
+                code_gen_crew = CrewAi()
+                selected_agents = [
+                    getattr(code_gen_crew, name)() for name in used_agents
+                ]
+                selected_tasks = [getattr(code_gen_crew, name)() for name in used_tasks]
+                code_gen_crew = Crew(
+                    agents=selected_agents, tasks=selected_tasks, verbose=True
+                )
+
+                results = code_gen_crew.kickoff(
+                    inputs={
+                        "question": question,
+                    }
+                )
+
+                st.session_state.results = results
+                status.update(
+                    label="Responses generated",
+                    state="complete",
+                    expanded=True,
+                )
+
+                try:
+                    for file_name in used_files:
+                        file_path = os.path.join(folder, file_name)
+                        with open(file_path, "r", encoding="utf-8") as file:
+                            content = file.read()
+                            responses = parse_multiple_responses(content)
+                            for name, message in responses:
+                                with st.chat_message("assistant"):
+                                    st.markdown(f"*{name}*")
+                                    st.markdown(message)
+
+                except Exception as format_error:
+                    st.warning(
+                        f"Couldn't parse results nicely. Showing raw output: {str(format_error)}"
+                    )
+                    st.write(results)
+            except Exception as e:
+                status.update(label="❌ Error occurred", state="error")
+                st.error(f"An error occurred: {str(e)}")
+                st.stop()

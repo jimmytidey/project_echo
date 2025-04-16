@@ -1,7 +1,11 @@
 *Local Government Representative*  
 
-The concerns raised regarding traffic impacts from the proposed 50 new homes in Smallfield are valid and are addressed under local planning policies outlined in the Tandridge Local Plan and Smallfield-specific policies. Policy TLP18 of the Tandridge Local Plan emphasizes the need for developments to mitigate transport impacts and ensure safe and efficient movement for all road users. Similarly, the Smallfield Summary Document highlights the importance of maintaining village character while addressing infrastructure needs.  
+Thank you for raising these concerns. In line with the policies outlined in the Smallfield and Tandridge summary documents, we are committed to addressing the potential traffic impacts of the proposed 50 homes.  
 
-To mitigate the anticipated increase in traffic, the developer is required to provide a comprehensive Traffic Impact Assessment (TIA) as part of the planning application. This assessment identifies necessary improvements, such as upgrading key junctions, adding pedestrian crossings, and implementing traffic-calming measures to enhance safety, particularly for children and cyclists. Additionally, contributions toward public transport enhancements, including increased bus services, are being secured to promote sustainable travel options.  
+Policy DP5 of the Tandridge Local Plan emphasizes the need for developments to provide safe and efficient access while minimizing impacts on the existing transport network. To this end, we are working with the developer to ensure that adequate traffic calming measures, such as pedestrian crossings and improved road safety features, are incorporated. These measures will prioritize the safety of children, cyclists, and pedestrians.  
 
-These measures align with local policies to ensure the development integrates responsibly into Smallfield’s existing infrastructure, prioritizing safety and accessibility for all residents.
+Additionally, Policy DP7 highlights the importance of sustainable transport. We are exploring opportunities to enhance public transport services in Smallfield, including discussions with bus service providers to improve frequency and reliability.  
+
+Regarding parking, the development will comply with Policy DP8, ensuring sufficient off-street parking spaces to prevent overflow into existing village areas.  
+
+We aim to balance growth with maintaining Smallfield’s character and livability.

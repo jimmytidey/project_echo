@@ -1,7 +1,11 @@
 *Developer*  
 
-We understand the concerns regarding traffic and safety with the addition of 50 new homes in Smallfield. As part of the planning process, a comprehensive Traffic Impact Assessment (TIA) was conducted by independent experts. The findings indicate that while there will be an increase in traffic, the existing road network has the capacity to accommodate this growth with targeted improvements.  
+We understand the concerns regarding traffic and have taken a comprehensive approach to address these issues. Based on our traffic impact assessment, we are implementing several measures to mitigate the effects of the additional 50 homes.  
 
-To mitigate potential impacts, we are committed to implementing several measures. These include upgrading key junctions to improve traffic flow, adding pedestrian crossings to enhance safety, and working with local authorities to optimize traffic signal timings during peak hours. Additionally, we are contributing to funding for public transport enhancements, such as increased bus services, to encourage sustainable travel options.  
+Firstly, we are working with local authorities to improve road infrastructure where necessary. This includes the potential addition of pedestrian crossings and traffic calming measures to ensure safety for children, cyclists, and pedestrians.  
 
-We are also prioritizing safe routes for pedestrians and cyclists, particularly near schools, by incorporating dedicated pathways and traffic-calming measures. These steps aim to ensure the village remains safe and accessible for all residents.
+Secondly, we are advocating for enhancements to public transport services in the area. Discussions are underway with transport providers to explore increasing the frequency and reliability of bus services, which could reduce car dependency.  
+
+Regarding parking, each new home will have adequate off-street parking spaces in line with local planning guidelines, minimizing the risk of overflow into existing village areas.  
+
+Our goal is to ensure that this development integrates seamlessly into the community without compromising its character or livability.

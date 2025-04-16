@@ -1,5 +1,7 @@
 *Future Resident Association Representative*  
 
-We’re excited about the idea of moving to Smallfield, but the traffic situation is a big concern for us too. With 50 more homes, that’s potentially 100 extra cars on the roads, and we’ve heard it’s already pretty congested during peak times. For families like ours, safety is a top priority—how will kids get to school safely with more traffic? And for professionals commuting to work, will it mean longer travel times?  
+As someone considering moving to Smallfield, I’m really curious about how you’re planning to handle the extra traffic from these 50 new homes. One of the things that attracted me to the village was the idea of a peaceful, community-focused place to live. But if the roads get too congested, especially during busy times like school drop-offs or commuting hours, it could really change the feel of the area.  
 
-We’d really like to know if there are plans to improve the infrastructure before the homes are built. Things like better road layouts, more pedestrian crossings, or even public transport options could make a huge difference. We’re not against new homes—many of us are looking forward to joining the community—but we need reassurance that the village can handle the extra traffic without losing its charm or becoming unsafe. Please let us know what’s being done!
+Are there plans to improve the roads or add things like pedestrian crossings to keep it safe for kids and families? Also, better public transport options would be a huge plus—if buses were more frequent or reliable, it might mean fewer cars on the road.  
+
+Parking is another big concern. Will there be enough spaces for the new homes? It’s important to make sure the village stays livable for everyone, both current and future residents. Would love to hear more!
