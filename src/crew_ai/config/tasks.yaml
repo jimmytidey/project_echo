@@ -3,7 +3,7 @@ association_expertise:
     Answer {question} based on the concerns of a member of a local resident association.
   expected_output: >
     The association members response is based on the concerns of an ordinary person living in Smallfield.
-    Write it so the words are coming from the resident association rep with title Resident Association Response.
+    Write it so the words are coming from the resident association rep.
     Keep answer to 150 words.
     Have only agent name in italics at top (don't include response in this line)
   agent: Resident_Association_Member
@@ -14,7 +14,7 @@ application_expertise:
     Answer {question} based on evidence based assessments and the developer responses highlighted in developer mitigations document.
   expected_output: >
     The developers response to the users question based on evidence.
-    Write it so the words are coming from the developer with title developers response.
+    Write it so the words are coming from the developer.
     Keep answer to 150 words.
     Have only agent name in italics at top (don't include response in this line)
   agent: Developer
@@ -25,7 +25,7 @@ policy_expertise:
     Answer {question} against the local and national polcies.
   expected_output: >
     The planning policy advisors response to users question against the local and national polcies.
-    Write it so the words are coming from the planning policy advisor with title planning policy advisor response.
+    Write it so the words are coming from the planning policy advisor.
     Keep answer to 150 words.
     Have only agent name in italics at top (don't include response in this line)
   agent: Planning_Policy_Advisor
