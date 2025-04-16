@@ -17,7 +17,7 @@ future_association_expertise:
     This should be different from a current resident.
     Write it so the words are coming from the representative of people planning to move to Smallfield.
     Keep answer to 150 words.
-    Have only agent name in italics at top (don't include response in this line).
+    Have only Future Resident Association Representative in italics at top (don't include response in this line).
   agent: Future_Resident_Association_Member
   output_file: output/Future_Resident_Association_Member.md
 

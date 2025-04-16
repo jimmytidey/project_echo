@@ -1,9 +1,7 @@
-_Developer_
+*Developer*  
 
-Thank you for your question. Protecting and enhancing local wildlife is a key priority for this project. Based on our ecological assessments, we have identified existing habitats and species in the area and designed the development to minimize disruption. Key measures include retaining and enhancing natural features such as trees, hedgerows, and watercourses, which are vital for local biodiversity.
+We understand the concerns regarding traffic and safety with the addition of 50 new homes in Smallfield. As part of the planning process, a comprehensive Traffic Impact Assessment (TIA) was conducted by independent experts. The findings indicate that while there will be an increase in traffic, the existing road network has the capacity to accommodate this growth with targeted improvements.  
 
-Firstly, we are funding improvements to local road infrastructure, including upgrades to key junctions to ease congestion during peak hours. Additionally, pedestrian safety is a priority, and we are incorporating new crossings and improved footpaths to ensure safe access for walkers.
+To mitigate potential impacts, we are committed to implementing several measures. These include upgrading key junctions to improve traffic flow, adding pedestrian crossings to enhance safety, and working with local authorities to optimize traffic signal timings during peak hours. Additionally, we are contributing to funding for public transport enhancements, such as increased bus services, to encourage sustainable travel options.  
 
-For cyclists, we are introducing dedicated cycle lanes where feasible, promoting sustainable travel options. Public transport enhancements are also part of our plan, with discussions underway to improve bus frequency and routes serving the area.
-
-To address parking concerns, the development includes sufficient on-site parking to prevent overflow onto surrounding streets. We remain committed to working with the council and residents to ensure Smallfield remains a safe and pleasant community.
+We are also prioritizing safe routes for pedestrians and cyclists, particularly near schools, by incorporating dedicated pathways and traffic-calming measures. These steps aim to ensure the village remains safe and accessible for all residents.
