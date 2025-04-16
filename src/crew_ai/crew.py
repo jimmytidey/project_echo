@@ -12,22 +12,36 @@ load_dotenv()
 class CrewAi:
     """CrewAi crew"""
 
-    resident_paths = ["smallfield_development_summary.md"]
+    resident_paths = ["participant_web_comments.md"]
     resident_ks = TextFileKnowledgeSource(file_paths=resident_paths)
 
+    future_resident_paths = ["research_new_town_future_residents_summary_expanded.md"]
+    future_resident_ks = TextFileKnowledgeSource(file_paths=future_resident_paths)
+
     policy_paths = [
-        "Local Plan Policy 2017-2018.pdf",
-        "NPPF_December_2024.pdf",
-        "Tandridge Core Strategy.pdf",
-        "Tandridge local plan policies.pdf",
+        "policy_NPPF_summary.md",
     ]
 
-    policy_ks = PDFKnowledgeSource(file_paths=policy_paths)
+    policy_ks = TextFileKnowledgeSource(file_paths=policy_paths)
+
+    local_policy_paths = [
+        "policy_smallfield_neighbourhood_plan_summary.md",
+        "policy_tandridge_core_strategy_summary.md",
+        "policy_tandridge_green_belt_assessment_summary.md",
+        "policy_tandridge_HELAA_summary.md",
+        "policy_tandridge_local_plan_policies_summary.md",
+    ]
+
+    local_policy_ks = TextFileKnowledgeSource(file_paths=local_policy_paths)
 
     developer_paths = [
-        "planning_statment-developer_mitigations.md",
-        "landscape_and_visual_impact_assessment_by_location.md",
-        "transport_assessment_by_location.md",
+        "developer_affordable_housing_summary.md",
+        "developer_design_code_summary.md",
+        "developer_environment_assessment_summary.md",
+        "developer_landscape_visual_impact_statement_summary.md",
+        "developer_planning_statement_summary.md",
+        "developer_sustainability_statement_summary.md",
+        "developer_transport_assessment_summary.md",
     ]
 
     developer_ks = TextFileKnowledgeSource(file_paths=developer_paths)
@@ -50,61 +64,79 @@ class CrewAi:
 
     # If you would like to add tools to your agents, you can learn more about it here:
     # https://docs.crewai.com/concepts/agents#agent-tools
-    @agent
-    def long_time_resident(self) -> Agent:
-        return Agent(config=self.agents_config["long_time_resident"], llm=self.llm)
 
     @agent
-    def young_family_resident(self) -> Agent:
+    def Resident_Association_Member(self) -> Agent:
         return Agent(
-            config=self.agents_config["young_family_resident"],
+            config=self.agents_config["Resident_Association_Member"],
             llm=self.llm,
         )
 
     @agent
-    def task_distributer(self) -> Agent:
+    def Future_Resident_Association_Member(self) -> Agent:
         return Agent(
-            config=self.agents_config["task_distributer"],
-            llm=self.llm,
-            allow_delegation=True,
-        )
-
-    @agent
-    def developer(self) -> Agent:
-        return Agent(
-            config=self.agents_config["developer"],
+            config=self.agents_config["Future_Resident_Association_Member"],
             llm=self.llm,
         )
 
     @agent
-    def planning_policy_advisor(self) -> Agent:
+    def Developer(self) -> Agent:
         return Agent(
-            config=self.agents_config["planning_policy_advisor"],
+            config=self.agents_config["Developer"],
+            llm=self.llm,
+        )
+
+    @agent
+    def Planning_Policy_Advisor(self) -> Agent:
+        return Agent(
+            config=self.agents_config["Planning_Policy_Advisor"],
+            llm=self.llm,
+        )
+
+    @agent
+    def Local_Government_Representative(self) -> Agent:
+        return Agent(
+            config=self.agents_config["Local_Government_Representative"],
             llm=self.llm,
         )
 
     # To learn more about structured task outputs,
     # task dependencies, and task callbacks, check out the documentation:
     # https://docs.crewai.com/concepts/tasks#overview-of-a-task
+
     @task
-    def gather_responses(self) -> Task:
+    def Resident_Association_Member_Expertise(self) -> Task:
         return Task(
-            config=self.tasks_config["gather_responses"],
+            config=self.tasks_config["association_expertise"],
             knowledge_sources=[self.resident_ks],
         )
 
     @task
-    def application_expertise(self) -> Task:
+    def Future_Resident_Association_Member_Expertise(self) -> Task:
+        return Task(
+            config=self.tasks_config["future_association_expertise"],
+            knowledge_sources=[self.resident_ks],
+        )
+
+    @task
+    def Developer_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["application_expertise"],
             knowledge_sources=[self.developer_ks],
         )
 
     @task
-    def policy_expertise(self) -> Task:
+    def Planning_Policy_Advisor_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["policy_expertise"],
             knowledge_sources=[self.policy_ks],
+        )
+
+    @task
+    def Local_Government_Representative_Expertise(self) -> Task:
+        return Task(
+            config=self.tasks_config["local_government_expertise"],
+            knowledge_sources=[self.local_policy_ks],
         )
 
     @crew

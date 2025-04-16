@@ -1,33 +1,55 @@
-gather_responses:
+association_expertise:
   description: >
-    Get all the residents to answer {question}.
-    Ensure there responses are in plain English, ensure each response is less than 100 words.
+    Answer {question} based on the concerns of a member of a local resident association.
   expected_output: >
-    Write it up like a response from each resident.
-    Write it so the words are coming from the residents with title of the agents name.
+    The association members response is based on the concerns of an ordinary person living in Smallfield.
+    Write it so the words are coming from the resident association rep.
     Keep answer to 150 words.
-    Have only agent name in italics at top followed by their response in the following line.
-  agent: task_distributer
-  output_file: output/resident_responses.md
+    Have only Resident Association Representative in italics at top (don't include response in this line)
+  agent: Resident_Association_Member
+  output_file: output/Resident_Association_Member.md
+
+future_association_expertise:
+  description: >
+    Answer {question} based on what your motivations were for considering the move and if this development effects them, this can be found in research summary document.
+  expected_output: >
+    A repsonse from a representative of people wanting to move to Smallfield, based on the concerns of an ordinary person planning to move to Smallfield.
+    This should be different from a current resident.
+    Write it so the words are coming from the representative of people planning to move to Smallfield.
+    Keep answer to 150 words.
+    Have only Future Resident Association Representative in italics at top (don't include response in this line).
+  agent: Future_Resident_Association_Member
+  output_file: output/Future_Resident_Association_Member.md
 
 application_expertise:
   description: >
-    Answer {question} based on evidence based assessments and the developer responses highlighted in developer mitigations document.
+    Answer {question} based on evidence based assessments, these can be found in the developer summary documents.
   expected_output: >
     The developers response to the users question based on evidence.
-    Write it so the words are coming from the developer with title developers response.
+    Write it so the words are coming from the developer.
     Keep answer to 150 words.
-    Have only agent name in italics at top (don't include response in this line)
-  agent: developer
-  output_file: output/developer_response.md
+    Have only Developer in italics at top (don't include response in this line)
+  agent: Developer
+  output_file: output/Developer.md
 
 policy_expertise:
   description: >
-    Answer {question} against the local and national polcies.
+    Answer {question} against the national polcies.
   expected_output: >
-    The planning policy advisors response to users question against the local and national polcies.
-    Write it so the words are coming from the planning policy advisor with title planning policy advisor response.
+    The planning policy advisors response to users question against the national polcies, these can be found in NPPF summary.
+    Write it so the words are coming from the planning policy advisor.
     Keep answer to 150 words.
-    Have only agent name in italics at top (don't include response in this line)
-  agent: planning_policy_advisor
-  output_file: output/advisor_response.md
+    Have only Planning policy Expert in italics at top (don't include response in this line)
+  agent: Planning_Policy_Advisor
+  output_file: output/Planning_Policy_Advisor.md
+
+local_government_expertise:
+  description: >
+    Answer {question} against the local polcies, these can be found in policy tandridge or smallfield summary documents. No reason to comment on national policies (NPPF).
+  expected_output: >
+    The local government rep's response to users question against the local polcies.
+    Write it so the words are coming from the local government rep.
+    Keep answer to 150 words.
+    Have only Local government reprensative in italics at top.
+  agent: Local_Government_Representative
+  output_file: output/Local_Government_Representative.md
