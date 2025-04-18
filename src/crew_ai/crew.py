@@ -12,19 +12,19 @@ load_dotenv()
 class CrewAi:
     """CrewAi crew"""
 
-    resident_paths = ["omniscient.md", "resident_tone_of_voice.md"]
+    resident_paths = [""]
     resident_ks = TextFileKnowledgeSource(file_paths=resident_paths)
 
-    future_resident_paths = ["future_residents_association_knowledge.md"]
+    future_resident_paths = [""]
     future_resident_ks = TextFileKnowledgeSource(file_paths=future_resident_paths)
 
-    policy_paths = ["omniscient.md"]
+    policy_paths = [""]
     policy_ks = TextFileKnowledgeSource(file_paths=policy_paths)
 
-    local_policy_paths = ['omniscient.md']
+    local_policy_paths = ['']
     local_policy_ks = TextFileKnowledgeSource(file_paths=local_policy_paths)
 
-    developer_paths = ['omniscient.md']
+    developer_paths = ['']
     developer_ks = TextFileKnowledgeSource(file_paths=developer_paths)
 
     # Add explicit LLM configuration

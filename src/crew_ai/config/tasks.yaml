@@ -14,7 +14,6 @@ future_association_expertise:
   expected_output: >
       Keep answer to around 150 words or less.
       Have only Future Resident Association Representative in italics at top (don't include response in this line).
-
   agent: Future_Resident_Association_Member
   output_file: output/Future_Resident_Association_Member.md
 
@@ -32,6 +31,7 @@ application_expertise:
 policy_expertise:
   description: >
     Answer {question} as a panel member offering your expertise to the question asker.
+    Using the supplied context, consider how the developer has offered to address the question topic and consider what more could be done.
   expected_output: >
     The planning policy advisors response to users question.
     Write it so the words are coming from the planning policy advisor.

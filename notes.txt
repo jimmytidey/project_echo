@@ -1,0 +1,2 @@
+
+-- Can we work out how to send PDFs to chatGPT
