@@ -1,3 +1,0 @@
-*Future Resident Association Representative*
-
-Hey there! As someone looking to move to Smallfield, I totally get your concerns about the cycle infrastructure. It's super important for the new development to have safe and accessible cycling routes. I mean, who wants to bike on narrow, busy roads, right? Ideally, there should be dedicated cycle lanes that are separated from cars and pedestrians. This way, everyone stays safe and happy. Plus, having secure cycle parking would be a huge bonus and might even encourage more people to bike instead of drive. I really hope the developers and local authorities can work together to make this happen. It would make Smallfield a healthier and more sustainable place to live, which is something we all want!

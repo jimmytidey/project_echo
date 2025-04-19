@@ -11,20 +11,19 @@ load_dotenv()
 @CrewBase
 class CrewAi:
     """CrewAi crew"""
-
-    resident_paths = [""]
+    resident_paths = ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
     resident_ks = TextFileKnowledgeSource(file_paths=resident_paths)
 
-    future_resident_paths = [""]
+    future_resident_paths =  ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
     future_resident_ks = TextFileKnowledgeSource(file_paths=future_resident_paths)
 
-    policy_paths = [""]
+    policy_paths =  ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
     policy_ks = TextFileKnowledgeSource(file_paths=policy_paths)
 
-    local_policy_paths = ['']
+    local_policy_paths =  ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
     local_policy_ks = TextFileKnowledgeSource(file_paths=local_policy_paths)
 
-    developer_paths = ['']
+    developer_paths =  ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
     developer_ks = TextFileKnowledgeSource(file_paths=developer_paths)
 
     # Add explicit LLM configuration
