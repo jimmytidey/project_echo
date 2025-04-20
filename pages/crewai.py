@@ -35,7 +35,7 @@ for agent_name, data in agent_file_data.items():
         role.replace("_", " "), value=True
     )
 
-folder = "output"
+folder = "output/crewai"
 
 def parse_multiple_responses(content):
     """
