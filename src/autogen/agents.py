@@ -1,6 +1,6 @@
 
 from autogen import AssistantAgent
-from .config import llm_config
+from .config import llm_config, gemini_config
 
 developer = AssistantAgent(
     name="Developer",
@@ -34,6 +34,20 @@ future_resident_association_member = AssistantAgent(
     name="FutureResidentAssociationMember",
     system_message="You represent people planning to move to the village. Speak informally.",
     llm_config=llm_config,
+    human_input_mode="NEVER",
+)
+
+librarian_agent = AssistantAgent(
+    name="Librarian",
+    system_message="You are an assistant that selects relevant documents based on a user's question and provided content.",
+    llm_config=gemini_config,
+    human_input_mode="NEVER",
+)
+
+chunking_agent = AssistantAgent(
+    name="Chunker",
+    system_message="You are an assistant that takes a document and extracts a summary and quotes relevant sections.",
+    llm_config=gemini_config,
     human_input_mode="NEVER",
 )
 
