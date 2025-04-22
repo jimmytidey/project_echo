@@ -1,7 +1,12 @@
 import streamlit as st
 import json
 from autogen import UserProxyAgent
-from src.autogen.agents import personas_agents,librarian_agent, chunking_agent
+from src.autogen.agents import (
+    librarian_agent,
+    chunking_agent,
+    moderator_agent,
+)
+from src.autogen.group_chat_manager import manager
 
 
 class FocusGroup:
@@ -13,14 +18,15 @@ class FocusGroup:
             system_message="The user who started the group discussion.",
             default_auto_reply="Reply `TERMINATE` if the task is done.",
             is_termination_msg=lambda x: "TERMINATE" in x.get("content", ""),
-            code_execution_config={"use_docker": False}
+            code_execution_config={"use_docker": False},
         )
-
 
     def get_context_documents(self, question: str):
         # Read index.md
         try:
-            with open("knowledge/markdown/index.md", "r", encoding="utf-8") as file:
+            with open(
+                "knowledge/markdown_semantic_chunks/index.md", "r", encoding="utf-8"
+            ) as file:
                 index_content = file.read()
         except FileNotFoundError:
             st.error("The file 'index.md' was not found.")
@@ -39,15 +45,17 @@ class FocusGroup:
 
         # Process response synchronously
         messages = [{"role": "user", "content": prompt}]
-        response = librarian_agent.generate_reply(messages=messages, sender=self.user, response_format="json")
+        response = librarian_agent.generate_reply(
+            messages=messages, sender=self.user, response_format="json"
+        )
 
         type_ = type(response)
         st.warning(f"type: {type_}")
         if isinstance(response, dict):
-            response = response['content']
-        
+            response = response["content"]
+
         try:
-            response = response.strip().strip('```json').strip('```')
+            response = response.strip().strip("```json").strip("```")
             documents = json.loads(response)
             st.warning("Relevant Documents:")
             st.write(documents)
@@ -56,14 +64,16 @@ class FocusGroup:
             st.error("Failed to parse the assistant's response as JSON.")
             st.text(response)
 
-    def get_context_chunks(self, question: str, documents: list): 
-        context = ''
+    def get_context_chunks(self, question: str, documents: list):
+        context = ""
 
         for doc in documents:
             st.warning(f"Chunking: {doc}")
-           
+
             try:
-                with open(f"knowledge/markdown/{doc}", "r", encoding="utf-8") as file:
+                with open(
+                    f"knowledge/markdown_semantic_chunks/{doc}", "r", encoding="utf-8"
+                ) as file:
                     doc_content = file.read()
             except FileNotFoundError:
                 st.error(f"The file '{doc}' was not found.")
@@ -82,17 +92,19 @@ class FocusGroup:
 
             # Process response synchronously
             messages = [{"role": "user", "content": prompt}]
-            response = chunking_agent.generate_reply(messages=messages, sender=self.user)
+            response = chunking_agent.generate_reply(
+                messages=messages, sender=self.user
+            )
 
             if isinstance(response, dict):
-                response = response['content']
-                
+                response = response["content"]
+
             reply_content = response.strip()
             try:
                 context = json.loads(reply_content)
                 st.markdown("### context")
                 st.write(context)
-                
+
             except json.JSONDecodeError:
                 st.error("Failed to parse the assistant's response as JSON.")
                 st.text(reply_content)
@@ -102,14 +114,14 @@ class FocusGroup:
         context = self.get_context_chunks(question, documents)
         return context
 
-    
     def run_chat(self, question: str):
         st.markdown("### Chat responses:")
-        for agent in personas_agents:
-            st.markdown(f"#### {agent.name}")
-            agent.reset()
-            # Initialize the conversation with a user message
-            agent.receive({"content": question}, sender=self.user)
-            reply = agent.generate_reply(sender=self.user)
-            st.markdown(reply)
-            st.markdown("---")
+        if question:
+            if "chat_initiated" not in st.session_state:
+                st.session_state.chat_initiated = False
+                if not st.session_state.chat_initiated:
+                    moderator_agent.initiate_chat(
+                        manager,
+                        message=question,
+                    )
+                    st.session_state.chat_initiated = True

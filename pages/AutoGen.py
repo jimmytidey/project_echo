@@ -17,4 +17,5 @@ question = st.text_area("Enter your question:")
 
 if st.button("Run focus group") and question:
     fg = FocusGroup()
-    fg.get_context(question)
+    # fg.get_context(question)
+    fg.run_chat(question)
