@@ -19,8 +19,8 @@ class MarkdownIndexer:
         Generates a ~100-word summary of the provided markdown content.
         """
         prompt = (
-            f"Summarise the following Markdown document in around 100 words. "
-            f"Be factual and neutral, and highlight key topics covered.\n\n{markdown_text}"
+            f"Summarise the following Markdown document in around 50 words. "
+            f"Be factual and neutral, and highlight key topics covered. List keywords as 'tags' at the end of the summary.\n\n{markdown_text}"
         )
         response = self.model.generate_content(prompt)
         return response.text.strip()
