@@ -6,7 +6,7 @@ import autogen
 from autogen import Agent
 import random
 import uuid
-from src.autogen.agents import personas_agents, moderator_agent, user_proxy
+from src.autogen.agents import moderator_agent, user_proxy, configure_panel
 from .config import llm_config
 
 
@@ -42,10 +42,13 @@ class CustomGroupChatManager(autogen.GroupChatManager):
                 return super()._process_received_message(message, sender, silent)
 
             # Only format and display the message if the sender is not the manager
+            '''
             if sender != manager and formatted_message:
                 with st.chat_message(sender.name):
                     st.markdown(formatted_message + "\n")
                     time.sleep(2)
+
+            '''
 
         filename = "./output/Autogen_Chat_Summary.md"
 
@@ -55,6 +58,7 @@ class CustomGroupChatManager(autogen.GroupChatManager):
 
 
 class CustomGroupChat(autogen.GroupChat):
+    '''
     @staticmethod
     def custom_speaker_selection_func(
         last_speaker: Agent, groupchat: autogen.GroupChat
@@ -71,16 +75,23 @@ class CustomGroupChat(autogen.GroupChat):
                 Only return the role.
                 DO NOT choose the previous role as the next role at any circumstance.
                 """
+    '''
 
+def create_group_chat(context):
+    """
+    Create a group chat with the specified agents and settings.
+    """
+    personas_agents = configure_panel(context)
 
-groupchat = CustomGroupChat(
-    agents=[user_proxy, moderator_agent] + personas_agents,
-    messages=[],
-    speaker_selection_method=CustomGroupChat.custom_speaker_selection_func,
-    # speaker_selection_method="random",
-    # speaker_selection_method="round_robin",
-    max_round=15,
-    select_speaker_message_template=CustomGroupChat.select_speaker_message_template,
-)
+    # Create a group chat with the specified agents
+    groupchat = CustomGroupChat(
+        agents=[user_proxy, moderator_agent] + personas_agents,
+        messages=[],
 
-manager = CustomGroupChatManager(groupchat=groupchat, llm_config=llm_config)
+        # speaker_selection_method="random",
+        speaker_selection_method="round_robin",
+        max_round=15,
+        select_speaker_message_template=CustomGroupChat.select_speaker_message_template,
+    )
+
+    return CustomGroupChatManager(groupchat=groupchat, llm_config=llm_config)

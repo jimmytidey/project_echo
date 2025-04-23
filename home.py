@@ -5,12 +5,10 @@ import sys
 sys.modules["sqlite3"] = sys.modules.pop("pysqlite3")
 '''
 import streamlit as st
-import re
-import os
-import yaml
+
 from dotenv import load_dotenv
 from src.crew_ai.crew import CrewAi
-from crewai import Crew
+
 
 
 st.set_page_config(layout="centered")
