@@ -1,9 +1,10 @@
-'''
+"""
 __import__("pysqlite3")
 import sys
 
 sys.modules["sqlite3"] = sys.modules.pop("pysqlite3")
-'''
+"""
+
 import streamlit as st
 import re
 import os
@@ -35,7 +36,8 @@ for agent_name, data in agent_file_data.items():
         role.replace("_", " "), value=True
     )
 
-folder = "output/crewai"
+folder = "output"
+
 
 def parse_multiple_responses(content):
     """
@@ -54,7 +56,9 @@ if "topic" not in st.session_state:
     st.session_state.topic = ""
 
 with st.chat_message("assistant"):
-    st.markdown(""" This prototype explores using a conversation with a team of experts to explore planning documentation for a proposed development in the village of Smallfields in Surrey. """)
+    st.markdown(
+        """ This prototype explores using a conversation with a team of experts to explore planning documentation for a proposed development in the village of Smallfields in Surrey. """
+    )
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
