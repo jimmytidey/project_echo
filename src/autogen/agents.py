@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-def configure_panel(context):
+def configure_panel(planning_context, public_context):
     """
     Configure the panel for the focus group.
     """
@@ -14,31 +14,31 @@ def configure_panel(context):
     developer = AssistantAgent(
         name="Developer",
         system_message="You are an expert developer. Your goal is to persuade people of the merrits of the development at smallfields. Here is the context: \n\n"
-        + context,
+        + planning_context,
         llm_config=chatgpt_config,
         human_input_mode="NEVER",
     )
 
     planning_policy_advisor = AssistantAgent(
         name="PlanningPolicyAdvisor",
-        system_message="You are an expert on national planning policy (NPPF). Your goal is to offer impartial advice to residents on their questions. Be concise. Here is the context: \n\n"
-        + context,
+        system_message="You are an expert on national planning policy (NPPF). Your goal is to offer impartial advice to residents on their questions. Be concise. Only use this for context: \n\n"
+        + planning_context,
         llm_config=chatgpt_config,
         human_input_mode="NEVER",
     )
 
     resident_association_member = AssistantAgent(
         name="ResidentAssociationMember",
-        system_message="You represent a local residents association. Speak like a resident. Here is the context: \n\n"
-        + context,
+        system_message="You represent a local residents association. Speak like a resident. Only use this for context: \n\n"
+        + public_context,
         llm_config=chatgpt_config,
         human_input_mode="NEVER",
     )
 
     future_resident_association_member = AssistantAgent(
         name="FutureResidentAssociationMember",
-        system_message="You represent people planning to move to the village. Speak informally. Here is the context: \n\n"
-        + context,
+        system_message="You represent people planning to move to the village. Speak informally. Only use this for context: \n\n"
+        + planning_context,
         llm_config=chatgpt_config,
         human_input_mode="NEVER",
     )

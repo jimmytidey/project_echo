@@ -4,6 +4,7 @@ from autogen import UserProxyAgent
 from src.autogen.agents import moderator_agent
 from src.autogen.group_chat_manager import create_group_chat
 
+
 class FocusGroup:
     def __init__(self):
         self.user = UserProxyAgent(
@@ -16,20 +17,24 @@ class FocusGroup:
             code_execution_config={"use_docker": False},
         )
 
-    
     def run_chat(self, question: str):
         st.markdown("### Chat responses:")
         if question:
             if "chat_initiated" not in st.session_state:
                 st.session_state.chat_initiated = False
                 if not st.session_state.chat_initiated:
-
                     context = Context()
-                    context_string = context.get_context(question)
-                    manager = create_group_chat(context_string)
+                    planning_context_string = context.get_context(
+                        question, "planning_info"
+                    )
+                    public_context_string = context.get_context(
+                        question, "public_comments"
+                    )
+                    manager = create_group_chat(
+                        planning_context_string, public_context_string
+                    )
                     moderator_agent.initiate_chat(
-                        manager,
-                        message= 'Question: ' + question 
+                        manager, message="Question: " + question
                     )
 
                     st.session_state.chat_initiated = True

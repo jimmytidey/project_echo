@@ -1,13 +1,16 @@
 import json
 import streamlit as st
-from src.autogen.agents import librarian_agent 
+from src.autogen.agents import librarian_agent
 
-class Context: 
-    def select_context_documents(self, question: str):
+
+class Context:
+    def select_context_documents(self, question: str, document_type):
         # Read index.md
         try:
             with open(
-                "knowledge/planning_info_semantic_chunks/index.md", "r", encoding="utf-8"
+                f"knowledge/{document_type}_semantic_chunks/index.md",
+                "r",
+                encoding="utf-8",
             ) as file:
                 index_content = file.read()
         except FileNotFoundError:
@@ -27,14 +30,14 @@ class Context:
 
         messages = [{"role": "user", "content": prompt}]
         response = librarian_agent.generate_reply(
-            messages=messages,response_format="json"
+            messages=messages, response_format="json"
         )
 
         type_ = type(response)
-        
+
         if isinstance(response, dict):
             response = response["content"]
-            
+
         try:
             response = response.strip().strip("```json").strip("```")
             documents = json.loads(response)
@@ -45,24 +48,25 @@ class Context:
             st.error("Failed to parse the assistant's response as JSON.")
             st.text(response)
 
-    def concat_context_docs(self, documents: list):
+    def concat_context_docs(self, documents: list, document_type):
         context = ""
 
         for doc in documents:
             try:
                 with open(
-                    f"knowledge/planning_info_semantic_chunks/{doc}", "r", encoding="utf-8"
+                    f"knowledge/{document_type}_semantic_chunks/{doc}",
+                    "r",
+                    encoding="utf-8",
                 ) as file:
                     doc_content = file.read()
                     context += doc_content + "\n\n \n\n"
             except FileNotFoundError:
                 st.error(f"The file '{doc}' was not found.")
                 continue
-        
+
         return context
 
-
-    def get_context(self, question: str):
-        documents = self.select_context_documents(question)
-        context = self.concat_context_docs(documents)
+    def get_context(self, question: str, document_type):
+        documents = self.select_context_documents(question, document_type)
+        context = self.concat_context_docs(documents, document_type)
         return context
