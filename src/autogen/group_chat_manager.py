@@ -7,7 +7,7 @@ from autogen import Agent
 import random
 import uuid
 from src.autogen.agents import moderator_agent, user_proxy, configure_panel
-from .config import llm_config
+from .config import llm_config, chatgpt_config
 
 
 class CustomGroupChatManager(autogen.GroupChatManager):
@@ -94,4 +94,4 @@ def create_group_chat(context):
         select_speaker_message_template=CustomGroupChat.select_speaker_message_template,
     )
 
-    return CustomGroupChatManager(groupchat=groupchat, llm_config=llm_config)
+    return CustomGroupChatManager(groupchat=groupchat, llm_config=chatgpt_config)

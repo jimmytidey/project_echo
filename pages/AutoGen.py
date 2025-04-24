@@ -1,6 +1,10 @@
 import streamlit as st
 from src.autogen.focus_group import FocusGroup
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 # Streamlit UI
 st.logo(
     "assets/echo_logo_light.png",

@@ -24,3 +24,11 @@ gemini_config = {
         }
     ]
 }
+
+chatgpt_config = {
+    "config_list": [
+    {
+        "model": "gpt-4o",  # or "gpt-3.5-turbo"
+        "api_key": os.getenv("OPENAI_API_KEY"),  # replace with your actual key or use an env variable
+    }]
+}

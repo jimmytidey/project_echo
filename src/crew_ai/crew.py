@@ -5,29 +5,15 @@ from crewai.knowledge.source.pdf_knowledge_source import PDFKnowledgeSource
 from crewai.knowledge.source.text_file_knowledge_source import TextFileKnowledgeSource
 import os
 
-load_dotenv()
 
 
 @CrewBase
 class CrewAi:
-    """CrewAi crew"""
-    resident_paths = ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
-    resident_ks = TextFileKnowledgeSource(file_paths=resident_paths)
-
-    future_resident_paths =  ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
-    future_resident_ks = TextFileKnowledgeSource(file_paths=future_resident_paths)
-
-    policy_paths =  ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
-    policy_ks = TextFileKnowledgeSource(file_paths=policy_paths)
-
-    local_policy_paths =  ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
-    local_policy_ks = TextFileKnowledgeSource(file_paths=local_policy_paths)
-
-    developer_paths =  ["markdown/Local Plan Policy Docs/ECRT2-Town-and-Local-Centre-Review-2018.md"]
-    developer_ks = TextFileKnowledgeSource(file_paths=developer_paths)
 
     # Add explicit LLM configuration
     def __init__(self):
+        load_dotenv()
+
         self.llm = LLM(
             model="azure/gpt-4o",
             api_key=os.getenv("AZURE_API_KEY"),
@@ -88,35 +74,35 @@ class CrewAi:
     def Resident_Association_Member_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["association_expertise"],
-            knowledge_sources=[self.resident_ks],
+            
         )
 
     @task
     def Future_Resident_Association_Member_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["future_association_expertise"],
-            knowledge_sources=[self.resident_ks],
+            
         )
 
     @task
     def Developer_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["application_expertise"],
-            knowledge_sources=[self.developer_ks],
+            
         )
 
     @task
     def Planning_Policy_Advisor_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["policy_expertise"],
-            knowledge_sources=[self.policy_ks],
+            
         )
 
     @task
     def Local_Government_Representative_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["local_government_expertise"],
-            knowledge_sources=[self.local_policy_ks],
+            
         )
 
     @crew
