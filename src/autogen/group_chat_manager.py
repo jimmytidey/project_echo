@@ -6,7 +6,7 @@ import autogen
 from autogen import Agent
 import random
 import uuid
-from src.autogen.agents import moderator_agent, user_proxy, configure_panel
+from src.autogen.agents import moderator_agent, configure_panel
 from .config import llm_config, chatgpt_config
 
 
@@ -14,9 +14,27 @@ class CustomGroupChatManager(autogen.GroupChatManager):
     def _process_received_message(self, message, sender, silent):
         formatted_message = ""  # Initialize formatted_message as an empty string
 
-        with stylable_container(
-            key="container_with_borders" + str(uuid.uuid4()),
-            css_styles="""
+        # Handle the case when message is a dictionary
+        if isinstance(message, dict):
+            if "content" in message and message["content"].strip():
+                formatted_message = f"**{sender.name}**: {message['content']}"
+                st.session_state.setdefault("displayed_messages", []).append(
+                    message["content"]
+                )
+            else:
+                return super()._process_received_message(message, sender, silent)
+        # Handle the case when message is a string
+        elif isinstance(message, str) and message.strip():
+            formatted_message = f"**{sender.name}**: {message}"
+            st.session_state.setdefault("displayed_messages", []).append(message)
+        else:
+            return super()._process_received_message(message, sender, silent)
+
+        # Only format and display the message if the sender is not the manager
+        if formatted_message and sender.name != "Admin":
+            with stylable_container(
+                key="container_with_borders" + str(uuid.uuid4()),
+                css_styles="""
                 {
                     border: 1px solid rgba(49, 51, 63, 0.2);
                     border-radius: 0.5rem;
@@ -24,31 +42,10 @@ class CustomGroupChatManager(autogen.GroupChatManager):
                     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
                 }
                 """,
-        ):
-            # Handle the case when message is a dictionary
-            if isinstance(message, dict):
-                if "content" in message and message["content"].strip():
-                    formatted_message = f"**{sender.name}**: {message['content']}"
-                    st.session_state.setdefault("displayed_messages", []).append(
-                        message["content"]
-                    )
-                else:
-                    return super()._process_received_message(message, sender, silent)
-            # Handle the case when message is a string
-            elif isinstance(message, str) and message.strip():
-                formatted_message = f"**{sender.name}**: {message}"
-                st.session_state.setdefault("displayed_messages", []).append(message)
-            else:
-                return super()._process_received_message(message, sender, silent)
-
-            # Only format and display the message if the sender is not the manager
-            '''
-            if sender != manager and formatted_message:
+            ):
                 with st.chat_message(sender.name):
                     st.markdown(formatted_message + "\n")
                     time.sleep(2)
-
-            '''
 
         filename = "./output/Autogen_Chat_Summary.md"
 
@@ -71,11 +68,12 @@ class CustomGroupChat(autogen.GroupChat):
     select_speaker_message_template = """You are in a focus group. The following roles are available:
                 {roles}.
                 Read the following conversation.
-                Then select the next role from {agentlist} to play. 
+                Then select the next role from {agentlist} to play.
                 Only return the role.
                 DO NOT choose the previous role as the next role at any circumstance.
                 """
     '''
+
 
 def create_group_chat(context):
     """
@@ -85,9 +83,8 @@ def create_group_chat(context):
 
     # Create a group chat with the specified agents
     groupchat = CustomGroupChat(
-        agents=[user_proxy, moderator_agent] + personas_agents,
+        agents=[moderator_agent] + personas_agents,
         messages=[],
-
         # speaker_selection_method="random",
         speaker_selection_method="round_robin",
         max_round=15,

@@ -5,6 +5,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+
 def configure_panel(context):
     """
     Configure the panel for the focus group.
@@ -12,28 +13,32 @@ def configure_panel(context):
 
     developer = AssistantAgent(
         name="Developer",
-        system_message="You are an expert developer. Your goal is to persuade people of the merrits of the development at smallfields. Here is the context: \n\n" + context,
+        system_message="You are an expert developer. Your goal is to persuade people of the merrits of the development at smallfields. Here is the context: \n\n"
+        + context,
         llm_config=chatgpt_config,
         human_input_mode="NEVER",
     )
 
     planning_policy_advisor = AssistantAgent(
         name="PlanningPolicyAdvisor",
-        system_message="You are an expert on national planning policy (NPPF). Your goal is to offer impartial advice to residents on their questions. Be concise. Here is the context: \n\n" + context,
+        system_message="You are an expert on national planning policy (NPPF). Your goal is to offer impartial advice to residents on their questions. Be concise. Here is the context: \n\n"
+        + context,
         llm_config=chatgpt_config,
         human_input_mode="NEVER",
     )
 
     resident_association_member = AssistantAgent(
         name="ResidentAssociationMember",
-        system_message="You represent a local residents association. Speak like a resident. Here is the context: \n\n" + context,
+        system_message="You represent a local residents association. Speak like a resident. Here is the context: \n\n"
+        + context,
         llm_config=chatgpt_config,
         human_input_mode="NEVER",
     )
 
     future_resident_association_member = AssistantAgent(
         name="FutureResidentAssociationMember",
-        system_message="You represent people planning to move to the village. Speak informally. Here is the context: \n\n" + context,
+        system_message="You represent people planning to move to the village. Speak informally. Here is the context: \n\n"
+        + context,
         llm_config=chatgpt_config,
         human_input_mode="NEVER",
     )
@@ -75,16 +80,3 @@ moderator_agent = AssistantAgent(
     llm_config=chatgpt_config,
     human_input_mode="NEVER",
 )
-
-# User proxy agent can simulate human behavior, and you can set whether human intervention occurs.
-user_proxy = UserProxyAgent(
-    name="Admin",
-    human_input_mode="NEVER",
-    system_message="Human Admin for the Focus Group.",
-    max_consecutive_auto_reply=5,
-    default_auto_reply="Reply `TERMINATE` if the task is done.",
-    is_termination_msg=lambda x: True if "TERMINATE" in x.get("content") else False,
-    code_execution_config={"use_docker": False},
-)
-
-
