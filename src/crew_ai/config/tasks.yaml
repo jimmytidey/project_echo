@@ -10,10 +10,10 @@ association_expertise:
 
 future_association_expertise:
   description: >
-     Answer {question} as a panel member offering your expertise to the question asker.
+    Answer {question} as a panel member offering your expertise to the question asker.
   expected_output: >
-      Keep answer to around 150 words or less.
-      Have only Future Resident Association Representative in italics at top (don't include response in this line).
+    Keep answer to around 150 words or less.
+    Have only Future Resident Association Representative in italics at top (don't include response in this line).
   agent: Future_Resident_Association_Member
   output_file: output/Future_Resident_Association_Member.md
 
@@ -39,14 +39,3 @@ policy_expertise:
     Have only Planning policy Expert in italics at top (don't include response in this line)
   agent: Planning_Policy_Advisor
   output_file: output/Planning_Policy_Advisor.md
-
-local_government_expertise:
-  description: >
-    Answer {question} against the local polcies, these can be found in policy tandridge or smallfield summary documents. No reason to comment on national policies (NPPF).
-  expected_output: >
-    The local government rep's response to users question against the local polcies.
-    Write it so the words are coming from the local government rep.
-    Keep answer to 150 words.
-    Have only Local government reprensative in italics at top.
-  agent: Local_Government_Representative
-  output_file: output/Local_Government_Representative.md
