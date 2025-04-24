@@ -41,8 +41,8 @@ class Context:
         try:
             response = response.strip().strip("```json").strip("```")
             documents = json.loads(response)
-            st.markdown("Relevant Documents:")
-            st.markdown(documents)
+            # st.markdown("Relevant Documents:")
+            # st.markdown(documents)
             return documents
         except json.JSONDecodeError:
             st.error("Failed to parse the assistant's response as JSON.")
