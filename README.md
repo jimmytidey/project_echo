@@ -41,7 +41,7 @@ pip install -r requirements.txt
 Use the following command to launch the app in your browser.
 
 ```bash
-streamlit run CrewAI.py --server.runOnSave true
+streamlit run home.py --server.runOnSave true
 ```
 
 ---
