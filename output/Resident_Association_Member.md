@@ -1,3 +1,10 @@
 *Resident Association Representative*
 
-Flooding is a significant concern for local residents regarding the new development at Smallfields. The area has a history of flooding, and the proposed development could exacerbate this issue. The increased impermeable surfaces from new buildings and roads will likely lead to higher runoff, overwhelming the existing drainage systems. Additionally, the development's proximity to watercourses raises concerns about potential contamination and further flooding risks. Residents are worried that the current flood mitigation measures outlined in the planning application are insufficient and do not adequately address the potential impact on existing homes and infrastructure. We urge the developers and planning authorities to conduct a thorough flood risk assessment and implement robust flood prevention strategies to protect the community. This includes enhancing drainage systems, creating sustainable urban drainage solutions, and ensuring that any new construction does not negatively impact the flood resilience of the area.
+The significant increase in traffic from the additional 50 homes is a major concern for local residents. The current infrastructure is already strained, and the proposed development will exacerbate this issue. We urge the planning committee to consider the following mitigation measures:
+
+1. **Improvement of Road Infrastructure**: Upgrading existing roads and intersections to handle increased traffic flow efficiently.
+2. **Traffic Calming Measures**: Implementing speed bumps, pedestrian crossings, and traffic lights to ensure safety and manage traffic speed.
+3. **Public Transport Enhancement**: Increasing the frequency and routes of public transport to reduce the reliance on personal vehicles.
+4. **Cycle and Pedestrian Paths**: Developing dedicated cycle lanes and pedestrian pathways to encourage non-motorized transport.
+
+These measures are essential to maintain the quality of life for current residents and ensure the sustainable development of Smallfields.
