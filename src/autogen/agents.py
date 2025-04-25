@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-def configure_panel(planning_context, public_context):
+def configure_panel(planning_context, public_context, future_context):
     """
     Configure the panel for the focus group.
     """
@@ -38,7 +38,7 @@ def configure_panel(planning_context, public_context):
     future_resident_association_member = AssistantAgent(
         name="FutureResidentAssociationMember",
         system_message="You represent people planning to move to the village. Speak informally. Keep response to 150 words. Only use this for context: \n\n"
-        + planning_context,
+        + future_context,
         llm_config=chatgpt_config,
         human_input_mode="NEVER",
     )

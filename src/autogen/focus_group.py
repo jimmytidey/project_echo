@@ -30,8 +30,13 @@ class FocusGroup:
                     public_context_string = context.get_context(
                         question, "public_comments"
                     )
+                    future_context_string = context.get_context(
+                        question, "future_resident"
+                    )
                     manager = create_group_chat(
-                        planning_context_string, public_context_string
+                        planning_context_string,
+                        public_context_string,
+                        future_context_string,
                     )
                     moderator_agent.initiate_chat(
                         manager, message="Question: " + question
