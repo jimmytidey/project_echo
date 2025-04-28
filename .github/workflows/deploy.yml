@@ -10,7 +10,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: read #This is required for actions/checkout
+      contents: read # Required for actions/checkout
 
     steps:
       - uses: actions/checkout@v4
@@ -57,10 +57,30 @@ jobs:
       - name: Unzip artifact for deployment
         run: unzip release.zip
 
-      - name: "Deploy to Azure Web App"
-        uses: azure/webapps-deploy@v3
-        id: deploy-to-webapp
-        with:
-          app-name: "echo"
-          slot-name: "Production"
-          publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
+      - name: Extract publish profile credentials
+        id: extract-creds
+        run: |
+          # Save the Publish Profile to a temporary file
+          echo "${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}" > publishProfile.xml
+          
+          # Use xmllint to extract the username and password from the XML
+          username=$(xmllint --xpath "string(//publishProfile/@userName)" publishProfile.xml)
+          password=$(xmllint --xpath "string(//publishProfile/@userPWD)" publishProfile.xml)
+          
+          # Save them to environment variables for later use
+          echo "USERNAME=$username" >> $GITHUB_ENV
+          echo "PASSWORD=$password" >> $GITHUB_ENV
+
+      - name: Deploy via ZipDeploy
+        run: |
+          curl -X POST -u $USERNAME:$PASSWORD \
+            --data-binary @release.zip \
+            https://echo.scm.azurewebsites.net/api/zipdeploy
+
+      #- name: "Deploy to Azure Web App"
+      #  uses: azure/webapps-deploy@v3
+      #  id: deploy-to-webapp
+      #  with:
+      #    app-name: "echo"
+      #    slot-name: "Production"
+      #    publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
