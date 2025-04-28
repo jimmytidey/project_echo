@@ -75,7 +75,7 @@ class CustomGroupChat(autogen.GroupChat):
     '''
 
 
-def create_group_chat(planning_context, public_context, future_context):
+def create_group_chat(planning_context, public_context, future_context, selected_method):
     """
     Create a group chat with the specified agents and settings.
     """
@@ -86,7 +86,7 @@ def create_group_chat(planning_context, public_context, future_context):
         agents=[moderator_agent] + personas_agents,
         messages=[],
         # speaker_selection_method="random",
-        speaker_selection_method="round_robin",
+        speaker_selection_method=selected_method,
         max_round=15,
         select_speaker_message_template=CustomGroupChat.select_speaker_message_template,
     )

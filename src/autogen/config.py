@@ -1,5 +1,8 @@
 import os
 
+from dotenv import load_dotenv
+load_dotenv()
+
 llm_config = {
     "cache_seed": 42,
     "config_list": [
