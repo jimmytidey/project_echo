@@ -1,5 +1,5 @@
 name: Build and deploy Python app to Azure Web App - project-echo
-
+ 
 on:
   push:
     branches:
@@ -10,7 +10,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: read # Required for actions/checkout
+      contents: read #This is required for actions/checkout
 
     steps:
       - uses: actions/checkout@v4
