@@ -9,9 +9,6 @@ RUN apt-get update && apt-get install -y \
     git \
     && rm -rf /var/lib/apt/lists/*
 
-# Create Azure-required directory for diagnostic logging
-RUN mkdir -p /var/log/daas && chmod -R 777 /var/log/daas
-
 COPY  . .
 
 RUN pip3 install -r requirements.txt

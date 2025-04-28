@@ -91,4 +91,4 @@ def create_group_chat(planning_context, public_context, future_context):
         select_speaker_message_template=CustomGroupChat.select_speaker_message_template,
     )
 
-    return CustomGroupChatManager(groupchat=groupchat, llm_config=chatgpt_config)
+    return CustomGroupChatManager(groupchat=groupchat, llm_config=llm_config)

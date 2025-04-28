@@ -15,7 +15,7 @@ class CrewAi:
         load_dotenv()
 
         self.llm = LLM(
-            model="azure/gpt-4o",
+            model="azure/" + os.getenv("AZURE_MODEL_NAME"),
             api_key=os.getenv("AZURE_API_KEY"),
             base_url=os.getenv("AZURE_API_BASE"),
             api_version=os.getenv("AZURE_API_VERSION"),

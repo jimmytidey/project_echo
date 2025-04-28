@@ -8,7 +8,7 @@ llm_config = {
             "api_key": os.getenv("AZURE_API_KEY"),
             "base_url": os.getenv("AZURE_API_BASE"),
             "api_type": "azure",
-            "api_version": os.getenv("AZURE_API_VERSION"),
+            "api_version": os.getenv("AZURE_API_VERSION")
         },
 
     ]

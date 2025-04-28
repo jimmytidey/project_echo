@@ -15,7 +15,7 @@ def configure_panel(planning_context, public_context, future_context):
         name="Developer",
         system_message="You are an expert developer. Your goal is to persuade people of the merrits of the development at smallfields. Keep response to 150 words. Here is the context: \n\n"
         + planning_context,
-        llm_config=chatgpt_config,
+        llm_config=llm_config,
         human_input_mode="NEVER",
     )
 
@@ -23,7 +23,7 @@ def configure_panel(planning_context, public_context, future_context):
         name="PlanningPolicyAdvisor",
         system_message="You are an expert on national planning policy (NPPF). Your goal is to offer impartial advice to residents on their questions. Keep response to 150 words. Only use this for context: \n\n"
         + planning_context,
-        llm_config=chatgpt_config,
+        llm_config=llm_config,
         human_input_mode="NEVER",
     )
 
@@ -31,7 +31,7 @@ def configure_panel(planning_context, public_context, future_context):
         name="ResidentAssociationMember",
         system_message="You represent a local residents association. Speak like a resident. Keep response to 150 words. Only use this for context: \n\n"
         + public_context,
-        llm_config=chatgpt_config,
+        llm_config=llm_config,
         human_input_mode="NEVER",
     )
 
@@ -39,7 +39,7 @@ def configure_panel(planning_context, public_context, future_context):
         name="FutureResidentAssociationMember",
         system_message="You represent people planning to move to the village. Speak informally. Keep response to 150 words. Only use this for context: \n\n"
         + future_context,
-        llm_config=chatgpt_config,
+        llm_config=llm_config,
         human_input_mode="NEVER",
     )
 
@@ -56,14 +56,14 @@ def configure_panel(planning_context, public_context, future_context):
 librarian_agent = AssistantAgent(
     name="Librarian",
     system_message="You are an assistant that selects relevant documents based on a user's question and provided content.",
-    llm_config=gemini_config,
+    llm_config=llm_config,
     human_input_mode="NEVER",
 )
 
 chunking_agent = AssistantAgent(
     name="Chunker",
     system_message="You are an assistant that takes a document and extracts a summary and quotes relevant sections.",
-    llm_config=gemini_config,
+    llm_config=llm_config,
     human_input_mode="NEVER",
 )
 
@@ -77,6 +77,6 @@ moderator_agent = AssistantAgent(
     You can answer group members questions, but you do not offer additional information.
     Do not offer opinions about the topic or user_input, only moderate the conversation.
     Do not say thank you or the end.""",
-    llm_config=chatgpt_config,
+    llm_config=llm_config,
     human_input_mode="NEVER",
 )
