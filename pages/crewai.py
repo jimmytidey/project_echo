@@ -32,15 +32,6 @@ for agent_name, data in agent_file_data.items():
 folder = "output"
 
 
-def parse_multiple_responses(content):
-    """
-    Parses content with *Name*\nMessage format into (name, message) pairs.
-    """
-    pattern = r"\*(.+?)\*\s*\n(.+?)(?=(\n\*|$))"
-    matches = re.findall(pattern, content, re.DOTALL)
-    return [(name.strip(), msg.strip()) for name, msg, _ in matches]
-
-
 load_dotenv()
 
 st.markdown("<h2 style='text-align: center;'></h2>", unsafe_allow_html=True)
@@ -110,15 +101,13 @@ if question:
                 )
 
                 try:
-                    for file_name in used_files:
+                    for file_name, agent_name in zip(used_files, used_agents):
                         file_path = os.path.join(folder, file_name)
                         with open(file_path, "r", encoding="utf-8") as file:
                             content = file.read()
-                            responses = parse_multiple_responses(content)
-                            for name, message in responses:
-                                with st.chat_message("assistant"):
-                                    st.markdown(f"*{name}*")
-                                    st.markdown(message)
+                            with st.chat_message("assistant"):
+                                st.markdown(f"*{agent_name.replace('_', ' ')}*")
+                                st.markdown(content)
 
                 except Exception as format_error:
                     st.warning(

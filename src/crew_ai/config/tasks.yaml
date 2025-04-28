@@ -3,7 +3,6 @@ association_expertise:
     Answer {question} as a panel member offering your expertise to the question asker.
   expected_output: >
     Keep answer to around 150 words or less.
-    Have only Resident Association Representative in italics at top (don't include response in this line)
 
   agent: Resident_Association_Member
   output_file: output/Resident_Association_Member.md
@@ -13,7 +12,6 @@ future_association_expertise:
     Answer {question} as a panel member offering your expertise to the question asker.
   expected_output: >
     Keep answer to around 150 words or less.
-    Have only Future Resident Association Representative in italics at top (don't include response in this line).
   agent: Future_Resident_Association_Member
   output_file: output/Future_Resident_Association_Member.md
 
@@ -24,7 +22,6 @@ application_expertise:
     The developers response to the users question.
     Write it so the words are coming from the developer.
     Keep answer to 150 words.
-    Have only Developer in italics at top (don't include response in this line)
   agent: Developer
   output_file: output/Developer.md
 
@@ -36,6 +33,5 @@ policy_expertise:
     The planning policy advisors response to users question.
     Write it so the words are coming from the planning policy advisor.
     Keep answer to 150 words.
-    Have only Planning policy Expert in italics at top (don't include response in this line)
   agent: Planning_Policy_Advisor
   output_file: output/Planning_Policy_Advisor.md
