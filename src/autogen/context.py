@@ -1,4 +1,5 @@
 import json
+import re
 import streamlit as st
 from src.autogen.agents import librarian_agent
 
@@ -13,6 +14,17 @@ class Context:
                 encoding="utf-8",
             ) as file:
                 index_content = file.read()
+
+                pattern = r"^## \[.*?\]\((.*?)\)\n\n(.*?)(?=^## \[|\Z)"
+                matches = re.findall(pattern, index_content, re.DOTALL | re.MULTILINE)
+
+                entries = []
+                for path, raw_summary in matches:
+                    summary = re.sub(
+                        r"^Tags:.*", "", raw_summary, flags=re.IGNORECASE | re.MULTILINE
+                    ).strip()
+                    entries.append({"path": path.strip(), "summary": summary})
+
         except FileNotFoundError:
             st.error("The file 'index.md' was not found.")
             return
@@ -21,11 +33,10 @@ class Context:
         prompt = f"""
             User Question: {question}
 
-            Please read the following content from index.md:
+            Below is a list of documents and their summaries:
+            {json.dumps(entries, indent=2)}
 
-            {index_content}
-
-            Based on the above content, return a Python list of document links that seem most relevant to the question. Pick 5 at most. Format your response as a machine readble JSON array without any other text.
+            Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
             """
 
         messages = [{"role": "user", "content": prompt}]
