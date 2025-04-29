@@ -85,6 +85,7 @@ def create_group_chat(planning_context, public_context, future_context, selected
     groupchat = CustomGroupChat(
         agents=[moderator_agent] + personas_agents,
         messages=[],
+        allow_repeat_speaker=False,
         # speaker_selection_method="random",
         speaker_selection_method=selected_method,
         max_round=15,

@@ -15,7 +15,7 @@ st.logo(
 st.set_page_config(page_title="Sequential Focus Group", layout="centered")
 
 st.title("🧠 Virtual Focus Group (Sequential)")
-st.write("Ask a question, and each participant will respond in order.")
+st.write("Ask a question, and each participant will respond.")
 
 selection_methods = {
     "Round Robin": "round_robin",
