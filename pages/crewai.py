@@ -53,6 +53,10 @@ if question := st.chat_input("Type a new question..."):
         st.markdown(question)
     st.session_state.messages.append({"role": "user", "content": question})
 
+response_length = st.sidebar.number_input(
+    "Choose how many words each response should be:", value=150
+)
+
 st.write("")
 
 results_container = st.container()
@@ -60,7 +64,7 @@ results_container = st.container()
 if "results" not in st.session_state:
     st.session_state.results = None
 
-if question:
+if question and response_length:
     if not question:
         st.error("Please enter the question you would like to ask.")
     else:
@@ -88,9 +92,7 @@ if question:
                 )
 
                 results = code_gen_crew.kickoff(
-                    inputs={
-                        "question": question,
-                    }
+                    inputs={"question": question, "response_length": response_length}
                 )
 
                 st.session_state.results = results
