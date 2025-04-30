@@ -17,7 +17,7 @@ class FocusGroup:
             code_execution_config={"use_docker": False},
         )
 
-    def run_chat(self, question: str, selected_method: str):
+    def run_chat(self, question: str, selected_method: str, response_length: int):
         st.markdown("### Chat responses:")
         if question:
             if "chat_initiated" not in st.session_state:
@@ -38,6 +38,7 @@ class FocusGroup:
                         public_context_string,
                         future_context_string,
                         selected_method,
+                        response_length,
                     )
                     moderator_agent.initiate_chat(
                         manager, message="Question: " + question
