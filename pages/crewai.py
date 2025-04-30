@@ -78,7 +78,7 @@ if question:
                         used_agents.append(agent_name)
                         used_tasks.append(f"{agent_name}_Expertise")
 
-                code_gen_crew = CrewAi()
+                code_gen_crew = CrewAi(question)
                 selected_agents = [
                     getattr(code_gen_crew, name)() for name in used_agents
                 ]

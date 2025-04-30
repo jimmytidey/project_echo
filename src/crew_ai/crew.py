@@ -1,17 +1,14 @@
+import os
 from crewai import Agent, Crew, Process, Task, LLM
 from crewai.project import CrewBase, agent, crew, task
 from dotenv import load_dotenv
-from crewai.knowledge.source.pdf_knowledge_source import PDFKnowledgeSource
-from crewai.knowledge.source.text_file_knowledge_source import TextFileKnowledgeSource
-import os
-
+from src.crew_ai.crew_context import CrewContext
 
 
 @CrewBase
 class CrewAi:
-
     # Add explicit LLM configuration
-    def __init__(self):
+    def __init__(self, question):
         load_dotenv()
 
         self.llm = LLM(
@@ -20,6 +17,17 @@ class CrewAi:
             base_url=os.getenv("AZURE_API_BASE"),
             api_version=os.getenv("AZURE_API_VERSION"),
             temperature=0.1,
+        )
+
+        crew_context = CrewContext()
+        self.planning_ks = crew_context.get_knowledge(
+            question, document_type="planning_info"
+        )
+        self.public_ks = crew_context.get_knowledge(
+            question, document_type="public_comments"
+        )
+        self.future_ks = crew_context.get_knowledge(
+            question, document_type="future_resident"
         )
 
     # Learn more about YAML configuration files here:
@@ -59,13 +67,6 @@ class CrewAi:
             llm=self.llm,
         )
 
-    @agent
-    def Local_Government_Representative(self) -> Agent:
-        return Agent(
-            config=self.agents_config["Local_Government_Representative"],
-            llm=self.llm,
-        )
-
     # To learn more about structured task outputs,
     # task dependencies, and task callbacks, check out the documentation:
     # https://docs.crewai.com/concepts/tasks#overview-of-a-task
@@ -73,36 +74,27 @@ class CrewAi:
     @task
     def Resident_Association_Member_Expertise(self) -> Task:
         return Task(
-            config=self.tasks_config["association_expertise"],
-            
+            config=self.tasks_config["association_expertise"], knowledge=self.public_ks
         )
 
     @task
     def Future_Resident_Association_Member_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["future_association_expertise"],
-            
+            knowledge=self.future_ks,
         )
 
     @task
     def Developer_Expertise(self) -> Task:
         return Task(
             config=self.tasks_config["application_expertise"],
-            
+            knowledge=self.planning_ks,
         )
 
     @task
     def Planning_Policy_Advisor_Expertise(self) -> Task:
         return Task(
-            config=self.tasks_config["policy_expertise"],
-            
-        )
-
-    @task
-    def Local_Government_Representative_Expertise(self) -> Task:
-        return Task(
-            config=self.tasks_config["local_government_expertise"],
-            
+            config=self.tasks_config["policy_expertise"], knowledge=self.planning_ks
         )
 
     @crew
