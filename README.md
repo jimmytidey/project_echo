@@ -43,7 +43,7 @@ google-generativeai and vertexai libraries are only needed if Gemini model is us
 Use the following command to launch the app in your browser.
 
 ```bash
-streamlit run home.py --server.runOnSave true
+streamlit run Home.py --server.runOnSave true
 ```
 
 ---
