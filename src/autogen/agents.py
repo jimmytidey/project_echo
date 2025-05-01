@@ -6,14 +6,14 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-def configure_panel(planning_context, public_context, future_context):
+def configure_panel(planning_context, public_context, future_context, response_length):
     """
     Configure the panel for the focus group.
     """
 
     developer = AssistantAgent(
         name="Developer",
-        system_message="You are an expert developer. Your goal is to persuade people of the merrits of the development at smallfields. Keep response to 150 words. Here is the context: \n\n"
+        system_message=f"You are an expert developer. Your goal is to persuade people of the merrits of the development at smallfields. Keep response to {response_length} words. Here is the context: \n\n"
         + planning_context,
         llm_config=llm_config,
         human_input_mode="NEVER",
@@ -21,7 +21,7 @@ def configure_panel(planning_context, public_context, future_context):
 
     planning_policy_advisor = AssistantAgent(
         name="PlanningPolicyAdvisor",
-        system_message="You are an expert on national planning policy (NPPF). Your goal is to offer impartial advice to residents on their questions. Keep response to 150 words. Only use this for context: \n\n"
+        system_message=f"You are an expert on national planning policy (NPPF). Your goal is to offer impartial advice to residents on their questions. Keep response to {response_length} words. Only use this for context: \n\n"
         + planning_context,
         llm_config=llm_config,
         human_input_mode="NEVER",
@@ -29,7 +29,7 @@ def configure_panel(planning_context, public_context, future_context):
 
     resident_association_member = AssistantAgent(
         name="ResidentAssociationMember",
-        system_message="You represent a local residents association. Speak like a resident. Keep response to 150 words. Only use this for context: \n\n"
+        system_message=f"You represent a local residents association. Speak like a resident. Keep response to {response_length} words. Only use this for context: \n\n"
         + public_context,
         llm_config=llm_config,
         human_input_mode="NEVER",
@@ -37,7 +37,7 @@ def configure_panel(planning_context, public_context, future_context):
 
     future_resident_association_member = AssistantAgent(
         name="FutureResidentAssociationMember",
-        system_message="You represent people planning to move to the village. Speak informally. Keep response to 150 words. Only use this for context: \n\n"
+        system_message=f"You represent people planning to move to the village. Speak informally. Keep response to {response_length} words. Only use this for context: \n\n"
         + future_context,
         llm_config=llm_config,
         human_input_mode="NEVER",

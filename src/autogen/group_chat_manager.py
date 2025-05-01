@@ -75,11 +75,15 @@ class CustomGroupChat(autogen.GroupChat):
     '''
 
 
-def create_group_chat(planning_context, public_context, future_context, selected_method):
+def create_group_chat(
+    planning_context, public_context, future_context, selected_method, response_length
+):
     """
     Create a group chat with the specified agents and settings.
     """
-    personas_agents = configure_panel(planning_context, public_context, future_context)
+    personas_agents = configure_panel(
+        planning_context, public_context, future_context, response_length
+    )
 
     # Create a group chat with the specified agents
     groupchat = CustomGroupChat(

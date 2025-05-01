@@ -2,7 +2,7 @@ association_expertise:
   description: >
     Answer {question} as a panel member offering your expertise to the question asker.
   expected_output: >
-    Keep answer to around 150 words or less.
+    Keep answer to around {response_length} words or less.
 
   agent: Resident_Association_Member
   output_file: output/Resident_Association_Member.md
@@ -11,7 +11,7 @@ future_association_expertise:
   description: >
     Answer {question} as a panel member offering your expertise to the question asker.
   expected_output: >
-    Keep answer to around 150 words or less.
+    Keep answer to around {response_length} words or less.
   agent: Future_Resident_Association_Member
   output_file: output/Future_Resident_Association_Member.md
 
@@ -21,7 +21,7 @@ application_expertise:
   expected_output: >
     The developers response to the users question.
     Write it so the words are coming from the developer.
-    Keep answer to 150 words.
+    Keep answer to {response_length} words.
   agent: Developer
   output_file: output/Developer.md
 
@@ -32,6 +32,6 @@ policy_expertise:
   expected_output: >
     The planning policy advisors response to users question.
     Write it so the words are coming from the planning policy advisor.
-    Keep answer to 150 words.
+    Keep answer to {response_length} words.
   agent: Planning_Policy_Advisor
   output_file: output/Planning_Policy_Advisor.md
