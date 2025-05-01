@@ -76,4 +76,31 @@ class Context:
     def get_context(self, question: str, document_type):
         documents = self.select_context_documents(question, document_type)
         context = self.concat_context_docs(documents, document_type)
-        return context
+
+        try:
+            with open(
+                f"knowledge/{document_type}_semantic_chunks/index.md",
+                "r",
+                encoding="utf-8",
+            ) as file:
+                index_content = file.read()
+                pattern = r"^## \[.*?\]\((.*?)\)\n\n(.*?)(?=^## \[|\Z)"
+                matches = re.findall(pattern, index_content, re.DOTALL | re.MULTILINE)
+
+            summaries_by_path = {
+                path.strip(): re.sub(r"^Tags:.*", "", summary, flags=re.MULTILINE).strip()
+                for path, summary in matches
+            }
+
+            metadata = []
+            for doc in documents:
+                metadata.append({
+                    "filename": doc,
+                    "summary": summaries_by_path.get(doc, "No summary available.")
+                })
+
+        except FileNotFoundError:
+            st.error("The file 'index.md' was not found.")
+            metadata = []
+
+        return context, metadata
