@@ -1,5 +1,5 @@
 from autogen import AssistantAgent, UserProxyAgent
-from .config import llm_config, gemini_config, chatgpt_config
+from .config import llm_config
 
 from dotenv import load_dotenv
 

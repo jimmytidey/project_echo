@@ -17,25 +17,3 @@ llm_config = {
     ],
     "temperature": 0.1,
 }
-
-gemini_config = {
-    "cache_seed": 42,
-    "config_list": [
-        {
-            "model": "gemini-1.5-pro",
-            "api_key": os.getenv("GEMINI_API_KEY"),
-            "api_type": "google",
-        }
-    ],
-}
-
-chatgpt_config = {
-    "config_list": [
-        {
-            "model": "gpt-4o",  # or "gpt-3.5-turbo"
-            "api_key": os.getenv(
-                "OPENAI_API_KEY"
-            ),  # replace with your actual key or use an env variable
-        }
-    ]
-}
