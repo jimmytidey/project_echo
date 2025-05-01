@@ -7,7 +7,7 @@ from autogen import Agent
 import random
 import uuid
 from src.autogen.agents import moderator_agent, configure_panel
-from .config import llm_config, chatgpt_config
+from .config import llm_config
 
 
 class CustomGroupChatManager(autogen.GroupChatManager):
@@ -53,28 +53,6 @@ class CustomGroupChatManager(autogen.GroupChatManager):
             f.write(formatted_message + "\n")
         return super()._process_received_message(message, sender, silent)
 
-
-class CustomGroupChat(autogen.GroupChat):
-    '''
-    @staticmethod
-    def custom_speaker_selection_func(
-        last_speaker: Agent, groupchat: autogen.GroupChat
-    ) -> Union[Agent, Literal["auto", "manual", "random", "round_robin"], None]:
-        if last_speaker == moderator_agent:
-            return random.choice(personas_agents)
-        else:
-            return random.choice([moderator_agent] + personas_agents)
-
-    select_speaker_message_template = """You are in a focus group. The following roles are available:
-                {roles}.
-                Read the following conversation.
-                Then select the next role from {agentlist} to play.
-                Only return the role.
-                DO NOT choose the previous role as the next role at any circumstance.
-                """
-    '''
-
-
 def create_group_chat(
     planning_context, public_context, future_context, selected_method, response_length
 ):
@@ -86,14 +64,14 @@ def create_group_chat(
     )
 
     # Create a group chat with the specified agents
-    groupchat = CustomGroupChat(
+    groupchat = autogen.GroupChat(
         agents=[moderator_agent] + personas_agents,
         messages=[],
         allow_repeat_speaker=False,
         # speaker_selection_method="random",
         speaker_selection_method=selected_method,
         max_round=15,
-        select_speaker_message_template=CustomGroupChat.select_speaker_message_template,
+        select_speaker_message_template=autogen.GroupChat.select_speaker_message_template,
     )
 
     return CustomGroupChatManager(groupchat=groupchat, llm_config=llm_config)

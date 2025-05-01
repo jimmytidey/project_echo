@@ -20,28 +20,23 @@ class FocusGroup:
     def run_chat(self, question: str, selected_method: str, response_length: int):
         st.markdown("### Chat responses:")
         if question:
-            if "chat_initiated" not in st.session_state:
-                st.session_state.chat_initiated = False
-                if not st.session_state.chat_initiated:
-                    context = Context()
-                    planning_context_string = context.get_context(
-                        question, "planning_info"
-                    )
-                    public_context_string = context.get_context(
-                        question, "public_comments"
-                    )
-                    future_context_string = context.get_context(
-                        question, "future_resident"
-                    )
-                    manager = create_group_chat(
-                        planning_context_string,
-                        public_context_string,
-                        future_context_string,
-                        selected_method,
-                        response_length,
-                    )
-                    moderator_agent.initiate_chat(
-                        manager, message="Question: " + question
-                    )
-
-                    st.session_state.chat_initiated = True
+            context = Context()
+            planning_context_string = context.get_context(
+                question, "planning_info"
+            )
+            public_context_string = context.get_context(
+                question, "public_comments"
+            )
+            future_context_string = context.get_context(
+                question, "future_resident"
+            )
+            manager = create_group_chat(
+                planning_context_string,
+                public_context_string,
+                future_context_string,
+                selected_method,
+                response_length,
+            )
+            moderator_agent.initiate_chat(
+                manager, message="Question: " + question
+            )

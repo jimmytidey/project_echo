@@ -7,13 +7,13 @@ association_expertise:
   agent: Resident_Association_Member
   output_file: output/Resident_Association_Member.md
 
-future_association_expertise:
-  description: >
-    Answer {question} as a panel member offering your expertise to the question asker.
-  expected_output: >
-    Keep answer to around {response_length} words or less.
-  agent: Future_Resident_Association_Member
-  output_file: output/Future_Resident_Association_Member.md
+# future_association_expertise:
+#   description: >
+#     Answer {question} as a panel member offering your expertise to the question asker.
+#   expected_output: >
+#     Keep answer to around {response_length} words or less.
+#   agent: Future_Resident_Association_Member
+#   output_file: output/Future_Resident_Association_Member.md
 
 application_expertise:
   description: >

@@ -1,9 +1,1 @@
-*Developer*
-
-We understand the concerns regarding the potential increase in traffic due to the addition of 50 new homes in Smallfield. To address these concerns, we have planned several mitigation measures to ensure the infrastructure can handle the increased traffic efficiently and safely. 
-
-Firstly, we will be improving the existing road infrastructure, including upgrading roads and intersections to facilitate smoother traffic flow. Secondly, we will implement traffic calming measures such as speed bumps, pedestrian crossings, and traffic lights to enhance road safety and manage vehicle speeds. 
-
-Additionally, we are committed to enhancing public transport options by increasing the frequency and routes of buses, which will help reduce reliance on personal vehicles. Lastly, we will develop dedicated cycle lanes and pedestrian pathways to encourage non-motorized transport, promoting a healthier and more sustainable community.
-
-These measures are designed to maintain the quality of life for current residents while supporting the sustainable growth of Smallfield.
+We fully understand and appreciate the concerns regarding traffic congestion and road safety raised by local residents. Our development proposal includes a comprehensive traffic impact assessment conducted by independent experts, which carefully considers peak hour flows and cumulative effects. We are committed to implementing robust mitigation measures, including improvements to local road infrastructure, enhanced pedestrian and cycling routes, and collaboration with public transport providers to increase service frequency and accessibility. Additionally, we plan to introduce traffic calming measures near schools and community facilities to ensure safety. Our design also incorporates sufficient parking solutions to prevent overspill onto narrow lanes. We believe these measures will not only manage traffic effectively but also promote sustainable travel options, reducing reliance on private vehicles. Our goal is to enhance the community’s quality of life while supporting responsible growth, and we welcome ongoing dialogue to address any further concerns.

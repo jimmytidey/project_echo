@@ -1,5 +1,5 @@
 from autogen import AssistantAgent, UserProxyAgent
-from .config import llm_config, gemini_config, chatgpt_config
+from .config import llm_config
 
 from dotenv import load_dotenv
 
@@ -35,19 +35,19 @@ def configure_panel(planning_context, public_context, future_context, response_l
         human_input_mode="NEVER",
     )
 
-    future_resident_association_member = AssistantAgent(
-        name="FutureResidentAssociationMember",
-        system_message=f"You represent people planning to move to the village. Speak informally. Keep response to {response_length} words. Only use this for context: \n\n"
-        + future_context,
-        llm_config=llm_config,
-        human_input_mode="NEVER",
-    )
+    # future_resident_association_member = AssistantAgent(
+    #     name="FutureResidentAssociationMember",
+    #     system_message=f"You represent people planning to move to the village. Speak informally. Keep response to {response_length} words. Only use this for context: \n\n"
+    #     + future_context,
+    #     llm_config=llm_config,
+    #     human_input_mode="NEVER",
+    # )
 
     personas_agents = [
         developer,
         planning_policy_advisor,
         resident_association_member,
-        future_resident_association_member,
+        # future_resident_association_member,
     ]
 
     return personas_agents
