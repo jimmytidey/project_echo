@@ -46,12 +46,12 @@ class CrewAi:
             llm=self.llm,
         )
 
-    @agent
-    def Future_Resident_Association_Member(self) -> Agent:
-        return Agent(
-            config=self.agents_config["Future_Resident_Association_Member"],
-            llm=self.llm,
-        )
+    # @agent
+    # def Future_Resident_Association_Member(self) -> Agent:
+    #     return Agent(
+    #         config=self.agents_config["Future_Resident_Association_Member"],
+    #         llm=self.llm,
+    #     )
 
     @agent
     def Developer(self) -> Agent:
@@ -77,12 +77,12 @@ class CrewAi:
             config=self.tasks_config["association_expertise"], knowledge=self.public_ks
         )
 
-    @task
-    def Future_Resident_Association_Member_Expertise(self) -> Task:
-        return Task(
-            config=self.tasks_config["future_association_expertise"],
-            knowledge=self.future_ks,
-        )
+    # @task
+    # def Future_Resident_Association_Member_Expertise(self) -> Task:
+    #     return Task(
+    #         config=self.tasks_config["future_association_expertise"],
+    #         knowledge=self.future_ks,
+    #     )
 
     @task
     def Developer_Expertise(self) -> Task:

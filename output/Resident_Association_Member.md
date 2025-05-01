@@ -1,10 +1,1 @@
-*Resident Association Representative*
-
-The significant increase in traffic from the additional 50 homes is a major concern for local residents. The current infrastructure is already strained, and the proposed development will exacerbate this issue. We urge the planning committee to consider the following mitigation measures:
-
-1. **Improvement of Road Infrastructure**: Upgrading existing roads and intersections to handle increased traffic flow efficiently.
-2. **Traffic Calming Measures**: Implementing speed bumps, pedestrian crossings, and traffic lights to ensure safety and manage traffic speed.
-3. **Public Transport Enhancement**: Increasing the frequency and routes of public transport to reduce the reliance on personal vehicles.
-4. **Cycle and Pedestrian Paths**: Developing dedicated cycle lanes and pedestrian pathways to encourage non-motorized transport.
-
-These measures are essential to maintain the quality of life for current residents and ensure the sustainable development of Smallfields.
+As a local resident, I share significant concerns about the traffic impact of the proposed Smallfields development. The combined Summary of Smallfield Resident Objections highlights that increased traffic congestion is a major worry, particularly on already busy local roads which are not designed to handle a substantial rise in vehicle numbers. The proposal’s traffic assessments appear to underestimate peak hour flows and do not fully address the cumulative impact on road safety, especially near schools and community facilities. Additionally, the lack of adequate public transport options means most residents will rely on cars, exacerbating congestion and pollution. The local infrastructure, including narrow lanes and limited parking, is unlikely to cope with the additional demand. Therefore, any approval should require robust traffic mitigation measures, such as improved public transport links, traffic calming, and safe pedestrian routes, to protect the quality of life for existing residents and maintain road safety standards.
