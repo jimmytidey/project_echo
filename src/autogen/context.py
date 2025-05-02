@@ -1,7 +1,15 @@
 import json
 import re
 import streamlit as st
-from src.autogen.agents import librarian_agent
+from .config import llm_config, document_type_map
+from autogen import AssistantAgent
+
+librarian_agent = AssistantAgent(
+    name="Librarian",
+    system_message="You are an assistant that selects relevant documents based on a user's question and provided content.",
+    llm_config=llm_config,
+    human_input_mode="NEVER",
+)
 
 
 class Context:
@@ -77,3 +85,13 @@ class Context:
         documents = self.select_context_documents(question, document_type)
         context = self.concat_context_docs(documents, document_type)
         return context
+
+    def get_selected_context(self, agent_kb_selections, question):
+        unique_kbs = set(
+            kb for selections in agent_kb_selections.values() for kb in selections
+        )
+        kb_context_map = {
+            kb: self.get_context(question, document_type_map[kb]) for kb in unique_kbs
+        }
+
+        return kb_context_map

@@ -1,64 +1,40 @@
 from autogen import AssistantAgent, UserProxyAgent
-from .config import llm_config
+from .context import Context
+from .config import llm_config, agent_intros
 
 from dotenv import load_dotenv
 
 load_dotenv()
 
 
-def configure_panel(planning_context, public_context, future_context, response_length):
+def configure_panel(question, agent_kb_selections, response_length):
     """
     Configure the panel for the focus group.
     """
+    personas_agents_dict = {}
 
-    developer = AssistantAgent(
-        name="Developer",
-        system_message=f"You are an expert developer. Your goal is to persuade people of the merrits of the development at smallfields. Keep response to {response_length} words. Here is the context: \n\n"
-        + planning_context,
-        llm_config=llm_config,
-        human_input_mode="NEVER",
-    )
+    context = Context()
+    kb_context_map = context.get_selected_context(agent_kb_selections, question)
 
-    planning_policy_advisor = AssistantAgent(
-        name="PlanningPolicyAdvisor",
-        system_message=f"You are an expert on national planning policy (NPPF). Your goal is to offer impartial advice to residents on their questions. Keep response to {response_length} words. Only use this for context: \n\n"
-        + planning_context,
-        llm_config=llm_config,
-        human_input_mode="NEVER",
-    )
+    # Configure agents using agents intros and selected knowledge base for context
+    for agent_name in agent_kb_selections:
+        selected_kbs = agent_kb_selections[agent_name]
+        combined_context = " ".join(kb_context_map[kb] for kb in selected_kbs)
+        system_message = (
+            f"{agent_intros[agent_name]}\n"
+            f"Keep response to {response_length}. Only use this for context: {combined_context}"
+        )
 
-    resident_association_member = AssistantAgent(
-        name="ResidentAssociationMember",
-        system_message=f"You represent a local residents association. Speak like a resident. Keep response to {response_length} words. Only use this for context: \n\n"
-        + public_context,
-        llm_config=llm_config,
-        human_input_mode="NEVER",
-    )
-
-    # future_resident_association_member = AssistantAgent(
-    #     name="FutureResidentAssociationMember",
-    #     system_message=f"You represent people planning to move to the village. Speak informally. Keep response to {response_length} words. Only use this for context: \n\n"
-    #     + future_context,
-    #     llm_config=llm_config,
-    #     human_input_mode="NEVER",
-    # )
-
-    personas_agents = [
-        developer,
-        planning_policy_advisor,
-        resident_association_member,
-        # future_resident_association_member,
-    ]
+        personas_agents_dict[agent_name] = AssistantAgent(
+            name=agent_name,
+            system_message=system_message,
+            llm_config=llm_config,
+            human_input_mode="NEVER",
+        )
+    personas_agents = list(personas_agents_dict.values())
 
     return personas_agents
 
-
-librarian_agent = AssistantAgent(
-    name="Librarian",
-    system_message="You are an assistant that selects relevant documents based on a user's question and provided content.",
-    llm_config=llm_config,
-    human_input_mode="NEVER",
-)
 
 chunking_agent = AssistantAgent(
     name="Chunker",

@@ -17,26 +17,19 @@ class FocusGroup:
             code_execution_config={"use_docker": False},
         )
 
-    def run_chat(self, question: str, selected_method: str, response_length: int):
+    def run_chat(
+        self,
+        question: str,
+        selected_method: str,
+        response_length: int,
+        agent_kb_selections,
+    ):
         st.markdown("### Chat responses:")
         if question:
-            context = Context()
-            planning_context_string = context.get_context(
-                question, "planning_info"
-            )
-            public_context_string = context.get_context(
-                question, "public_comments"
-            )
-            future_context_string = context.get_context(
-                question, "future_resident"
-            )
             manager = create_group_chat(
-                planning_context_string,
-                public_context_string,
-                future_context_string,
+                question,
+                agent_kb_selections,
                 selected_method,
                 response_length,
             )
-            moderator_agent.initiate_chat(
-                manager, message="Question: " + question
-            )
+            moderator_agent.initiate_chat(manager, message="Question: " + question)
