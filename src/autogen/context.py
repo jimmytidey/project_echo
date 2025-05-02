@@ -5,6 +5,25 @@ from src.autogen.agents import librarian_agent
 
 
 class Context:
+    def __init__(self):
+        # Define default librarian prompt template
+        self.default_librarian_prompt = """
+            User Question: {question}
+
+            Below is a list of documents and their summaries:
+            {entries}
+
+            Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. 
+            Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
+            """
+        
+        # Dictionary to store custom prompts for different agent types
+        self.custom_librarian_prompts = {}
+
+    def set_librarian_prompt(self, document_type, prompt_template):
+        """Set a custom prompt template for a specific document type"""
+        self.custom_librarian_prompts[document_type] = prompt_template
+
     def select_context_documents(self, question: str, document_type):
         # Read index.md
         try:
@@ -28,16 +47,15 @@ class Context:
         except FileNotFoundError:
             st.error("The file 'index.md' was not found.")
             return
-
-        # Construct prompt
-        prompt = f"""
-            User Question: {question}
-
-            Below is a list of documents and their summaries:
-            {json.dumps(entries, indent=2)}
-
-            Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
-            """
+     
+        prompt_template = self.custom_librarian_prompts.get(
+            document_type, self.default_librarian_prompt
+        )        
+       
+        prompt = prompt_template.format(
+            question=question, 
+            entries=json.dumps(entries, indent=2)
+        )
 
         messages = [{"role": "user", "content": prompt}]
         response = librarian_agent.generate_reply(
