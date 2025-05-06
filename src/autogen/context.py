@@ -143,12 +143,47 @@ class Context:
         kb_summary_map = {}
 
         for kb in unique_kbs:
-            context, metadata = self.get_context(question, document_type_map[kb])
-            kb_context_map[kb] = context
-            kb_summary_map[kb] = metadata
+            documents = self.select_context_documents(question, document_type_map[kb])
+            if documents:
+                context = self.concat_context_docs(documents, document_type_map[kb])
+                kb_context_map[kb] = context
+               
+                try:
+                    with open(
+                        f"knowledge/{document_type_map[kb]}_semantic_chunks/index.md",
+                        "r",
+                        encoding="utf-8",
+                    ) as file:
+                        index_content = file.read()
+                        pattern = r"^## \[.*?\]\((.*?)\)\n\n(.*?)(?=^## \[|\Z)"
+                        matches = re.findall(pattern, index_content, re.DOTALL | re.MULTILINE)
+
+                    summaries_by_path = {
+                        path.strip(): re.sub(
+                            r"^Tags:.*", "", summary, flags=re.MULTILINE
+                        ).strip()
+                        for path, summary in matches
+                    }
+
+                    metadata = []
+                    for doc in documents:
+                        metadata.append(
+                            {
+                                "filename": doc,
+                                "summary": summaries_by_path.get(doc, "No summary available."),
+                            }
+                        )
+                    kb_summary_map[kb] = metadata
+
+                except FileNotFoundError:
+                    st.error(f"The index file for {document_type_map[kb]} was not found.")
+                    kb_summary_map[kb] = []
+            else:
+                kb_context_map[kb] = ""
+                kb_summary_map[kb] = []
 
         agent_docs = {
-            agent_name: [doc for kb in selected_kbs for doc in kb_summary_map[kb]]
+            agent_name: [doc for kb in selected_kbs for doc in kb_summary_map.get(kb, [])]
             for agent_name, selected_kbs in agent_kb_selections.items()
         }
 
