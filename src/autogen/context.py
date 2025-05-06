@@ -24,7 +24,7 @@ class Context:
             Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. 
             Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
             """
-        
+
         # Dictionary to store custom prompts for different agent types
         self.custom_librarian_prompts = {}
 
@@ -55,14 +55,13 @@ class Context:
         except FileNotFoundError:
             st.error("The file 'index.md' was not found.")
             return
-     
+
         prompt_template = self.custom_librarian_prompts.get(
             document_type, self.default_librarian_prompt
-        )        
-       
+        )
+
         prompt = prompt_template.format(
-            question=question, 
-            entries=json.dumps(entries, indent=2)
+            question=question, entries=json.dumps(entries, indent=2)
         )
 
         messages = [{"role": "user", "content": prompt}]
@@ -114,16 +113,20 @@ class Context:
                 matches = re.findall(pattern, index_content, re.DOTALL | re.MULTILINE)
 
             summaries_by_path = {
-                path.strip(): re.sub(r"^Tags:.*", "", summary, flags=re.MULTILINE).strip()
+                path.strip(): re.sub(
+                    r"^Tags:.*", "", summary, flags=re.MULTILINE
+                ).strip()
                 for path, summary in matches
             }
 
             metadata = []
             for doc in documents:
-                metadata.append({
-                    "filename": doc,
-                    "summary": summaries_by_path.get(doc, "No summary available.")
-                })
+                metadata.append(
+                    {
+                        "filename": doc,
+                        "summary": summaries_by_path.get(doc, "No summary available."),
+                    }
+                )
 
         except FileNotFoundError:
             st.error("The file 'index.md' was not found.")
@@ -135,8 +138,18 @@ class Context:
         unique_kbs = set(
             kb for selections in agent_kb_selections.values() for kb in selections
         )
-        kb_context_map = {
-            kb: self.get_context(question, document_type_map[kb]) for kb in unique_kbs
+
+        kb_context_map = {}
+        kb_summary_map = {}
+
+        for kb in unique_kbs:
+            context, metadata = self.get_context(question, document_type_map[kb])
+            kb_context_map[kb] = context
+            kb_summary_map[kb] = metadata
+
+        agent_docs = {
+            agent_name: [doc for kb in selected_kbs for doc in kb_summary_map[kb]]
+            for agent_name, selected_kbs in agent_kb_selections.items()
         }
 
-        return kb_context_map
+        return kb_context_map, agent_docs

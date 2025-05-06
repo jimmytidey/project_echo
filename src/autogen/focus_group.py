@@ -64,21 +64,10 @@ class FocusGroup:
                 Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
                 """,
             )
-            
-            planning_context_string, planning_docs = context.get_context(
-                question, "planning_info"
-            )
-            public_context_string, public_docs = context.get_context(
-                question, "public_comments"
-            )
-            future_context_string = context.get_context(
-                question, "future_resident"
-            )
-            st.session_state["agent_docs"] = {
-            "Developer": planning_docs,
-            "PlanningPolicyAdvisor": planning_docs,
-            "ResidentAssociationMember": public_docs,
-            }
+            context = Context()
+            st.session_state["agent_docs"] = context.get_selected_context(
+                agent_kb_selections, question
+            )[1]
             manager = create_group_chat(
                 question,
                 agent_kb_selections,

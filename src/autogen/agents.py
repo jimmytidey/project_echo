@@ -14,7 +14,7 @@ def configure_panel(question, agent_kb_selections, response_length):
     personas_agents_dict = {}
 
     context = Context()
-    kb_context_map = context.get_selected_context(agent_kb_selections, question)
+    kb_context_map = context.get_selected_context(agent_kb_selections, question)[0]
 
     # Configure agents using agents intros and selected knowledge base for context
     for agent_name in agent_kb_selections:
