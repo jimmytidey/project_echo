@@ -59,3 +59,14 @@ if (
 ):
     fg = FocusGroup()
     fg.run_chat(question, selected_method, response_length, agent_kb_selections)
+
+if "agent_docs" in st.session_state:
+    st.markdown("### 📁 Documents Used by Each Agent")
+    for agent_name, docs in st.session_state["agent_docs"].items():
+        with st.expander(f"🔍 {agent_name} - Documents Used"):
+            if not docs:
+                st.markdown("_No documents used._")
+            for doc in docs:
+                st.markdown(f"**Filename**: `{doc['filename']}`")
+                st.markdown(f"**Summary**: {doc['summary']}")
+                st.markdown("---")
