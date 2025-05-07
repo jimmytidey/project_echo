@@ -68,13 +68,7 @@ class Context:
         else:
             prompt_template = self.default_librarian_prompt
 
-        # Commented out entries to be able to see prompts but will need added back
-        prompt = prompt_template.format(question=question, entries="")
-                                        #json.dumps(entries, indent=2))
-        
-        print(f"\n----- Prompt for agent: {agent_name} | KB: {document_type} -----\n")
-        print(prompt)
-        print("\n------------------------------------------------------------\n")
+        prompt = prompt_template.format(question=question, entries=json.dumps(entries, indent=2))
 
         messages = [{"role": "user", "content": prompt}]
         response = librarian_agent.generate_reply(

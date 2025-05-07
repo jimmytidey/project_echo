@@ -26,13 +26,7 @@ class FocusGroup:
     ):
         st.markdown("### Chat responses:")
         if question:
-            context = Context()
 
-            context.set_librarian_prompt("PlanningPolicyAdvisor", "planning_info", "Focus on the NPPF documentation")
-
-            st.session_state["agent_docs"] = context.get_selected_context(
-                agent_kb_selections, question
-            )[1]
             manager = create_group_chat(
                 question,
                 agent_kb_selections,

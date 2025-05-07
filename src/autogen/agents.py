@@ -1,5 +1,6 @@
 from autogen import AssistantAgent, UserProxyAgent
 from .context import Context
+import streamlit as st
 from .config import llm_config, agent_intros
 
 from dotenv import load_dotenv
@@ -14,7 +15,12 @@ def configure_panel(question, agent_kb_selections, response_length):
     personas_agents_dict = {}
 
     context = Context()
-    kb_context_map = context.get_selected_context(agent_kb_selections, question)[0]
+    context.set_librarian_prompt("Developer", "planning_info", "Focus on the documentation for the envrionmental assessment")
+    
+    kb_context_map, kb_summary_map = context.get_selected_context(agent_kb_selections, question)
+    
+    st.session_state["agent_docs"] = kb_summary_map
+
 
     # Configure agents using agents intros and selected knowledge base for context
     for agent_name in agent_kb_selections:
