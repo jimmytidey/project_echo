@@ -24,7 +24,6 @@ class FocusGroup:
         response_length: int,
         agent_kb_selections,
     ):
-        st.markdown("### Chat responses:")
         if question:
 
             manager = create_group_chat(
@@ -33,4 +32,15 @@ class FocusGroup:
                 selected_method,
                 response_length,
             )
+            if "agent_docs" in st.session_state:
+                st.markdown("### 📁 Documents Used by Each Agent")
+                for agent_name, docs in st.session_state["agent_docs"].items():
+                    with st.expander(f"🔍 {agent_name} - Documents Used"):
+                        if not docs:
+                            st.markdown("_No documents used._")
+                        for doc in docs:
+                            st.markdown(f"**Filename**: `{doc['filename']}`")
+                            st.markdown(f"**Summary**: {doc['summary']}")
+                            st.markdown("---")
+            st.markdown("### Chat responses:")
             moderator_agent.initiate_chat(manager, message="Question: " + question)
