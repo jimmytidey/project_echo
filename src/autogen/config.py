@@ -17,3 +17,24 @@ llm_config = {
     ],
     "temperature": 0.1,
 }
+
+# System message specific to agents
+agent_intros = {
+    "Developer": "You are an expert developer. Your goal is to persuade people of the merrits of the development at smallfields.",
+    "PlanningPolicyAdvisor": "You are an expert on national planning policy (NPPF). Your goal is to offer impartial advice to residents on their questions.",
+    "ResidentAssociationMember": "You represent a local residents association. Speak like a resident.",
+}
+
+# Mapping how knowledge bases are displayed in UI for selection and how filepaths are named in knowledge folder
+document_type_map = {
+    "Planning Information": "planning_info",
+    "Public Comments": "public_comments",
+    "Aesthetic": "aesthetic",
+}
+
+# Mapping agents to their default knowledge base
+agent_default_kbs = {
+    "Developer": ["Planning Information"],
+    "PlanningPolicyAdvisor": ["Planning Information"],
+    "ResidentAssociationMember": ["Public Comments"],
+}

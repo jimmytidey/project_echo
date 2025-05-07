@@ -1,7 +1,15 @@
 import json
 import re
 import streamlit as st
-from src.autogen.agents import librarian_agent
+from .config import llm_config, document_type_map
+from autogen import AssistantAgent
+
+librarian_agent = AssistantAgent(
+    name="Librarian",
+    system_message="You are an assistant that selects relevant documents based on a user's question and provided content.",
+    llm_config=llm_config,
+    human_input_mode="NEVER",
+)
 
 
 class Context:
@@ -16,15 +24,16 @@ class Context:
             Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. 
             Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
             """
-        
+
         # Dictionary to store custom prompts for different agent types
         self.custom_librarian_prompts = {}
 
-    def set_librarian_prompt(self, document_type, prompt_template):
-        """Set a custom prompt template for a specific document type"""
-        self.custom_librarian_prompts[document_type] = prompt_template
+    def set_librarian_prompt(self, agent_name, document_type, prompt_template):
+        if agent_name not in self.custom_librarian_prompts:
+            self.custom_librarian_prompts[agent_name] = {}
+        self.custom_librarian_prompts[agent_name][document_type] = prompt_template
 
-    def select_context_documents(self, question: str, document_type):
+    def select_context_documents(self, question: str, document_type, agent_name):
         # Read index.md
         try:
             with open(
@@ -47,15 +56,19 @@ class Context:
         except FileNotFoundError:
             st.error("The file 'index.md' was not found.")
             return
-     
-        prompt_template = self.custom_librarian_prompts.get(
-            document_type, self.default_librarian_prompt
-        )        
-       
-        prompt = prompt_template.format(
-            question=question, 
-            entries=json.dumps(entries, indent=2)
+        
+        custom_prompt = (
+            self.custom_librarian_prompts
+            .get(agent_name, {})
+            .get(document_type, None)
         )
+        
+        if custom_prompt:
+            prompt_template = self.default_librarian_prompt + "\n\n" + custom_prompt
+        else:
+            prompt_template = self.default_librarian_prompt
+
+        prompt = prompt_template.format(question=question, entries=json.dumps(entries, indent=2))
 
         messages = [{"role": "user", "content": prompt}]
         response = librarian_agent.generate_reply(
@@ -91,34 +104,59 @@ class Context:
 
         return context
 
-    def get_context(self, question: str, document_type):
-        documents = self.select_context_documents(question, document_type)
-        context = self.concat_context_docs(documents, document_type)
 
-        try:
-            with open(
-                f"knowledge/{document_type}_semantic_chunks/index.md",
-                "r",
-                encoding="utf-8",
-            ) as file:
-                index_content = file.read()
-                pattern = r"^## \[.*?\]\((.*?)\)\n\n(.*?)(?=^## \[|\Z)"
-                matches = re.findall(pattern, index_content, re.DOTALL | re.MULTILINE)
+    def get_selected_context(self, agent_kb_selections, question):
+        
+        kb_context_map = {}
+        kb_summary_map = {}
+            
 
-            summaries_by_path = {
-                path.strip(): re.sub(r"^Tags:.*", "", summary, flags=re.MULTILINE).strip()
-                for path, summary in matches
-            }
+        for agent_name, selected_kbs in agent_kb_selections.items():
+            for kb in selected_kbs:
 
-            metadata = []
-            for doc in documents:
-                metadata.append({
-                    "filename": doc,
-                    "summary": summaries_by_path.get(doc, "No summary available.")
-                })
+                documents = self.select_context_documents(question, document_type_map[kb], agent_name)
+                if documents:
+                    context = self.concat_context_docs(documents, document_type_map[kb])
+                    kb_context_map[kb] = context
+                
+                    try:
+                        with open(
+                            f"knowledge/{document_type_map[kb]}_semantic_chunks/index.md",
+                            "r",
+                            encoding="utf-8",
+                        ) as file:
+                            index_content = file.read()
+                            pattern = r"^## \[.*?\]\((.*?)\)\n\n(.*?)(?=^## \[|\Z)"
+                            matches = re.findall(pattern, index_content, re.DOTALL | re.MULTILINE)
 
-        except FileNotFoundError:
-            st.error("The file 'index.md' was not found.")
-            metadata = []
+                        summaries_by_path = {
+                            path.strip(): re.sub(
+                                r"^Tags:.*", "", summary, flags=re.MULTILINE
+                            ).strip()
+                            for path, summary in matches
+                        }
 
-        return context, metadata
+                        metadata = []
+                        for doc in documents:
+                            metadata.append(
+                                {
+                                    "filename": doc,
+                                    "summary": summaries_by_path.get(doc, "No summary available."),
+                                }
+                            )
+                        kb_summary_map[kb] = metadata
+
+                    except FileNotFoundError:
+                        st.error(f"The index file for {document_type_map[kb]} was not found.")
+                        kb_summary_map[kb] = []
+                else:
+                    kb_context_map[kb] = ""
+                    kb_summary_map[kb] = []
+                    
+            agent_docs = {
+                    agent_name: [doc for kb in selected_kbs for doc in kb_summary_map.get(kb, [])]
+                    for agent_name, selected_kbs in agent_kb_selections.items()
+                }
+
+
+        return kb_context_map, agent_docs

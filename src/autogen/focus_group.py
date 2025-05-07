@@ -17,69 +17,20 @@ class FocusGroup:
             code_execution_config={"use_docker": False},
         )
 
-    def run_chat(self, question: str, selected_method: str, response_length: int):
+    def run_chat(
+        self,
+        question: str,
+        selected_method: str,
+        response_length: int,
+        agent_kb_selections,
+    ):
         st.markdown("### Chat responses:")
         if question:
-            context = Context()
 
-            context.set_librarian_prompt(
-                "planning_info",
-                """
-                User Question: {question}
-
-                Below is a list of documents and their summaries:
-                {entries}
-
-                Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. 
-                Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
-                """,
-            )
-            context.set_librarian_prompt(
-                "public_comments",
-                """
-                User Question: {question}
-
-                Below is a list of documents and their summaries:
-                {entries}
-
-                Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. 
-                Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
-                """,
-            )
-            context.set_librarian_prompt(
-                "future_resident",
-                """
-                User Question: {question}
-
-                Below is a list of documents and their summaries:
-                {entries}
-
-                Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. 
-                Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
-                """,
-            )
-            
-            planning_context_string, planning_docs = context.get_context(
-                question, "planning_info"
-            )
-            public_context_string, public_docs = context.get_context(
-                question, "public_comments"
-            )
-            future_context_string = context.get_context(
-                question, "future_resident"
-            )
-            st.session_state["agent_docs"] = {
-            "Developer": planning_docs,
-            "PlanningPolicyAdvisor": planning_docs,
-            "ResidentAssociationMember": public_docs,
-            }
             manager = create_group_chat(
-                planning_context_string,
-                public_context_string,
-                future_context_string,
+                question,
+                agent_kb_selections,
                 selected_method,
                 response_length,
             )
-            moderator_agent.initiate_chat(
-                manager, message="Question: " + question
-            )
+            moderator_agent.initiate_chat(manager, message="Question: " + question)
