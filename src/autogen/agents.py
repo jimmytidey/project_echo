@@ -15,7 +15,7 @@ def configure_panel(question, agent_kb_selections, response_length):
     personas_agents_dict = {}
 
     context = Context()
-    context.set_librarian_prompt("Developer", "planning_info", "Focus on the documentation for the envrionmental assessment")
+    context.set_librarian_prompt("PlanningPolicyAdvisor", "planning_info", "Focus on the documentation relating to the NPPF")
     
     kb_context_map, kb_summary_map = context.get_selected_context(agent_kb_selections, question)
     
