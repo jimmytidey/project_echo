@@ -1,7 +1,7 @@
 import json
 import re
 import streamlit as st
-from .config import llm_config, document_type_map
+from .config import llm_config, document_type_map, AGENT_KB_CONFIG
 from autogen import AssistantAgent
 
 librarian_agent = AssistantAgent(
@@ -21,7 +21,7 @@ class Context:
             Below is a list of documents and their summaries:
             {entries}
 
-            Based on the summaries, return a list (up to 15) of the most relevant document file paths to the question. 
+            Based on the summaries, return a list (up to {n_docs}) of the most relevant document file paths to the question. 
             Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
             """
 
@@ -29,6 +29,27 @@ class Context:
         self.custom_librarian_prompts = {}
 
         self.agent_n_docs = {}
+
+        self.custom_librarian_prompts = {}
+        self.agent_n_docs = {}
+        self.agent_kb_selections = {}
+
+        # When loading config
+        for agent, kb_data in AGENT_KB_CONFIG.items():
+            self.custom_librarian_prompts[agent] = {}
+            self.agent_n_docs[agent] = {}
+            self.agent_kb_selections[agent] = []
+
+            for user_kb_name, config in kb_data.items():
+                internal_kb = document_type_map.get(user_kb_name)
+                if not internal_kb:
+                    continue  # or log an error
+
+                self.agent_kb_selections[agent].append(user_kb_name)
+                self.custom_librarian_prompts[agent][internal_kb] = config.get(
+                    "custom_prompt", ""
+                )
+                self.agent_n_docs[agent][internal_kb] = config.get("n_docs", 5)
 
     def set_librarian_prompt(
         self, agent_name, document_type, prompt_template, n_docs=5

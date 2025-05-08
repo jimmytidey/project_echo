@@ -38,3 +38,28 @@ agent_default_kbs = {
     "PlanningPolicyAdvisor": ["Planning Information"],
     "ResidentAssociationMember": ["Public Comments"],
 }
+
+AGENT_KB_CONFIG = {
+    "Developer": {
+        "Planning Information": {
+            "custom_prompt": "Custom prompt for Agent1 and KB1",
+            "n_docs": 3,
+        },
+        "Public Comments": {
+            "custom_prompt": "Another custom prompt for Agent1 and KB2",
+            "n_docs": 4,
+        },
+    },
+    "PlanningPolicyAdvisor": {
+        "Planning Information": {
+            "custom_prompt": "Custom prompt for Agent2 and KB1",
+            "n_docs": 5,
+        }
+    },
+    "ResidentAssociationMember": {
+        "Public Comments": {
+            "custom_prompt": "Custom prompt for Agent2 and KB1",
+            "n_docs": 5,
+        }
+    },
+}

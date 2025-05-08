@@ -22,13 +22,10 @@ class FocusGroup:
         question: str,
         selected_method: str,
         response_length: int,
-        agent_kb_selections,
     ):
         if question:
-
             manager = create_group_chat(
                 question,
-                agent_kb_selections,
                 selected_method,
                 response_length,
             )

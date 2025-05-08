@@ -8,19 +8,14 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-def configure_panel(question, agent_kb_selections, response_length):
+def configure_panel(question, response_length):
     """
     Configure the panel for the focus group.
     """
     personas_agents_dict = {}
 
     context = Context()
-    context.set_librarian_prompt(
-        "PlanningPolicyAdvisor",
-        "planning_info",
-        "Focus on the documentation relating to the NPPF",
-        10,
-    )
+    agent_kb_selections = context.agent_kb_selections
 
     kb_context_map, kb_summary_map = context.get_selected_context(
         agent_kb_selections, question
