@@ -135,13 +135,14 @@ class Context:
 
     def get_selected_context(self, agent_kb_selections, question):
         kb_context_map = {}
-        kb_summary_map = {}
+        agent_docs_map = {}
 
         for agent_name, selected_kbs in agent_kb_selections.items():
             for kb in selected_kbs:
                 documents = self.select_context_documents(question, kb, agent_name)
                 if documents:
                     context = self.concat_context_docs(documents, kb)
+
                     kb_context_map[kb] = context
 
                     try:
@@ -163,30 +164,23 @@ class Context:
                             for path, summary in matches
                         }
 
-                        metadata = []
-                        for doc in documents:
-                            metadata.append(
-                                {
-                                    "filename": f"{kb}_semantic_chunks/{doc}",
-                                    "summary": summaries_by_path.get(
-                                        doc, "No summary available."
-                                    ),
-                                }
-                            )
-                        kb_summary_map[kb] = metadata
+                        metadata = [
+                            {
+                                "filename": f"{kb}_semantic_chunks/{doc}",
+                                "summary": summaries_by_path.get(
+                                    doc, "No summary available."
+                                ),
+                            }
+                            for doc in documents
+                        ]
+
+                        if agent_name not in agent_docs_map:
+                            agent_docs_map[agent_name] = []
+                        agent_docs_map[agent_name].extend(metadata)
 
                     except FileNotFoundError:
                         st.error(f"The index file for {kb} was not found.")
-                        kb_summary_map[kb] = []
                 else:
                     kb_context_map[kb] = ""
-                    kb_summary_map[kb] = []
 
-            agent_docs = {
-                agent_name: [
-                    doc for kb in selected_kbs for doc in kb_summary_map.get(kb, [])
-                ]
-                for agent_name, selected_kbs in agent_kb_selections.items()
-            }
-
-        return kb_context_map, agent_docs
+        return kb_context_map, agent_docs_map
