@@ -92,9 +92,6 @@ class Context:
         prompt = prompt_template.format(
             question=question, entries=json.dumps(entries, indent=2), n_docs=n_docs
         )
-        print(agent_name)
-        print(document_type)
-        print(self.agent_n_docs)
 
         messages = [{"role": "user", "content": prompt}]
         response = librarian_agent.generate_reply(
