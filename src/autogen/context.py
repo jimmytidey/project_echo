@@ -37,7 +37,7 @@ class Context:
             "ResidentAssociationMember": {
                 "type1": "Prompt text for agent2 and type1"
             }            
-        }
+        } 
 
     def set_librarian_prompt(self, agent_name, document_type, prompt_template):
         if agent_name not in self.custom_librarian_prompts:
