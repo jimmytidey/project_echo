@@ -23,15 +23,10 @@ selection_choice = st.sidebar.selectbox(
     "Choose how the next agent should be selected:", list(selection_methods.keys())
 )
 
-response_length = st.sidebar.number_input(
-    "Choose how many words each response should be:", value=150
-)
-
-
 selected_method = selection_methods[selection_choice]
 
 question = st.text_area("Enter your question:")
 
-if st.button("Run focus group") and question and selected_method and response_length:
+if st.button("Run focus group") and question and selected_method:
     fg = FocusGroup()
-    fg.run_chat(question, selected_method, response_length)
+    fg.run_chat(question, selected_method, response_length=150)
