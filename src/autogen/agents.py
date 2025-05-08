@@ -15,12 +15,18 @@ def configure_panel(question, agent_kb_selections, response_length):
     personas_agents_dict = {}
 
     context = Context()
-    context.set_librarian_prompt("PlanningPolicyAdvisor", "planning_info", "Focus on the documentation relating to the NPPF")
-    
-    kb_context_map, kb_summary_map = context.get_selected_context(agent_kb_selections, question)
-    
-    st.session_state["agent_docs"] = kb_summary_map
+    context.set_librarian_prompt(
+        "PlanningPolicyAdvisor",
+        "planning_info",
+        "Focus on the documentation relating to the NPPF",
+        10,
+    )
 
+    kb_context_map, kb_summary_map = context.get_selected_context(
+        agent_kb_selections, question
+    )
+
+    st.session_state["agent_docs"] = kb_summary_map
 
     # Configure agents using agents intros and selected knowledge base for context
     for agent_name in agent_kb_selections:
