@@ -54,11 +54,11 @@ class CustomGroupChatManager(autogen.GroupChatManager):
         return super()._process_received_message(message, sender, silent)
 
 
-def create_group_chat(question, agent_kb_selections, selected_method, response_length):
+def create_group_chat(question, selected_method, response_length):
     """
     Create a group chat with the specified agents and settings.
     """
-    personas_agents = configure_panel(question, agent_kb_selections, response_length)
+    personas_agents = configure_panel(question, response_length)
 
     # Create a group chat with the specified agents
     groupchat = autogen.GroupChat(
@@ -67,7 +67,7 @@ def create_group_chat(question, agent_kb_selections, selected_method, response_l
         allow_repeat_speaker=False,
         # speaker_selection_method="random",
         speaker_selection_method=selected_method,
-        max_round=15,
+        max_round=8,
         select_speaker_message_template=autogen.GroupChat.select_speaker_message_template,
     )
 
