@@ -21,12 +21,23 @@ class Context:
             Below is a list of documents and their summaries:
             {entries}
 
-            Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. 
+            Based on the summaries, return a list (up to 15) of the most relevant document file paths to the question. 
             Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
             """
 
         # Dictionary to store custom prompts for different agent types
-        self.custom_librarian_prompts = {}
+        self.custom_librarian_prompts = {
+            "Developer": {
+                "type1": "Prompt text for agent1 and type1",
+                "type2": "Prompt text for agent1 and type2"
+            },
+            "PlanningPolicyAdvisor": {
+                "type1": "Prompt text for agent2 and type1"
+            },
+            "ResidentAssociationMember": {
+                "type1": "Prompt text for agent2 and type1"
+            }            
+        }
 
     def set_librarian_prompt(self, agent_name, document_type, prompt_template):
         if agent_name not in self.custom_librarian_prompts:
@@ -97,7 +108,8 @@ class Context:
                     encoding="utf-8",
                 ) as file:
                     doc_content = file.read()
-                    context += doc_content + "\n\n \n\n"
+                    document_type_string = document_type_map.get(document_type, document_type)
+                    context += doc_content + f"\n\n---------- \n\nDocument type: {document_type_string} \n\n "
             except FileNotFoundError:
                 st.error(f"The file '{doc}' was not found.")
                 continue
@@ -140,7 +152,7 @@ class Context:
                         for doc in documents:
                             metadata.append(
                                 {
-                                    "filename": doc,
+                                    "filename": f"{document_type_map[kb]}_semantic_chunks/{doc}",
                                     "summary": summaries_by_path.get(doc, "No summary available."),
                                 }
                             )
