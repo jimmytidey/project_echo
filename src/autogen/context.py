@@ -1,7 +1,7 @@
 import json
 import re
 import streamlit as st
-from .config import llm_config, document_type_map, AGENT_KB_CONFIG
+from .config import llm_config, AGENT_KB_CONFIG
 from autogen import AssistantAgent
 
 librarian_agent = AssistantAgent(
@@ -25,31 +25,21 @@ class Context:
             Only choose from the paths in the list above. Format your response as a machine readble JSON array without any other text.
             """
 
-        # Dictionary to store custom prompts for different agent types
-        self.custom_librarian_prompts = {}
-
-        self.agent_n_docs = {}
-
         self.custom_librarian_prompts = {}
         self.agent_n_docs = {}
         self.agent_kb_selections = {}
 
-        # When loading config
         for agent, kb_data in AGENT_KB_CONFIG.items():
             self.custom_librarian_prompts[agent] = {}
             self.agent_n_docs[agent] = {}
             self.agent_kb_selections[agent] = []
 
-            for user_kb_name, config in kb_data.items():
-                internal_kb = document_type_map.get(user_kb_name)
-                if not internal_kb:
-                    continue  # or log an error
-
-                self.agent_kb_selections[agent].append(user_kb_name)
-                self.custom_librarian_prompts[agent][internal_kb] = config.get(
+            for kb_name, config in kb_data.items():
+                self.agent_kb_selections[agent].append(kb_name)
+                self.custom_librarian_prompts[agent][kb_name] = config.get(
                     "custom_prompt", ""
                 )
-                self.agent_n_docs[agent][internal_kb] = config.get("n_docs", 5)
+                self.agent_n_docs[agent][kb_name] = config.get("n_docs", 5)
 
     def set_librarian_prompt(
         self, agent_name, document_type, prompt_template, n_docs=5
@@ -102,6 +92,9 @@ class Context:
         prompt = prompt_template.format(
             question=question, entries=json.dumps(entries, indent=2), n_docs=n_docs
         )
+        print(agent_name)
+        print(document_type)
+        print(self.agent_n_docs)
 
         messages = [{"role": "user", "content": prompt}]
         response = librarian_agent.generate_reply(
@@ -130,12 +123,9 @@ class Context:
                     encoding="utf-8",
                 ) as file:
                     doc_content = file.read()
-                    document_type_string = document_type_map.get(
-                        document_type, document_type
-                    )
                     context += (
                         doc_content
-                        + f"\n\n---------- \n\nDocument type: {document_type_string} \n\n "
+                        + f"\n\n---------- \n\nDocument type: {document_type} \n\n "
                     )
             except FileNotFoundError:
                 st.error(f"The file '{doc}' was not found.")
@@ -149,16 +139,14 @@ class Context:
 
         for agent_name, selected_kbs in agent_kb_selections.items():
             for kb in selected_kbs:
-                documents = self.select_context_documents(
-                    question, document_type_map[kb], agent_name
-                )
+                documents = self.select_context_documents(question, kb, agent_name)
                 if documents:
-                    context = self.concat_context_docs(documents, document_type_map[kb])
+                    context = self.concat_context_docs(documents, kb)
                     kb_context_map[kb] = context
 
                     try:
                         with open(
-                            f"knowledge/{document_type_map[kb]}_semantic_chunks/index.md",
+                            f"knowledge/{kb}_semantic_chunks/index.md",
                             "r",
                             encoding="utf-8",
                         ) as file:
@@ -179,7 +167,7 @@ class Context:
                         for doc in documents:
                             metadata.append(
                                 {
-                                    "filename": f"{document_type_map[kb]}_semantic_chunks/{doc}",
+                                    "filename": f"{kb}_semantic_chunks/{doc}",
                                     "summary": summaries_by_path.get(
                                         doc, "No summary available."
                                     ),
@@ -188,9 +176,7 @@ class Context:
                         kb_summary_map[kb] = metadata
 
                     except FileNotFoundError:
-                        st.error(
-                            f"The index file for {document_type_map[kb]} was not found."
-                        )
+                        st.error(f"The index file for {kb} was not found.")
                         kb_summary_map[kb] = []
                 else:
                     kb_context_map[kb] = ""

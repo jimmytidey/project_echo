@@ -25,40 +25,24 @@ agent_intros = {
     "ResidentAssociationMember": "You represent a local residents association. Speak like a resident.",
 }
 
-# Mapping how knowledge bases are displayed in UI for selection and how filepaths are named in knowledge folder
-document_type_map = {
-    "Planning Information": "planning_info",
-    "Public Comments": "public_comments",
-    "Aesthetic": "aesthetic",
-}
 
-# Mapping agents to their default knowledge base
-agent_default_kbs = {
-    "Developer": ["Planning Information"],
-    "PlanningPolicyAdvisor": ["Planning Information"],
-    "ResidentAssociationMember": ["Public Comments"],
-}
-
+# Configure what KB is used by each agent, any custom prompts and how many documents the librarian should select from that KB
 AGENT_KB_CONFIG = {
     "Developer": {
-        "Planning Information": {
-            "custom_prompt": "Custom prompt for Agent1 and KB1",
-            "n_docs": 3,
-        },
-        "Public Comments": {
-            "custom_prompt": "Another custom prompt for Agent1 and KB2",
-            "n_docs": 4,
+        "planning_info": {
+            "custom_prompt": "Custom prompt for Developer using planning_info KB",
+            "n_docs": 2,
         },
     },
     "PlanningPolicyAdvisor": {
-        "Planning Information": {
-            "custom_prompt": "Custom prompt for Agent2 and KB1",
-            "n_docs": 5,
+        "planning_info": {
+            "custom_prompt": "Custom prompt for PlanningPolicyAdvisor using planning_info KB",
+            "n_docs": 3,
         }
     },
     "ResidentAssociationMember": {
-        "Public Comments": {
-            "custom_prompt": "Custom prompt for Agent2 and KB1",
+        "public_comments": {
+            "custom_prompt": "Custom prompt for ResidentAssociationMember using public_comments KB",
             "n_docs": 5,
         }
     },
