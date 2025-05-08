@@ -77,7 +77,7 @@ AGENT_KB_CONFIG = {
         "neighbourhood_plan": {
             "custom_prompt": "",
         },
-        "local_plan_policy": {
+        "local_plan": {
             "custom_prompt": "",
         },
         "nppf": {
@@ -94,7 +94,7 @@ AGENT_KB_CONFIG = {
         "neighbourhood_plan": {
             "custom_prompt": "",
         },
-        "local_plan_policy": {
+        "local_plan": {
             "custom_prompt": "",
         },
         "nppf": {
@@ -112,7 +112,7 @@ AGENT_KB_CONFIG = {
         "neighbourhood_plan": {
             "custom_prompt": "",
         },
-        "local_plan_policy": {
+        "local_plan": {
             "custom_prompt": "",
         },
         "nppf": {

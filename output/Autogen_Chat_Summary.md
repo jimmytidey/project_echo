@@ -2407,3 +2407,45 @@ These ideas, in combination with planned road and footway improvements, aim to c
 **Developer**: Residents would like planning conditions to include clear, enforceable commitments for developers to fund and deliver comprehensive drainage upgrades, especially to critical culverts and ditches like the M23 outlet. Conditions should require detailed Sustainable Drainage Systems (SuDS) designs that manage runoff effectively and integrate with existing infrastructure. Regular maintenance schedules must be mandated, with responsibilities clearly assigned to either developers, local authorities, or management companies. Transparent reporting and monitoring mechanisms should be established, including community liaison roles to ensure residents are informed and can raise concerns. Additionally, contingency plans for flood events and prompt response protocols should be part of the agreements to safeguard the community’s safety and wellbeing.
 **PlanningPolicyAdvisor**: To address residents' concerns, planning conditions should require developers to fund and implement comprehensive drainage upgrades, particularly for critical culverts and ditches like the M23 outlet. Detailed Sustainable Drainage Systems (SuDS) designs must be submitted, demonstrating effective runoff management integrated with existing infrastructure. Maintenance responsibilities should be clearly assigned, with mandated regular schedules enforced by local authorities or management companies. Conditions should also establish transparent reporting and monitoring, including a community liaison role to keep residents informed and involved. Finally, contingency and emergency response plans for flood events should be included to ensure community safety and resilience.
 **Moderator**: Question: Flooding
+**Moderator**: Question: I am concerned about flooding
+**Developer**: Thank you for raising your concern about flooding. Our planning application directly addresses this critical issue. We have incorporated a comprehensive flood alleviation scheme within the development, including large-scale attenuation basins designed primarily to reduce rainfall and surface water runoff affecting the wider village, not just the new homes (Planning Application, Section 5.10.5 Northern Edge; Section 2.6 Drainage & Flooding). 
+
+Advanced modelling, including comparison of historic flood events, demonstrates that our proposals could significantly reduce flood risk for up to 78 existing properties, particularly along Chapel Road and Careys Wood (Planning Application, Section 2.6). Sustainable Drainage Systems (SuDS) are integrated throughout the site to manage surface water effectively, and these will be maintained long-term to ensure ongoing protection (Planning Application, Section 2.6 and 6.1 Technical).
+
+Our approach aligns with the Burstow & Smallfield Neighbourhood Plan policies F1-F7, which emphasize flood risk reduction, sustainable drainage, and maintenance commitments. We are committed to delivering a development that not only avoids increasing flood risk but actively contributes to alleviating existing problems in Smallfield.
+**PlanningPolicyAdvisor**: It’s great that flooding is being taken seriously in this proposal, but as residents, you might want to raise these points to ensure the scheme truly protects the village:
+
+1. **Flood Risk Modelling Transparency:** Request detailed flood risk assessments and modelling data, including how climate change projections beyond 30- and 100-year events have been incorporated, per NPPF paras 159-182 and Neighbourhood Plan policies F1-F8.
+
+2. **Long-Term Maintenance of SuDS:** Seek clear, binding commitments and funding arrangements for the lifetime maintenance of Sustainable Drainage Systems (SuDS) and attenuation basins, as required by Neighbourhood Plan F2 and NPPF para 182.
+
+3. **Impact on Existing Drainage Infrastructure:** Ask how the development will ensure no increased burden on the combined sewer system and pumping stations, referencing Neighbourhood Plan F1 and F3, given existing capacity concerns.
+
+4. **Sequential and Exception Tests:** Confirm that the Sequential and Exception Tests have been robustly applied to justify development in this Green Belt flood-prone area, consistent with NPPF paras 170-179.
+
+5. **Community Flood Resilience:** Explore whether the scheme includes community flood warning systems or emergency access routes, aligning with NPPF para 181.
+
+6. **Green Infrastructure Integration:** Ensure the landscaping and open spaces are designed to enhance natural flood storage and biodiversity, supporting NPPF paras 187-193 and Neighbourhood Plan F5-F6.
+
+Raising these points will help ensure the development genuinely mitigates flood risk and aligns with local and national policies, protecting both new and existing residents.
+**Moderator**: Question: I am concerned about flooding
+**Developer**: Thank you for raising your concern about flooding. Our planning application directly addresses this critical issue. We have incorporated a comprehensive flood alleviation scheme within the development, including large-scale attenuation basins designed primarily to reduce rainfall and surface water runoff affecting the wider village, not just the new homes (Planning Application, Section 5.10.5 Northern Edge; Section 2.6 Drainage & Flooding). 
+
+Advanced modelling, including comparison of historic flood events, demonstrates that our proposals could significantly reduce flood risk for up to 78 existing properties, particularly along Chapel Road and Careys Wood (Planning Application, Section 2.6). Sustainable Drainage Systems (SuDS) are integrated throughout the site to manage surface water effectively, and these will be maintained long-term to ensure ongoing protection (Planning Application, Section 2.6 and 6.1 Technical).
+
+Our approach aligns with the Burstow & Smallfield Neighbourhood Plan policies F1-F7, which emphasize flood risk reduction, sustainable drainage, and maintenance commitments. We are committed to delivering a development that not only avoids increasing flood risk but actively contributes to alleviating existing problems in Smallfield.
+**PlanningPolicyAdvisor**: It’s great that flooding is being taken seriously in this proposal, but as residents, you might want to raise these points to ensure the scheme truly protects the village:
+
+1. **Flood Risk Modelling Transparency:** Request detailed flood risk assessments and modelling data, including how climate change projections beyond 30- and 100-year events have been incorporated, per NPPF paras 159-182 and Neighbourhood Plan policies F1-F8.
+
+2. **Long-Term Maintenance of SuDS:** Seek clear, binding commitments and funding arrangements for the lifetime maintenance of Sustainable Drainage Systems (SuDS) and attenuation basins, as required by Neighbourhood Plan F2 and NPPF para 182.
+
+3. **Impact on Existing Drainage Infrastructure:** Ask how the development will ensure no increased burden on the combined sewer system and pumping stations, referencing Neighbourhood Plan F1 and F3, given existing capacity concerns.
+
+4. **Sequential and Exception Tests:** Confirm that the Sequential and Exception Tests have been robustly applied to justify development in this Green Belt flood-prone area, consistent with NPPF paras 170-179.
+
+5. **Community Flood Resilience:** Explore whether the scheme includes community flood warning systems or emergency access routes, aligning with NPPF para 181.
+
+6. **Green Infrastructure Integration:** Ensure the landscaping and open spaces are designed to enhance natural flood storage and biodiversity, supporting NPPF paras 187-193 and Neighbourhood Plan F5-F6.
+
+Raising these points will help ensure the development genuinely mitigates flood risk and aligns with local and national policies, protecting both new and existing residents.
