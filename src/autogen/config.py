@@ -72,36 +72,42 @@ AGENT_KB_CONFIG = {
     "Developer": {
         "planning_application": {
             "custom_prompt": "",
-            "n_docs": 2,
+            "n_docs": 15,
         },
         "neighbourhood_plan": {
             "custom_prompt": "",
+            "n_docs": 10,
         },
-        "local_plan": {
-            "custom_prompt": "",
-        },
+        "local_plan": {"custom_prompt": "", "n_docs": 10},
         "nppf": {
             "custom_prompt": "",
+            "n_docs": 5,
         },
         "public_comments": {
             "custom_prompt": "",
+            "n_docs": 10,
         },
     },
     "PlanningPolicyAdvisor": {
         "planning_application": {
             "custom_prompt": "",
+            "n_docs": 10,
         },
         "neighbourhood_plan": {
             "custom_prompt": "",
+            "n_docs": 10,
         },
         "local_plan": {
             "custom_prompt": "",
+            "n_docs": 10,
         },
         "nppf": {
             "custom_prompt": "",
+            "n_docs": 10,
         },
         "public_comments": {
             "custom_prompt": "",
+            "n_docs": 10,
         },
     },
     "ResidentAssociationMember": {
@@ -111,15 +117,18 @@ AGENT_KB_CONFIG = {
         },
         "neighbourhood_plan": {
             "custom_prompt": "",
+            "n_docs": 15,
         },
         "local_plan": {
             "custom_prompt": "",
         },
         "nppf": {
             "custom_prompt": "",
+            "n_docs": 5,
         },
         "public_comments": {
             "custom_prompt": "",
+            "n_docs": 15,
         },
     },
 }
