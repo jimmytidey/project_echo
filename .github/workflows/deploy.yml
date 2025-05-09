@@ -1,9 +1,9 @@
 name: Build and deploy Python app to Azure Web App - project-echo
- 
+
 on:
   push:
     branches:
-      - dev
+      - main
   workflow_dispatch:
 
 jobs:
