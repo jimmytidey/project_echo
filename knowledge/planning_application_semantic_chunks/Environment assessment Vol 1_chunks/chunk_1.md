@@ -1,0 +1,1365 @@
+# Summary
+This section includes the introduction to Volume 1 of the Environmental Statement Main Report detailing the planned development west of Chapel Road, Smallfield. It outlines the control documents that set the parameters for the development and gives an overview of the proposed blend of residential, educational, and environmental features such as SuDs and flood alleviation measures. It's the preparatory context for detailed environmental impact assessments.
+
+<pageno> Page 1</pageno>
+
+# Land West of Chapel Road, Smallfield
+## Environmental Impact Assessment
+### Volume 1: Environmental Statement Main Report
+
+Prepared for: Rydon Homes Limited
+
+Date: December 2023
+
+<pageno> Page 2</pageno>
+
+# Land West of Chapel Road, Smallfield Table of Contents
+
+## Table of Contents
+
+### Volume 1: Environmental Statement Main Report
+
+Chapter 1 Introduction
+Chapter 2 EIA Methodology
+Chapter 3 Alternatives and Design Evolution
+Chapter 4 The Proposed Development
+Chapter 5 Enabling and Construction Works
+Chapter 6 Socio-Economics
+Chapter 7 Traffic and Transport
+Chapter 8 Air Quality
+Chapter 9 Climate Change
+Chapter 10 Noise and Vibration
+Chapter 11 Ecology and Biodiversity
+Chapter 12 Hydrology and Hydrogeology
+Chapter 13 Landscape and Visual Impact Assessment
+Chapter 14 Effect Interactions
+Chapter 15 Likely Significant Effects and Conclusions
+Chapter 16 Environmental Management, Mitigation and Monitoring Schedule
+
+### Volume 2: Technical Appendices
+
+Appendix Introduction
+* Annex 1: Location of Information within the ES
+* Annex 2: Statement of Competence
+* Annex 3: Glossary of Terms and Abbreviations
+
+Appendix EIA Methodology
+* Annex 1: EIA Scoping Opinion Request Report
+* Annex 2: EIA Scoping Opinion
+
+Appendix Traffic and Transport
+* Annex 1: Policy and Guidance Context
+
+Appendix Air Quality
+* Annex 1: Air Quality Assessment Report
+
+Appendix Climate Change
+* Annex 1: Policy and Legislation
+* Annex 2: Extract from Energy Strategy
+* Annex 3: Climate Change Technical Note
+
+
+Appendix Noise and Vibration
+* Annex 1: Noise and Vibration Assessment Report
+
+Appendix Ecology and Biodiversity
+* Annex 1: Technical Appendix 11.1 to Chapter 11: Ecology and Biodiversity
+* Annex 2: Biodiversity Net Gain Assessment
+
+Appendix Hydrology and Hydrogeology
+* Annex 1: Flood Risk Assessment and Drainage Strategy (produced by Stuart Michael Associates Limited)
+
+Appendix Landscape and Visual Impact Assessment
+* Annex 1: Figures 1-12
+* Annex 2: Published Landscape Character Assessments Extracts
+* Annex 3: Summary Effect Tables
+* Annex 4: Development Framework Plans
+* Annex 5: Verified View Photography
+
+<pageno> Page 3</pageno>
+
+```markdown
+# Land West of Chapel Road, Smallfield Environmental Statement: Volume 1
+
+## Chapter 1: Introduction
+```
+
+<pageno> Page 4</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 1: Introduction
+
+## INTRODUCTION
+
+1.1 This Environmental Statement ('ES') has been prepared on behalf of Rydon Homes Limited (hereinafter referred to as the 'Applicant') in accordance with the statutory procedures set out in the Town and Country Planning (Environmental Impact Assessment) Regulations 2017 (as amended)¹ ('the EIA Regulations').
+
+1.2 The Applicant is seeking outline planning permission with all matters reserved for the residential development of a site within the settlement of Smallfield consisting of land covering a total area of 15 hectares (ha) (the 'site') for 270 new homes. The site is located within the administrative boundary of Tandridge District Council ('TDC'), a district of Surrey County Council ('SCC'). The location of the site is shown in Figure 1.1, and the planning application boundary for the site is shown in Figure 1.2.
+
+1.3 The scheme proposals (hereafter referred to as the 'Proposed Development'), as per the development description in the Planning Statement, comprise:
+
+> "An outline for residential development (Use Class C3); private parking; landscaping and public open space; SUDs; and flood alleviation measures and land reserved for education use."
+
+1.4 A detailed description of the Proposed Development sought for approval is presented within ES Volume 1, Chapter 4: The Proposed Development.
+
+1.5 Environmental Impact Assessment ('EIA') is a process carried out which examines available environmental information to ensure that the likely significant environmental effects of certain projects are identified and assessed before a decision is taken on whether a project is granted planning permission. This means environmental issues can be identified at an early stage and projects can then be designed to avoid or to minimise significant adverse environmental effects, and appropriate mitigation and monitoring can be implemented.
+
+1.6 Given the development proposed, the Applicant recognises that the Proposed Development has the potential to give rise to significant effects on the environment. The Applicant has therefore undertaken an EIA for the Proposed Development.
+
+1.7 In accordance with the EIA Regulations, this ES reports on the likely significant effects of the Proposed Development. The ES describes the likely significant socio-economic and environmental effects during enabling and construction and on the subsequent completion and occupation of the Proposed Development. The ES is designed to inform readers of the nature of the scheme proposed, the likely significant environmental effects and the measures proposed to protect the environment.
+
+## SITE INFORMATION
+
+1.8 The site is located within the Green Belt to the north of Careys Wood and to the west of Chapel Road. The site is currently used for grassland farming (with occasional pastural use) with hedgerows and vegetation defining each boundary and is designated as Grade 3 (Good to Moderate Quality) agricultural land. A vehicular gate to the site is located along Chapel Road. There is a World War II pill box located in the northwest of the site. There are no public rights of way across the site.
+
+1.9 The site is located in the village of Smallfield around National Grid Reference (NGR) TQ 31674 43774 and is bordered by:
+
+* Commercial units within Burstow Lodge Business Centre, fields/open space and residential properties to the north;
+* Chapel Road, along which a number of residential properties are located, to the east;
+* The rear gardens of the residential properties along Careys Wood and residential properties within Carey's Close to the south; and
+* A row of trees beyond which lies a Public Right of Way (481 Burstow Bridleway) and fields to the west and the residential properties of Hayes Walk to the southwest corner.
+
+1.10 A detailed description of the environmental context of the site and surrounding area is provided in ES Volume 1, Chapter 3: Alternatives and Design Evolution. Further detail on the existing baseline site context is presented within ES Volume 1, Chapters: 6-13 as relevant.
+
+## SITE PLANNING HISTORY
+
+1.11 The site has not been subject to any relevant planning history.
+
+## THE LEGISLATIVE REQUIREMENTS FOR AN EIA
+
+1.12 Planning applications for development/works that require an EIA, in accordance with the EIA Regulations, are termed 'EIA Applications'.
+
+1.13 The requirement for an EIA is based on the likelihood of significant environmental effects arising from a proposed development; and it is either mandatory or conditional depending on the classification of the development project. EIA applications are divided into Schedule 1 and Schedule 2 applications under the EIA Regulations.
+
+1.14 Schedule 1 developments constitute those that are likely to have significant effects on the environment, such as major chemical or petrochemical projects and construction of ground or air transport infrastructure, and for which EIA is mandatory. For all other developments which fall under Schedule 2, the need for an EIA is determined based on set criteria as follows:
+* It is within one of the classes of development stated in Schedule 2; AND
+
+¹ His Majesty's Stationery Office (HMSO) 2017. The Town and Country Planning (Environmental Impact Assessment) (England) Regulations 2017 (as amended).
+
+<pageno> Page 5</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 1: Introduction
+
+## Figure 1.2 Planning Application Boundary
+*KEY*
+LAND FOR EDUCATION
+
+EITHER it exceeds the applicable threshold criteria for that class of development in Schedule 2; OR it is to be carried out in part or all of a sensitive area; AND
+It is likely to have significant effects on the environment by virtue of factors such as its nature, size or location.
+
+1.15 The EIA Regulations Schedule 2 Part 10(b), states that for "urban development projects, including the construction of shopping centres and car parks, sports stadiums, leisure centres and multiplex cinemas", the thresholds which determine the need for a development to be screened for the potential for environmental effects comprise:
+(i) the development includes more than 1 hectare of urban development which is not dwelling / house development; OR
+(ii) the development includes more than 150 dwellings; OR
+(iii) the overall area of the development exceeds 5 hectares.
+
+1.16 Based on the above criteria, as the Proposed Development provides over 150 residential dwellings and the overall site area exceeds 5 hectares; it therefore exceeds the Schedule 2 threshold.
+
+1.17 Given that the Proposed Development exceeds the EIA Regulations threshold with regards to the total provision of dwellings (10(b)(ii)) and overall area of development exceeding 5 hectares (10(b)(iii)) and taking into account the scale and nature of the development proposed and the surrounding area, it is considered that there is the potential for significant environmental effects to arise, specifically in relation to socio-economics, traffic and transport, air quality, noise and vibration, climate change, ecology and biodiversity, hydrology and hydrogeology and landscape and visual impact. As such, the Proposed Development is considered to constitute 'EIA Development' under the EIA Regulations.
+
+1.18 On this basis, the Applicant has undertaken an EIA for the Proposed Development and prepared an ES (this document) to accompany the planning application.
+
+## Location of Information within the ES
+1.19 Regulation 18(3) of the EIA Regulations requires that an ES includes the information set out in Schedule 4 that is reasonably required to assess the environmental effects of the development and which the Applicant can, having regard in particular to current knowledge and methods of assessment, reasonably be required to compile.
+
+1.20 Regulation 18(3) of the EIA Regulations defines that an 'an environmental statement is a statement which includes at least:
+* a description of the proposed development comprising information on the site, design, size and other relevant features of the development;
+* a description of the likely significant effects of the proposed development on the environment;
+* a description of any features of the proposed development, or measures envisaged in order to avoid, prevent or reduce and, if possible, offset likely significant adverse effects on the environment;
+* a description of the reasonable alternatives studied by the developer, which are relevant to the proposed development and its specific characteristics, and an indication of the main reasons for the option chosen, taking into account the effects of the development on the environment;
+* a non-technical summary of the information referred to in sub-paragraphs (a) to (d); and
+* any additional information specified in Schedule 4 relevant to the specific characteristics of the particular development or type of development and to the environmental features likely to be significantly affected.
+
+1.21 The above information defined in Regulation 18(3), as set out within Schedule 4 of the EIA Regulations, is considered what is reasonably required to assess the environmental effects of the development and which the Applicant can, having regard in particular to current knowledge and methods of assessment, reasonably be required to compile. The information required under Paragraph 1 of Schedule 4 of the EIA Regulations and its location within this ES is presented in ES Volume 2, Appendix: Introduction – Annex 1.
+
+
+## Competent Experts
+1.22 This EIA has been carried out by Trium Environmental Consulting LLP ('Trium') and several technical specialists. Regulation 18 of the EIA Regulations requires an applicant to "(a) ensure that the environmental statement is prepared by competent experts;' and also requires that '(b) the environmental statement must be accompanied by a statement from the developer outlining the relevant expertise or qualifications of such experts", to ensure the completeness and quality of the ES. In accordance with this requirement, the following statement is provided:
+
+"Trium is an environmental consultancy specialising in urban regeneration and property development projects in the UK. Trium's Partners and Employees have extensive experience in managing the environmental issues and impacts surrounding large scale, high profile urban regeneration development projects. The Partners and Employees of Trium have, over the course of their careers to date (including with former employers), project directed, managed or contributed to over 500 EIAs within the residential, retail, leisure, commercial, cultural, infrastructure and industrial sectors. Trium's lead EIA coordinator for this ES has over 20 years' experience of managing EIA's within the UK".
+
+<pageno> Page 6</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 1: Introduction
+
+1.23 A Statement of Competence has been provided within ES Volume 2, Appendix: Introduction - Annex 2 which includes details for Trium's EIA coordination team, and the technical specialists who have led and authored the technical assessments that comprise this ES. These technical specialists are also identified within the relevant sections of this ES (ES Volume 1, Chapters 6-13).
+
+## ENVIRONMENTAL STATEMENT STRUCTURE
+
+1.24 This volume (ES Volume 1) is the main body of the ES and is divided into a number of background and technical chapters supported with figures and tabular information for clarity of reading. A complete set of appendices are provided for reference and are contained within ES Volume 2. These comprise background data, tables, figures and surveys (refer to ES Volume 1, Chapter 2: EIA Methodology of this ES for further details).
+
+### Environmental Statement
+
+1.25 The ES comprises two volumes:
+
+*   ES Volume 1: Main Report - a document which forms the main body of the ES and which comprises the following non-technical and technical chapters:
+    *   Chapter 1: Introduction;
+    *   Chapter 2: EIA Methodology;
+    *   Chapter 3: Alternatives and Design Evolution;
+    *   Chapter 4: The Proposed Development;
+    *   Chapter 5: Enabling and Construction Works;
+    *   Chapter 6: Socio-Economics;
+    *   Chapter 7: Traffic and Transport;
+    *   Chapter 8: Air Quality;
+    *   Chapter 9: Climate Change
+    *   Chapter 10: Noise and Vibration;
+    *   Chapter 11: Ecology and Biodiversity;
+    *   Chapter 12: Hydrology and Hydrogeology;
+    *   Chapter 13: Landscape and Visual Impact Assessment;
+    *   Chapter 14: Effect Interactions;
+    *   Chapter 15: Likely Significant Effects and Conclusions; and
+    *   Chapter 16: Environmental Management, Mitigation and Monitoring Schedule;
+
+*   ES Volume 2: Technical Appendices - comprises background data, technical reports, tables, figures and surveys. The following appendices are included:
+
+    *   **Introduction**
+        *   Annex 1: Location of Information within the ES
+        *   Annex 2: Statement of Competence
+        *   Annex 3: Glossary of Terms and Abbreviations
+    *   **EIA Methodology**
+        *   Annex 1: EIA Scoping Opinion Request Report
+        *   Annex 2: EIA Scoping Opinion
+    *   **Traffic and Transport**
+        *   Annex 1: Policy and Guidance Context
+    *   **Air Quality**
+        *   Annex 1: Air Quality Assessment Report
+    *   **Climate Change**
+        *   Annex 1: Policy and Legislation
+        *   Annex 2: Extract from Energy Strategy
+        *   Annex 3: Climate Change Technical Note
+    *   **Noise and Vibration**
+        *   Annex 1: Noise and Vibration Assessment Report
+    *   **Ecology and Biodiversity**
+        *   Annex 1: Technical Appendix 11.1 to Chapter 11: Ecology and Biodiversity
+        *   Annex 2: Biodiversity Net Gain Assessment
+    *   **Hydrology and Hydrogeology**
+        *   Annex 1: Flood Risk Assessment and Drainage Strategy (produced by Stuart Michael Associates Limited)
+    *   **Landscape and Visual Impact Assessment**
+        *   Annex 1: Figures 1-12
+        *   Annex 2: Published Landscape Character Assessments Extracts
+        *   Annex 3: Summary Effect Tables
+        *   Annex 4: Development Framework Plans
+        *   Annex 5: Verified View Photography
+
+## Non-Technical Summary
+
+1.26 A separate document that comprises part of the ES and which is referred to as the Non-Technical Summary (NTS) provides a concise summary of the ES written in non-technical language. The NTS provides a description of the Proposed Development and existing environment, the main alternatives considered, the methodologies used to assess effects, the potential environmental and socio-economic effects and any identified mitigation measures and the resultant likely significant effects of the Proposed Development.
+
+## ES AVAILABILITY AND COMMENTS
+
+1.27 The ES is available for viewing by the public during normal office hours at the TDC's Planning Department, and is viewable online at the TDC Planning Portal: https://tdcplanningsearch.tandridge.gov.uk/.
+
+1.28 Comments on the Planning Application should be forwarded to TDC at the following address:
+8 Station Road East
+Oxted
+Surrey
+RH8 0BT
+
+1.29 Electronic Copies of the ES and NTS and can be provided via a downloadable file provided by email. Printed copies of the NTS are available free of charge. Printed and electronic copies of the full ES would incur a printing and postage charge. For further details contact hello@triumenv.co.uk stating 'Land West of Chapel Road ES Request' in the title of your email, or Tel: +44 (0) 203 887 7118.
+
+<pageno> Page 7</pageno>
+
+```markdown
+# Land West of Chapel Road, Smallfield Environmental Statement: Volume 1
+
+## Chapter 2: EIA Methodology
+```
+
+<pageno> Page 8</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+## INTRODUCTION
+
+1.1 This ES chapter sets out the overall approach to, and methodology for, undertaking the EIA. It details the process for identifying the environmental issues (or 'topics') to be included in the EIA and the method of assessing the likely significant effects that have the potential to arise as a result of the Proposed Development, both during the enabling and construction works and on completion and occupation.
+
+1.2 The methodology of the EIA is in accordance with applicable legislation, guidance and case law, and has been tailored to each topic of the EIA using industry standard methods and criteria, and professional judgment where appropriate. Further detail on how the assessment methodology is applied to each topic is presented within the respective technical assessments and chapters of this ES (ES Volume 1, Chapters: 6 – 13).
+
+
+## OVERVIEW OF THE PLANNING APPLICATION
+
+### Form of the Planning Application
+
+1.3 As described in ES Volume 1, Chapter 1: Introduction, the Applicant is seeking outline planning permission for the Proposed Development. The outline planning application will seek approval of outline design parameters; 'matters' relating to scale, layout, appearance, access and landscaping shall be reserved for approval at a later date through the submission of reserved matters applications ('RMAs') to Tandridge District Council ('TDC'). Details regarding the proposed land uses and amount of development are provided within the Design Code and Planning Statement.
+
+1.4 The Town and Country (Development Management Procedure) (England) Order 2015 ('DMPO') sets out requirements and guidance for outline planning applications. In accordance with the DMPO, the following matters are reserved for later approval in relation to the outline components:
+* **Layout** - As defined in the DMPO "the way in which buildings, routes and open spaces within the development are provided, situated and orientated in relation to each other" is reserved. Although reserved, the planning application seeks outline approval of parameters associated with the layout of the Proposed Development and associated key open spaces and routes as set out in the parameter plans.
+* **Scale** - As defined in the DMPO "the height, width and length of each building in relation to their surroundings" is reserved. However, in compliance with the DMPO, the planning application seeks approval for the maximum scale of the Proposed Development as shown on Parameter Plans. For height parameters, this is defined in terms of meters Above Ordnance Datum (mAOD) for the minimum and maximum ridge heights of each development parcel. The width and length of the development parcels are defined with regards to a maximum building footprint within each development zone;
+* **Appearance** - As defined in the DMPO "the aspects of a building or place within the development which determine the visual impression the building or place makes, including the external built form of the development, its architecture, materials, decoration, lighting, colour and texture" are reserved. However, the principles in relation to the appearance of the buildings (as described in ES Volume 1, Chapter 4: The Proposed Development) are set out within a set of Design Codes (set out within the overarching Design Code document), which supports the planning application, and illustrated in the Design and Access Statement (DAS) and illustrative material.
+* **Landscaping** - As defined in the DMPO "the treatment of land (other than buildings) for the purpose of enhancing or protecting the amenities of the site and the area in which it is situated and includes screening by fences, walls or other means; (b) the planting of trees, hedges, shrubs or grass; (c) the formation of banks, terraces or other earthworks; (d) the laying out or provision of gardens, courts, squares, water features, sculpture or public art; and the provision of other amenity features" is reserved. The parameter plans define the strategic landscaping zones across the site. The DAS and Design Code set out the principles of all landscaping components by reference to an Illustrative Landscape Scheme, as described within ES Volume 1, Chapter 4: The Proposed Development.
+* **Access** - As defined in the DMPO "means the accessibility to and within the site, for vehicles, cycles and pedestrians in terms of the positioning and treatment of access and circulation routes and how these fit into the surrounding access network" is reserved. Primary, Secondary and Tertiary Routes (Vehicle, Pedestrian and Cyclist) within the site and Vehicular and Pedestrian Site Access locations to the site are defined within the access parameter plans.
+
+
+1.5 The specifics in terms of the exact amount of residential floorspace sought for approval is not provided at this stage. Instead, a defined maximum number of residential units is provided as set out in the Design Code and Planning Statement.
+
+1.6 An area of the site has been reserved for future education use. No design parameters are sought for approval in relation to this area of land. The land provided is likely to be suitable for a three-form entry (3FE) Primary School with Nursery (approximately 630 pupils and 52 nursery places). Any development on this area of land would be subject to a future planning application submitted to TDC.
+
+1.7 An Illustrative Scheme has also been prepared to accompany the planning application. The Illustrative Scheme details one way in which the scheme could come forward within the parameters sought for approval. Therefore, approval is not sought for the Illustrative Scheme itself through the outline planning application. Further details of the Proposed Development sought for approval and assessed within this ES are presented within ES Volume 1, Chapter 4: The Proposed Development. The Landscape and Visual Impact Assessment (ES Volume 1, Chapter 13) does however present an assessment of the Illustrative Scheme for contextual purposes in relation to the cumulative scenario, to show how development could come forward across the site in line with the Control Documents detailed in the following section. The assessment is supplementary to the main assessment of the maximum outline parameters; the methodology is presented in full within ES Volume 1, Chapter 13. Additionally, the Illustrative Scheme has been used in the assessment of site suitability within the Noise and Vibration Assessment (ES Volume 1, Chapter 10: Noise and Vibration) as it forms a reasonable basis of assessment.
+
+## BASIS OF ASSESSMENT
+
+1.8 The assessments contained within each of the technical chapters (ES Volume 1, Chapters 6-13) are based on the development sought for approval as illustrated on the Parameter Plans and Design Code (collectively referred to as the 'Control Documents').
+
+1.9 The Control Documents provide a number of development controls, including the maximum unit numbers and, and scale parameters which define a 3-dimensional (3D) envelope within which buildings can be designed through the submission of Reserved Matter Applications (RMAS).
+
+1.10 The information assessed differs for each technical discipline but is set out clearly within each chapter.
+
+1.11 The Control Documents that comprise the planning application and for which outline planning permission is sought, are as follows:
+
+* **Parameter Plans** - present outline parameters associated with the scale, layout, landscaping, uses, and access for the Proposed Development, comprising the below:
+    * Green Infrastructure Plan (3040-A-1205.1-PR-E)
+    * Land Use Plan (3040-A-1201.1-PR-D)
+    * Zone Boundary Plan (3040-A-1200.1-PR-C)
+    * Building Heights Plan (3040-A-1203.1-PR-D)
+    * Density Plan (3040-A-1206.1-PR-D)
+    * Access Plan (3040-A-1202.1-PR-E)
+    * Levels Plan (3040-A-1204.1-PR-D)
+* **Design Code** - provides a design framework to secure the vision, character and quality of the design which will be sought for approval at the RMA stage. The Design Code defines a set of 'rules' that need to be applied to the design of later phases included as part of the outline Planning Application. Some of the guidelines within the Design Code are "mandatory" and will be followed in future RMAs, providing certainty with regards to the quality and character of the Proposed Development. Other guidelines (referred to as "recommended") have a degree of flexibility so that alternative design solutions can be arrived at where they result in a high-quality outcome. The Design Code has been informed by the findings of the environmental assessment work - specifically in respect of hydrology and ecology. As such, mitigation measures in respect of these technical topics have been defined and are presented within the ES and Design Code. This is to ensure that the detailed design incorporates the required measures to render any residual effects relating to these topics. Further detail is provided in ES Volume
+
+<pageno> Page 9</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+1. **Chapter 3: Alternatives and Design Evolution and Chapter 4: The Proposed Development**
+1.12 The Parameter Plans and Design Code set out the information required to allow the environmental and socio-economic impacts and effects of the Proposed Development to be identified with sufficient certainty for the planning application.
+
+## Assessment of Enabling and Construction
+1.13 To enable the assessment of the likely significant environmental effects associated with the enabling and construction of the Proposed Development within this ES, an indicative, but feasible, enabling and construction programme has been developed by the Applicant based on the quantum and land use distribution associated with the Illustrative Scheme (which is considered to be generally similar to, though within the Maximum Parameters identified). These assumptions have been informed by an understanding of current and future projected market conditions, logistical arrangements, technical considerations and professional experience, all of which are considered to be reliable.
+
+1.14 Given the outline nature of the planning application, basing the construction programme and works required on the maximum quantum of development for the Proposed Development allows for a reasonable assessment of these works, as the information is based on a maximum amount of development that could be brought forward on the site and the location of various land uses proposed. It also reflects a reasonable worst-case assessment for this EIA as the detailed design of future RMAs will be brought forward within the limits set for the planning application Control Documents. Certain elements of construction information such as: details on construction methodology; hours of work; access routes; and likely construction activities; and likely equipment used, would not alter or materially change as a result of the final scheme which would be built-out under any future planning permission attached to the associated RMAs.
+
+## EIA GUIDANCE AND PLANNING POLICY
+1.15 The ES has been prepared in accordance with applicable legislation, guidance, and case law for the preparation of such documents. Specifically, this ES has been undertaken in accordance with the Institute of Environmental Management and Assessment (IEMA) Quality Mark indicator checklist and with due consideration to the following:
+* At a European level, reference has been made to the European Commission's (EC) various EIA guidance documents: http://ec.europa.eu/environment/eia/eia-support.html;
+* At a domestic level, reference has been made to the Ministry of Housing, Communities and Local Government (MHCLG) overarching Planning Practice Guidance¹;
+* In addition, the Department for Transport 'Design Manual for Roads and Bridges Volume 11: Environmental Assessment'² has been referred to as applicable;
+* In relation to publications from professional bodies, reference has been made to IEMA publications as these include best practice/ suggested improvements to the EIA process. This includes:
+    * IEMA ES Review Criteria (COM3-6);
+    * IEMA 'Guidelines for Environmental Impact Assessment' (2004);
+    * IEMA 'Special Report into the State Environmental Impact Assessment Practice in the UK' (2011);
+    * IEMA 'Shaping Quality Development' (2015);
+    * IEMA 'Delivering Quality Development' (2016);
+    * IEMA 'Delivering Proportionate EIA' (2017);
+    * IEMA 'Assessing Greenhouse Gas Emissions and Evaluating their Significance' (2017);
+    * IEMA 'Materials and Waste in EIA' (2020);
+    * IEMA 'Climate Change Resilience and Adaption' (2020);
+    * IEMA 'Major Accidents and Disasters in EIA: A Primer' (2020);
+    * IEMA 'Principles of Cultural Heritage Impact Assessment in the UK' (2021);
+    * IEMA 'Assessing Greenhouse Gas Emissions and Evaluating their Significance' (2022).
+    * IEMA 'A New Perspective on Land and Soil in Environmental Impact Assessment' (2022);
+    * IEMA 'Determining Significance for Human Health in Environmental Impact Assessment' (2022);
+    * IEMA 'Effective Scoping of Human Health in Environmental Impact Assessment' (2022); and
+    * IEMA 'Environmental Assessment of Traffic and Movement' (2023).
+* The Planning Inspectorate 'Using the Rochdale Envelope' (Advice Note 9, April 2012)³;
+* Whilst primarily written for major infrastructure projects, reference is also made to guidance/ advice notes published by the National Infrastructure Planning⁴ where appropriate, as these can include relevant/ helpful information; and
+* Applicable case law.
+
+## Planning Policy Context
+1.16 The EIA considers legislation and relevant national and local planning policy guidance, as summarised below.
+
+### National Planning Policy Framework (2023)
+1.17 The ES has had regard to the National Planning Policy Framework⁵ (NPPF). The NPPF, first published in March 2012, sets out the Government's economic, environmental and social planning policies for England. The policies contained within the NPPF articulate the Government's vision of sustainable development, which are intended to be interpreted at a local level, to meet the requirements of local aspirations.
+
+1.18 The revised National Planning Policy Framework was last updated in September 2023 and sets out the government's planning policies for England and how these are expected to be applied.
+
+1.19 The ES has also had regard to the National Planning Practice Guidance (PPG)⁶, which is an online resource. The PPG aims to make planning guidance more accessible, and to ensure that the guidance is kept up to date.
+
+### Regional Planning Policy and Guidance
+1.20 The ES has regard to the following key regional strategic planning documents. Any additional regional planning policy and guidance documents considered relevant to the technical assessments which are covered by the EIA are also considered:
+* Surrey Local Strategic Statement⁷: A statement to facilitate cooperation on key strategic planning issues. The statement sets out the shared objectives around spatial, infrastructure and economic issues and a broad direction for spatial planning on strategic priorities between 2016 and 2031.
+* Gatwick Diamond Local Strategic Statement⁸ which provides a broad, consistent direction on planning and economic issues. Tandridge District Council forms the Gatwick Diamond alongside Surrey and West Sussex County Councils, Crawley and Reigate and Banstead Borough Councils, Horsham, Mid Sussex and Mole Valley Councils.
+* Surrey County Council (SCC) is the statutory waste and mineral authority. In December 2020, SCC adopted the Surrey Waste Local Plan 2019-2033 as a development plan document. This replaced the Surrey Waste Plan which was adopted in 2008.
+
+<pageno> Page 10</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+## Local Planning Policy
+
+1.21 As relevant to the EIA technical topic scope, methodology or assessment of effects, the ES has had regard to the following key local planning policy.
+* The Tandridge District Core Strategy was adopted by the Council in October 2008. The strategy sets out the key planning policies for the District. The strategy sets out how housing within be delivered across the District over a 15 year delivery period, as required by the Government.
+* Supplementary Planning Guidance 10 ('SPG') (i.e., further guidance on policies in the Core Strategy that cannot be addressed in sufficient detail in the Strategy in itself).
+
+
+### Tandridge District Local Plan: Our Local Plan 2033
+
+1.22 TDC submitted "Our Local Plan 2033" to the Planning Inspectorate for examination in January 2019. In August 2023, the Planning Inspector issued a response to TDC which stated that the Local Plan 2033 was unsound and that it is not possible to make it sound by making main modifications to the Plan. It has therefore been recommended that the Plan is not adopted<sup>11</sup>.
+
+1.23 Given the Plans current status and non-adoption view of the Planning Inspector, no weight should be given to the emerging Local Plan.
+
+### Burstow Neighbourhood Development Plan
+
+1.24 Burstow Parish Council is in the process of developing a Neighbourhood Plan for Smallfield and the wider Parish<sup>12</sup>. In accordance with the requirements of the Localism Act 2011 and Regulation 14 of the Neighbourhood Planning (General) Regulations 2012 (as amended), formal public consultation on the Pre-Submission Version of the Burstow & Smallfield Neighbourhood Plan ran from Monday 6 February 2023 until Monday 20 March 2023. There is no evidence that the Neighbourhood Plan is being carried forward at this time. It is not considered that any weight should be attributed to the draft policies at this time. Please see the Planning Statement for further detail.
+
+## EIA SCOPING AND CONSULTATION
+
+### Consultation
+
+1.25 Consultation is an ongoing process and the results have informed the design of the Proposed Development. ES Volume 1, Chapter 3: Alternatives and Design Evolution provides a description of how the design of the Proposed Development has evolved, which have in part, been influenced by consultation with statutory bodies, existing residents and other interested parties.
+
+1.26 The planning application is supported by a Planning Statement and a Statement of Community Involvement which together summarise the wider consultation that has been undertaken with various consultees throughout the pre-application consultation process.
+
+1.27 Consultation has fed into and influenced the EIA - both in regard to the scope and methodology of the EIA. Where members of the Project team involved in the preparation of the technical ES Chapters have consulted with TDC Officers (i.e. Environmental Health) or any statutory consultee representatives regarding their respective assessments, a summary is presented within the introduction table of the corresponding ES Chapter (see 'Consultation').
+
+
+### EIA Scoping
+
+1.28 Scoping forms one of the first stages of the EIA process and it is through EIA scoping that the TDC (as the local planning authority ('LPA')) and other key statutory and non-statutory consultees are consulted on those environmental topics that should be included in the scope of the EIA. Regulation 18(4) of the EIA Regulations require the ES to be based on the most recent EIA Scoping Opinion, on which this ES is based.
+
+
+
+1.29 The process of EIA scoping and consultation is important to the development of a comprehensive and balanced ES. Views of consultees have helped to identify specific issues that require further investigation as part of the EIA process.
+
+1.30 The main purposes of the EIA scoping process include:
+* Definition of the approach to the EIA;
+* Identification of the availability of existing baseline data and appropriate baseline surveys to be undertaken;
+* Identification of sensitive receptors;
+* Identification of potential environmental considerations and potential environmental effects;
+* Identification of the topics to be included within the scope of the EIA;
+* Identification of any topics that can be scoped out of the EIA, with justification provided as to why likely significant residual environmental effects are not anticipated;
+* Definition of the methodology for the assessment of the likely significant environmental effects; and
+* Identification of other development schemes to be considered within a cumulative effects assessment.
+
+
+1.31 An EIA Scoping Report was submitted to TDC on 23 May 2022 (Application Number: 2022/738/EIA), to request an EIA Scoping Opinion from TDC and statutory consultees regarding the scope of the EIA. The EIA Scoping Report is provided in ES Volume 2, Appendix: EIA Methodology - Annex 1.
+
+1.32 An EIA Scoping Opinion was subsequently received from TDC on 12 September 2022 (Refer to ES Volume 2, Appendix: EIA Methodology - Annex 2). The EIA Scoping Opinion included, where relevant, comments made by statutory and other consultees of TDC. Consultees included: Burstow Parish Council, County Highways Authority, Environment Agency, Natural England, Surrey County Council Archaeological Officer, Surrey Historic Planning, Surrey Wildlife Trust, TDC Contamination Officer and TDC Locality Team.
+
+1.33 The EIA Scoping Opinion either generally agreed with the EIA approach set out in EIA Scoping Report and/or did not provide any site or project specific comments. Responses, as considered necessary, to the comments raised are provided within the consultation section of the introductory table of the technical chapters (refer to ES Volume 1, Chapter 6 - 13).
+
+1.34 Regulation 18(4) of the EIA Regulations require the ES to be based on the most recent EIA Scoping Opinion. This ES is based on the Scoping Opinion received from TDC.
+
+### Changes Since the Submission of the EIA Scoping Report
+
+1.35 The EIA Scoping Report submitted in May 2022 covered proposed works across three separate parcels of land: land to the west of Chapel Road (Parcel A), west of Wheelers Lane (Parcel B) and west of Redehall Road (Parcel C). Since the submission of the EIA Scoping Report, the Applicant has made the decision to no longer include Parcel B and C within the application (refer to ES Volume 1, Chapter 3: Alternatives and Design Evolution for further detail).
+
+1.36 The EIA Scoping Report and Scoping Opinion has been reviewed in the context of the revised planning strategy and it is considered that, although the Proposed Development and site have reduced in size from that considered during the scoping process, the likely significant effects remain materially the same and therefore the previously agreed scope of the EIA remains appropriate. The production of the ES has therefore been progressed on the basis of the May 2022 EIA Scoping Report and September 2022 Scoping Opinion.
+
+
+### 'Scoped In' Topics
+
+1.37 The EIA Scoping process identified the following aspects which have the potential for likely significant environmental effects as a result of the Proposed Development, and have therefore been 'scoped in' to the EIA:
+
+<sup>9</sup> Tandridge District Core Strategy, Adopted October 2008. Available at: Tandridge District Core Strategy.
+<sup>10</sup> London Assembly. List of Adopted SPGs: https://www.london.gov.uk/what-we-do/planning/implementing-london-plan/planning-guidance
+<sup>11</sup> https://www.tandridge.gov.uk/Planning-and-building/Planning-strategies-and-policies/Local-Plan-2033-emerging-planning-policies/Local-Plan-2033
+<sup>12</sup> https://www.burstowparishcouncil.org.uk/ndp
+
+<pageno> Page 11</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+* Enabling and Construction Works (ES Volume 1: Chapter 5);
+* Socio Economics (ES Volume 1: Chapter 6);
+* Traffic and Transport (ES Volume 1: Chapter 7);
+* Air Quality (ES Volume 1: Chapter 8);
+* Climate Change (ES Volume 1: Chapter 9) - In accordance with Schedule 4, paragraph 5(f) of the EIA Regulations, to consider "the impact of the project on climate" and "the vulnerability of the project to climate change", consideration is given within this ES to greenhouse gases that would be generated by the Proposed Development, as well as the Proposed Development's resilience to climate change;
+* Noise and Vibration (ES Volume 1: Chapter 10);
+* Ecology and Biodiversity (ES Volume 1: Chapter 11);
+* Hydrology and Hydrogeology (ES Volume 1: Chapter 12); and
+* Landscape and Visual Impact Assessment (ES Volume 1: Chapter 13).
+
+## 'Scoped-Out' Topics
+
+1.38 The EIA Scoping process identified several environmental topic areas which were considered not likely to give rise to significant environmental effects and therefore would not need to be assessed further as part of the ES. Full details of the justification for scoping these topics out as well as TDC's agreement can be found within the EIA Scoping Report and EIA Scoping Opinion (refer to ES Volume 2, Appendix: EIA Methodology - Annex 1 and Annex 2). A summary of this justification is provided below:
+* **Agriculture:** The site extends to approximately 15 hectares (has) of agricultural grassland. The site is mapped on the Provisional Agricultural Land Classification (ALC) as undifferentiated good to moderate quality Grade 3 land, bordering on poor quality Grade 4 land to the east of the site. An Agricultural Land Report was prepared and submitted as part of the EIA Scoping Report (ES Volume 2, Appendix: EIA Methodology - Annex 1). The survey data on the soil type in the Horley area is indicated to be medium or heavy (silty) clay loam, overlying either a thin intermediary upper subsoil of heavy clay loam or the main clay or silt clay subsoil. There are no sensitive agricultural land receptors on the site and therefore significant effects are unlikely.
+* **Archaeology (Buried Heritage):** An Historic Environment Desk Based Assessment (HEDBA) has been undertaken for the site. This was submitted with the EIA Scoping Report and has been submitted as a standalone planning deliverable with the Planning Application. The site does not fall within an Area of High Archaeological Potential (AHAP) or County Site of Archaeological Importance (CSAI). The Surrey Historic Environment Records (SHER) record the following finds or features within the site: an anti-tank ditch (SHER 6250); Burstow Lodge Pillbox (Type FW3/26) (SHER 6781), located on the north-western edge of the study site; and the site of a WWII roadblock (SHER 6132). No effects are anticipated in relation to the WWII roadblock (SHER 6132) located in the northeast of the site as no physical remains have been identified. The effect of the Proposed Development in relation to the anti-tank ditch has been assessed as negligible. Based on a review of the SHER, proximity to known occupation sites and an understanding of the historic development of the sites (including past impacts), there is considered to be low potential for previously unrecorded archaeological remains and as such significant effects were not considered likely. As agreed with the archaeological officer at SCC, geophysical surveys were undertaken on the site in October 2022 the results of which are submitted as part of the Historic Environment Desk Based Assessment. Based on the generally low potential for archaeological remains across the site, the requirement for any further archaeological work (i.e. a programme of evaluation and any subsequent mitigation) should be secured by way of an appropriately worded condition.
+* **Built Heritage:** As above, a Historic Environment Desk Based Assessment has been undertaken for the site. This was submitted with the EIA Scoping Report and has been submitted as a standalone planning deliverable in support of the Planning Application. No part of the site falls within or contains a designated heritage asset (Scheduled Monument, Conservation Area, Listed Building, Registered Park and Garden). The site does however contain a WWII Type FW3/26 Pillbox (Type FW3/26) (SHER 6781) which will be retained within the Proposed Development. Within the study area three Grade II* listed buildings and eight Grade II listed buildings were identified in addition to eleven Locally listed buildings (recorded in the SHER) and five further buildings which are not designated but may be considered a non-designated heritage asset by virtue of being recorded on the SHER. As such direct effects to built heritage during the enabling and construction works are not anticipated. The following designated assets have the potential to be affected by the Proposed Development once completed and operational:
+
+>Grade II* listed Burstow Lodge, Chapel Road, Smallfield (NHLE 287313);
+>
+>Grade II listed Barn 25 yards southwest of Burstow Lodge, Chapel Road, Smallfield (NHLE 287314);
+>
+>Grade II listed Manor Cottage, Chapel Road, Smallfield (NHLE 287312);
+>
+>Locally listed 1 Woodland Cottages, Chapel Road, Smallfield (SHER 17845);
+>
+>Locally listed 2 Woodland Cottages, Chapel Road, Smallfield (SHER 17844);
+>
+>Locally listed Ebenezer Chapel, Chapel Road, Horley (SHER 17843);
+>
+>Locally Listed 13 Wheelers Lane, Smallfield (SHER 17896);
+>
+>Locally Listed Bridge Cottage, 1 Redehall Road, Smallfield (SHER 17895)
+>
+>Non-designated Burstow Lodge Pillbox (Type FW3/26) (SHER 6781);
+>
+>Non-designated Burstow Lodge Pillbox (Type FW3/26) (SHER 6537); and
+>
+>Non-designated Burstow Lodge Pillbox (Type FW3/26) (SHER 6776).
+
+
+Any harm to the aforementioned heritage assets would however be less than substantial and as such significant effects are not considered likely to occur, as agreed by the Historic Buildings Officer.
+* **Daylight, Sunlight, Overshadowing, Solar Glare and Light Spill:** Given the low-rise nature of the Proposed Development (maximum of three storeys) and the distance to the nearest surrounding residential properties and outdoor amenity spaces, the existing levels of light are unlikely to be significantly affected. With regards to solar glare, the Proposed Development will not comprise large areas of glazing (as detailed within the Design Code). Furthermore, the Photo-Voltaic panels or other reflective materials included as part of the Proposed Development have been designed to not reflect glare up to the airplanes approaching or departing Gatwick Airport. Any emerging lighting would be designed with respect to Institute of Lighting Professionals (ILP) Guidance (2021)¹³.
+* **Ground Conditions and Land Contamination:** A Phase 1 Land Contamination Desk Study Report has been undertaken for the site, which identified that there is a moderate risk to future site users from potential contamination within soils and groundwater from the pylons and WW2 pillbox within the site as the Proposed Development includes areas of public open space and landscaping. The overall risk of potential contamination within soils and groundwater from on-site and off-site sources is Moderate from construction and service repair workers. There is a low risk of adjacent site users coming into contact with contaminative windblow dust within the site. There is a low risk of potential contamination within soils and groundwater via plant uptake due to the proposed areas of public open space and landscaping from the site. The overall risk of potential contamination within soils and groundwater from on-site and off-site sources from the site, as the Proposed Development does not include basement and piling/foundations, are unlikely to penetrate through the impermeable bedrock geology. There is a low risk to surface water (Weatherhill Brook and Weatherhill Stream) as a result of surface water run off from the site during construction works from the site. There is no risk as a result of existing ground gas accumulation or ground gas migration and inhalation to future site users from the site. There is no risk of ground gas migration within the impermeable strata which could cause organic vapours to be inhaled by construction workers and service repair worker across the site. It is expected that with the implementation of appropriate mitigation and management measures, the Proposed Development is unlikely to give rise to significant geoenvironmental effects. These measures are identified in ES Volume 1, Chapter 16: Environmental Management, Mitigation and Monitoring Schedule. These measures will also include a targeted site investigation in the north-western extent of the site. The proposed mitigation / management measures will be secured by TDC through appropriately worded pre-commencement planning conditions, which will be attached to the planning permission.
+* **Health:** the EIA Regulations require the consideration of the potential effects on population and human health where significant effects are likely to occur. Population is assessed in ES Volume 1, Chapter 6:
+
+
+¹³ *Institute of Lighting Professionals (ILP) Guidance Note 1 For The Reduction Of Obtrusive Light 2021. Available at: Guidance Note 1 for the reduction of obtrusive light 2021 | Institution of Lighting Professionals (theilp.org.uk).*
+
+<pageno> Page 12</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+Socio-economics. As discussed within the EIA Scoping Report (Health Topic Sheet) effects related to health are either considered unlikely to be significant and are considered intrinsically within a number of technical assessments, located both within the ES or supporting Planning Application documents. Impacts on human health have therefore been considered within ES Volume 1 where relevant (e.g. Chapter 7: Traffic and Transport, Chapter 8: Air Quality, Chapter 9: Climate Change and Chapter 10: Noise and Vibration).
+
+Internal Daylight, Sunlight and Overshadowing: Consideration of internal daylight, sunlight and overshadowing is considered a design matter, rather than an EIA matter. As such, this has been scoped out of the ES.
+
+Project Vulnerability: A review of the IEMA guidance (2020) 'Major Accidents and Disasters in EIA: A Primer'<sup>14</sup> has been undertaken, and the approach which was followed in the EIA Scoping Report is considered to align with this new guidance. As per the guidance, the Proposed Development has been screened to determine its potential to result in likely significant effects from major accidents and natural disasters. Aviation has been identified as a high risk for the potential for an aviation crash under the Surrey Community Risk Register<sup>15</sup>. The Proposed Development's maximum height is three storeys, the height of these buildings would be similar to that of the surrounding area and would therefore not have the potential to affect ascending or descending aircraft. Furthermore, maximum crane for the construction of the Proposed Development would be secured via a suitably worded planning condition. The site is located entirely within Flood Zone 1, the risks associated with flooding have been appropriately assessed within the Flood Risk Assessment (FRA) and the Hydrology and Hydrogeology ES Chapter (ES Volume 1, Chapter 12: Hydrology and Hydrogeology). With regards to solar glare, the Proposed Development will not comprise large areas of glazing (as detailed within the Design Code). It is considered the Proposed Development would be unlikely to result in significant effects from major accidents and natural disasters. As such, and in line with the approach set out in the EIA Scoping Report, an assessment of the Proposed Development's vulnerability to major accidents and natural disasters has been scoped out of further assessment in the EIA.
+
+Materials: Materials has been scoped out of the EIA as no significant effects are anticipated in line with IEMA Guidance<sup>16</sup>. Any impacts associated with the transportation of materials during the enabling and construction works will be dealt with where applicable in the traffic and transport ES chapter (ES Volume1, Chapter 7: Traffic and Transport). The approximate type and quantities/ volumes of construction materials that are expected to be used for the construction of the Proposed Development have been provided within ES Volume 1, Chapter 5: Enabling and Construction Works.
+
+Waste: Waste has been scoped out of the EIA as no significant effects are anticipated in line with IEMA Guidance<sup>34</sup>. Any impacts associated with the transportation of waste during the enabling and construction works will be dealt with where applicable in the traffic and transport ES chapter (ES Volume1, Chapter 7: Traffic and Transport). The approximate type and quantities/ volumes of construction waste that are expected to be generated by the Proposed Development, the target value for re-use of enabling and construction waste and an outline of the relevant waste aspects has been provided in ES Volume 1, Chapter 5: Enabling and Construction Works. The approximate type and quantities / volumes of operational waste that are expected to be generated by the operational Proposed Development and an outline of the waste management strategy has been provided within ES Volume 1, Chapter 4: The Proposed Development.
+
+Nutrient Neutrality: It is noted that the scoping opinion from TDC stated "The ES needs to take account of any strategic solutions for nutrient neutrality or Diffuse Water Pollution Plans, which may be being developed or implemented to mitigate and address the impacts of elevated nutrient levels". The requirement for an assessment of nutrient neutrality was considered; however, given the site is not located within one of the 74 local authorities identified by Natural England<sup>17</sup> (where Habitats Sites are in an unfavourable conservation status and additional nutrient loads, such as from development, may have an adverse effect) further assessment and consideration is not required.
+
+1.39 Some of the topics discussed above relied upon mitigation measures to 'scope out' of the EIA. Where relevant, these mitigation measures have been reiterated within ES Volume 1, Chapter 16: Environmental Management, Mitigation and Monitoring Schedule, which provides further details on these standard mitigation measures that will be implemented as part of the Proposed Development.
+
+## IMPACT ASSESSMENT - GENERAL METHODOLOGY
+
+1.40 Detailed methodologies for the assessment of each of the environmental topic areas scoped into the EIA are provided within each technical ES Chapter (ES Volume 1, Chapters: 6 -13), however, in general terms, the assessments have been based upon:
+
+* Desk-top studies and site surveys;
+* Consideration of relevant legislation and relevant planning policies (national, regional and local);
+* Consideration of potentially sensitive receptors that could be affected by the Proposed Development;
+* Identification of likely environmental impacts, with an evaluation of their likely magnitude, and resultant effects in terms of their nature, scale, geographic extent, duration and whether they are direct or indirect or transboundary;
+* Consideration of the requirement for any specific mitigation;
+* Expert opinion;
+* The use of technical guidance and best practice; and
+* Specific consultations with appropriate organisations.
+
+1.41 Mitigation is the term used to refer to the process of avoiding where possible and, if not, minimising, controlling and/ or off-setting potentially significant adverse effects of a development. Mitigation measures can relate to the design stage; the construction stage; or the activities associated with the operation of the completed Proposed Development.
+
+1.42 As part of the EIA, an iterative approach has been adopted where significant environmental effects have been avoided where possible in the first instance through design refinements and iterations, as reported upon within ES Volume 1, Chapter 3: Alternatives and Design Evolution. Where adverse environmental effects were identified through early assessment work, opportunities to reduce or control impacts and effects have been identified and incorporated into the Proposed Development. In addition, opportunities to enhance the beneficial environmental effects of the Proposed Development have also been sought and incorporated into the Proposed Development.
+
+1.43 Within each technical chapter of this ES, the assessment of the potential effects that are likely to arise because of a potential impact/ change to receptors from the Proposed Development is initially presented. If any mitigation measures are required, further to those already integrated into the Proposed Development throughout its design evolution, these are incorporated and considered, and the Proposed Development is reassessed to ascertain the likely residual effects following their implementation and identify any which are significant. This is reported on within each technical chapter of this ES (Volume 1, Chapter 6 - 13).
+
+1.44 How the Proposed Development might affect the environment, relies on predictions about what impact a certain action will have. Some predictions can be made using mathematical or simulation models. Other impacts are less easy to predict in quantitative terms. In such cases, the EIA attempts to quantify the anticipated scale of impact using professional judgement.
+
+## Baseline Conditions
+
+1.45 The baseline comprises existing information, or information collected through baseline surveys (as mentioned above) undertaken during the course of the EIA process. This information has been used in the ES to present (within each of the individual technical ES Chapters (ES Volume 1, Chapters: 6-13) an up-to-date description of the current baseline conditions of the site and surrounding area.
+
+<sup>14</sup> IEMA, 2020, Major Accidents and Disasters Guidelines
+<sup>15</sup> Surrey's Local Resilience Forum, 2021-2022. Surrey Community Risk Register. Available at: https://www.surreycc.gov.uk/_data/assets/pdf_file/0008/71729/Community-Risk-Register-2021-2022.pdf
+<sup>16</sup> IEMA (2020) Guide to: Materials and Waste in Environmental Impact Assessment
+<sup>17</sup> https://www.gov.uk/government/news/government-sets-out-plan-to-reduce-water-pollution
+
+<pageno> Page 13</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+1.46 The purpose of the EIA is to predict how environmental conditions may change as a result of the Proposed Development. The assessment of the nature and scale of a predicted change is undertaken against a reference condition, known as the 'baseline'. In most cases, the baseline represents the environmental condition of the site being assessed and the surrounding area at the time of the assessment.
+
+1.47 For most technical disciplines, the baseline has been taken as the existing conditions within the site (i.e. 2023 depending upon when the desk-top studies and/or site surveys have been undertaken). However, in some cases it may be necessary to apply a 'future' baseline as discussed below.
+
+## Evolution of the Baseline / Future Baseline Year
+
+1.48 In accordance with the requirements of the EIA Regulations, consideration is given as to how the existing baseline conditions may evolve in the future, in the absence of the Proposed Development. The EIA Regulations state that (Schedule 4(3)): "A description of the relevant aspects of the current state of the environment (baseline scenario) and an outline of the likely evolution thereof without implementation of the development as far as natural changes from the baseline scenario can be assessed with reasonable effort on the basis of the availability of environmental information and scientific knowledge".
+
+1.49 This requirement is presented within each of the individual technical ES Chapters (ES Volume 1, Chapters 6 to 13) under the heading 'Evolution of the Baseline Scenario'. The description of the evolved baseline has been characterised by interpreting an indeterminate point in the future, for a scenario which assumes that the surrounding environment, including the site, has naturally evolved in the absence of the Proposed Development being implemented. This differs from the future baseline discussed previously.
+
+1.50 The likely evolution of the baseline conditions is based on available environmental information / scientific knowledge and is provided as a qualitative review. The approach taken to providing an outline of the evolution of the baseline will be described within each of the individual technical ES Chapters (ES Volume 1, Chapters: 6-13).
+
+1.51 The Traffic and Transport, Air Quality and Noise and Vibration assessments include a projected future environmental condition (specifically in relation to future road traffic flows to account for any background growth in road traffic between the baseline and the future opening year of the Proposed Development). The anticipated opening year (and so future baseline year) for the Proposed Development is 2029, however the first year of occupation will be in 2026 (ES Volume 1, Chapter 5: Enabling and Construction Works). Further details on the methodology for defining the future baseline conditions in respect of road traffic are provided within ES Volume 1, Chapter 7: Traffic and Transport, Chapter 8: Air Quality and Chapter 10: Noise and Vibration.
+
+## Potentially Sensitive Receptors
+
+1.52 The EIA process has included the identification and assessment of impacts to and effects on potentially sensitive receptors, which include those within the baseline (or future baseline, as relevant) conditions, and any new receptors introduced as part of the Proposed Development as listed below in Table 1.1.Error! Reference source not found.
+
+1.53 Within each of the technical ES assessments (ES Volume 1, Chapters 6-13), a list of sensitive receptors is presented, which are considered to have the potential to be affected by the Proposed Development.
+
+1.54 The receptors addressed within the technical ES chapters have been identified from a review of the available information collected as part of the description of the surrounding environmental context for each technical assessment, from historic and currently available information relating to the site itself. Potentially sensitive receptors have also been identified from a review of the description of the Proposed Development (ES Volume 1, Chapter 4: The Proposed Development) sought for approval and the potential impacts and resultant effects which may occur as a result of newly introduced receptors of the Proposed Development.
+
+
+| Topic | Potential Environmental Receptor |
+|---|---|
+| Socio-Economics | The construction industry and its employees (construction phase only); The local housing market i.e. housing need at the district level; Local social infrastructure close to the site including: Primary schools (across the South Tandridge and Horley Primary Place Planning Areas); Secondary schools (across in Tandridge and Reigate and Banstead districts); GP surgeries; and Open spaces. New residents (open and play space). |
+| Traffic and Transport | Users of the local transport network: Pedestrians; Cyclists; Public Transport Users; and Vehicle drivers and passengers. Local residents within Smallfield (such as residential dwellings located along Chapel Road), and adjacent to the broader highway network; Local ecological receptors; Introduced residential receptors. |
+| Air Quality | Greenhouse gases contribute towards climate change, which is a global-scale cumulative effect to the atmosphere, but do not cause direct local or regional effects, therefore no specific receptor locations are assessed in the greenhouse gas assessment |
+| Climate Change |  |
+| Noise and Vibration | Residential receptors within the surrounding area (along Hayes Walk, Chapel Road and Careys Wood / Close) as well as introduced residential receptors as part of the Proposed Development. |
+| Ecology and Biodiversity | Mole Gap to Reigate Escarpment Special Area of Conservation (SAC); Hedgecourt Site of Special Scientific Interest (SSSI); Bridgeham Wood Site of Nature Conservation Interest (SNCI); Improved Grassland; Species-poor Semi-improved Grassland; Ruderal Vegetation; Scrub; Hedgerows and Trees; Stream; Ditches; Badgers; Bats; Other Mammals; Birds; Reptiles; Invertebrates; Introduced landscaping on site. |
+| Hydrology and Hydrogeology | Residents and residential properties (specifically those adjacent to the southern boundary on Careys Wood and adjacent to the eastern boundary on Chapel Road); Existing on-site surface water drainage regime; Watercourses/ ditches on and within the vicinity of the site; Residents within the local sewer catchment; Groundwater; Aquifers; Introduced residents and residential properties; New sewerage infrastructure; Construction workers. |
+| Landscape and Visual | National Character Area 121: Low Weald; Landscape Character Area: Horley to Swaynesland Low Weald Farmland; Vegetation Cover (on the site); Tree Cover and Hedgerows (on the site); Residential properties to the southeast and east of the site on Chapel Road (viewpoint 5); Residential properties to the south of the site on Careys Close and Careys Wood; Residential properties to the southwest of the site within The Cravens and The Hayes (viewpoint 10); Bridleway Burstow 481, Long Distance Path to the west of the site (viewpoints 6, 7 and 8); Properties near the northern edge of the site (viewpoint 2); Properties in the wider countryside to the north of the site; Public footpath Burston 552 to the north of the site (viewpoint 1); Public footpath Outwood 480, Long Distance Path to the north of the site (viewpoint 16); Public rights of way to the north of the site e.g. Burston 485, Horne 329 and Horn 327 (viewpoints 3, 4, 17 and 18); Public rights of way in the wider landscape e.g. Burston 552, 308 and 309 (viewpoints 11, 12, 14 and 15); Road users of Chapel Road (viewpoint 5 and 9); and Road users to the north and northwest of the site (Weatherhill Road Bridge, Hatersham Lane and Rookery Lane). Views 1: Views from Public Right of Way (PROW) 552 (north of the site); 2: Views from PROW 485 (east of the site); 3: Views from PROW 482 (west of the site); 4: Views from Chapel Road (east of the site); and |
+
+<pageno> Page 14</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+## Topic
+Potential Environmental Receptor
+5: Views from Weatherhill Road bridge over M23 (west of the site)
+
+## Impact Assessment Scenarios
+1.55 Impact assessments are undertaken for the following stages of the Proposed Development:
+* The enabling and construction works (and any relevant phasing of these works) associated with the Proposed Development;
+* The completed and operational Proposed Development (assessed as a whole or in phases where considered appropriate);
+* Potential cumulative effects as a result of the Proposed Development and any defined cumulative schemes.
+
+
+## Enabling and Construction Works
+1.56 ES Volume 1, Chapter 5: Enabling and Construction Works provides an outline of the anticipated construction programme, as well as related activities and aspects (i.e. enabling works, excavation volumes and construction material quantities, Heavy Good Vehicle (HGV) movements and HGV routing). Construction assumptions were developed based on the Illustrative Scheme (to develop a realistic set of assumptions) in combination with professional judgment. The use of the Illustrative Scheme for this purpose was considered appropriate and reasonable due to the similarities between the Illustrative Scheme and the Maximum Parameters for development.
+1.57 The programme represented is based on reasonable assumptions in terms of the sequencing of the works and site logistics that will be implemented. The programme is considered achievable based on the current level of enabling and construction planning and anticipates the period of construction works are continuous.
+1.58 The programme presents an overlap of enabling and construction activities with other stages of work and therefore assumes multiple construction activities occurring across the site. It is also assumed that impacts of a higher magnitude over a shorter duration are considered to be potentially greater in terms of the likely effect on a receptor, than an impact of lower magnitude spread over a longer duration. The EIA, therefore, assesses the worst-case effects (in terms of magnitude of impact) as a result of multiple construction activities occurring on-site at any particular time.
+1.59 Due to the proposed construction programme (ES Volume 1, Chapter 5: Enabling and Construction Works), residents will be introduced to the site in 2026 prior to the completion of the Proposed Development in 2029. Where relevant, the technical assessments will identify potential significant effects to the new receptors (occupants) within the earlier phases of the construction programme.
+1.60 The information presented within ES Volume 1, Chapter 5: Enabling and Construction Works has informed the construction impact assessments of each technical ES Chapters (ES Volume 1, Chapters: 6 - 13).
+1.61 Within the construction impact assessments, standard environmental controls required under legislation and best practice guidance will be considered (i.e. embedded mitigation) and will be clearly presented within the respective technical ES Chapter as to how they are accounted for within the corresponding assessment and summarised within ES Volume 1, Chapter 16: Environmental Management, Mitigation and Monitoring Schedule.
+1.62 The construction assessments will also identify (where required) the need for any additional or bespoke environmental management or mitigation measures in order avoid, prevent, reduce or off-set any significant adverse effects identified.
+1.63 A description of any proposed monitoring arrangements will also be identified and would define (where appropriate) the procedures regarding the monitoring of the relevant significant adverse effects, the types of parameters to be monitored and the monitoring duration.
+1.64 All the measures proposed within the technical ES Chapters will be compiled and presented in a mitigation and monitoring schedule within ES Volume 1, Chapter 16: Environmental Management, Mitigation and Monitoring Schedule.
+1.65 It is anticipated that any required enabling and construction works related environmental management / mitigation and monitoring measures identified within the ES would be secured and controlled through the provision of a detailed Construction Environmental Management Plan (CEMP) and Construction Logistics Plan (CLP) (further discussed within ES Volume 1, Chapter 16: Environmental Management, Mitigation and Monitoring Schedule). It is proposed that the requirement for these documents be secured by means of suitably worded planning conditions to be attached to any future planning permission.
+
+## Completed Development
+
+1.66 The ES presents a description of the Proposed Development in ES Volume 1, Chapter 4: The Proposed Development in order to provide suitable context to enable the assessment of potential and likely significant environmental effects.
+1.67 The impact assessment of the Proposed Development is based on the information contained within the Control Documents and as described in ES Volume 1, Chapter 4: The Proposed Development. Throughout this ES, development sought for planning approval is referred to as 'the Proposed Development'.
+1.68 Enough information on the Proposed Development, in terms of the key aspects, has been presented to allow an understanding of the development being proposed, in order to enable the assessment of potential and likely significant environmental effects of the completed and operational development in each of the technical chapters.
+1.69 The impact assessment has been undertaken against an appropriate baseline condition for the technical topic in question. However, where relevant to an individual technical assessment, the Proposed Development has been assessed against a future baseline. This then means that the impact assessments account for potentially sensitive receptors found within the existing baseline conditions and any additional potentially sensitive receptors that may be apparent within the surrounding area in the future. The specific methodology for assessment of the Proposed Development (including the parameters assessed to predict a reasonable worst-case assumption) has been set out within the technical chapters of ES Volume 1 (Chapters 6 - 13).
+1.70 The purpose of the technical assessments within the ES is to assess the reasonable worst-case scenario. What constitutes the reasonable worst-case scenario for each technical topic area differs due to the flexibility being sought as part of the outline planning application. The basis of the worst-case assessment has been clearly set out in each technical chapter of the ES and is based on the Control Documents that define and describe the Proposed Development.
+
+## Cumulative Effects and Effect Interactions
+### Effect Interactions (Intra-project effects)
+1.71 Effect interactions from the Proposed Development itself on surrounding sensitive receptors during the enabling and construction works and also once the Proposed Development is completed and operational are considered within this ES (ES Volume 1, Chapter 14: Effects Interactions). Effect interactions occur as interactions between effects associated with just one project, i.e., the combination of individual effects arising as a result of the Proposed Development, for example effects in relation to noise, airborne dust or traffic on a single receptor.
+1.72 Effect Interactions from the Proposed Development itself on particular receptors at the site and within the surrounds has been considered during the enabling and construction works and also once the Proposed Development is completed and operational. Dependent on the relevant sensitive receptors, the assessment focuses either on key individual receptors or on groups considered to be most sensitive to potential effect interactions. Based on the definitions of what negligible effects comprise for each of the technical assessments, these do not warrant further consideration in relation to cumulative effects and therefore have not been pulled through into the assessment of effect interactions. Only residual effects described as minor and above have therefore been considered in the assessment of effect interactions. Residual effects that do not affect a common sensitive receptor or receptor group are not presented, as no effect interactions are anticipated. Only residual effects that are likely to give rise to effect interactions have been considered and are discussed as relevant.
+1.73 There is no established methodology for assessing the impact of cumulative effects on a particular receptor. The interaction of a combination of individual effects is determined to be either 'not significant' or 'significant',
+
+<pageno> Page 15</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+a scale of the combined effects (negligible, minor, moderate or major) is not applied. If one of the individual effects is significant the combination of effects would be regarded as 'significant'. If none of the individual effects are significant, consideration has been given as to whether or not the combination of many not significant effects could result in a combined significant effect, based on professional opinion.
+
+## Cumulative Effects (Inter-project Effects)
+
+1.74 Cumulative effects can occur as interactions between the effects associated with a number of projects in an area which may, on an individual basis be insignificant, but together (i.e. cumulatively), result in a significant effect. The EIA Regulations require that, in assessing the effects of a particular development proposal, consideration should also be given to the likely significant effects arising from the "cumulation with other existing and/or approved projects" (Schedule 4, 5(e)).
+
+1.75 Cumulative effects arising from the Proposed Development in combination with other development schemes ('cumulative schemes') has been considered throughout the ES. The potential for cumulative effects arising during the enabling and construction works and once the Proposed Development is complete and operational is considered.
+
+1.76 Each individual technical chapter of the ES (ES Volume 1, Chapters 6-13) presents an assessment of the cumulative effects of the Proposed Development coming forward in isolation alongside other surrounding cumulative schemes.
+
+1.77 There are no legislative or policy requirements which set out how a cumulative impact assessment should be undertaken.
+
+## Cumulative Schemes
+
+1.78 The cumulative schemes that are considered within the ES are typically located within a 1km radius from the centre of the site as this spatial extent is considered appropriate and good practice for determining cumulative effects in this locality. This catchment area has been set to provide a reasonable study area for the assessment of cumulative effects. It is acknowledged that for certain topics of the EIA (specifically landscape and visual), there is a need to consider more distant schemes within the cumulative effects assessment. This is appropriate, given the view locations associated with the townscape and visual impact assessment.
+
+1.79 The cumulative assessment will be based on the information available on the local authorities' planning register. Generally, the schemes (referred to as 'cumulative schemes') to be considered within the cumulative effects assessment:
+* Development within 1km of the site that is subject to a planning application (and is either yet to be determined, have full planning consent or a resolution to grant), comprising either:
+    * An uplift of more than 10,000 square meters GEA of mixed-use floorspace or, provide over 150 residential units; or
+    * Office to residential conversions (granted under the General Permitted Development Order) giving rise to over 150 residential units.
+* Or:
+    * Any development/ change of use adjacent to the site.
+
+1.80 Consideration may also be given to strategic planned development, including infrastructure work, where applicable to the site and the Proposed Development.
+
+1.81 Given their confidential nature, development schemes that are at the pre-application stage are not considered. There is no requirement to consider these schemes as these developments are not considered existing or approved.
+
+1.82 The criteria listed above have been set to allow all the schemes coming forward within TDC and the neighbouring Reigate and Banstead Borough Council ('RBBC') to be subject to an initial screening exercise to determine the schemes that, based on the scale of redevelopment (amount and mix of uses), could potentially have a cumulative effect with the Proposed Development and should be considered further within the cumulative effects assessment of the EIA.
+
+1.83 By applying these criteria to all the schemes coming forward, the cumulative effects assessment of the EIA becomes more focused on the schemes which, based on the scale of redevelopment (amount and mix of uses) and location relevant to the site, have more potential to interact in a cumulative manner. Each technical chapter of the ES is clear on the cumulative schemes that have been considered within the cumulative effects assessment of the topic in question, including a reasoning behind their inclusion. Where cumulative schemes are 'screened out' of the cumulative effects assessment, the reasoning for doing so is presented.
+
+1.84 From a review of cumulative schemes within the TDC and the RBBC, one scheme that would fall within the criteria stated above was identified. 'Development Site At 532253 143328, Plough Road, Smallfield, Surrey' (planning application reference: 2022/1658) (referred to as the 'Plough Road cumulative scheme') which is pending determination is located approximately 265m to the east of the site at the closest point and seeks permission for the following:
+"Development of up to 120 residential dwellings with associated infrastructure, open space and vehicular and pedestrian access, with additional engineering works to provide for flood relief. (Outline application with all matters reserved saved for access) (Amended description)."
+
+1.85 Following discussions with SCC prior to submission of the application, it is noted that there is a SCC scheme at the later stages of detailed design which seeks to provide additional pedestrian zebra crossing points along Redehall Road and make Wheelers Lane exit only (referred to hereafter as the 'SCC Scheme'). It is understood that the works are due to be completed in early 2024, SCC requested that these works are considered in any assessments of Traffic and Transport that may be undertaken in the transport assessment and in the ES. The SCC Scheme has therefore been assessed within the Traffic and Transport ES chapter and the resulting traffic flows. As construction of the SCC Scheme works has not yet commenced on-site, each scenario has been assessed both with/ without the SCC Scheme within this chapter to determine the environmental effects of both scenarios.
+
+
+## Land for Education
+
+1.86 As detailed in Paragraph 1.6, an area of the site has been reserved for future educational use. The land provided is likely to be suitable for a 3FE Primary School with Nursery (approximately 630 pupils and 52 nursery places); however, any development on this area of land would be subject to a future planning application submitted to TDC. Whilst no design parameters are sought for approval, the potential delivery of this area of land as a 3FE primary school with nursey has been assessed as a cumulative scheme within the technical assessments, as appropriate, to understand any likely cumulative effects (ES Volume 1, Chapter 6 to 13).
+
+
+1.87 Within the traffic and transport assessment (ES Volume 1, Chapter 7), and resultant air quality and noise assessments (ES Volume 1, Chapter 8 and 10), the 3FE primary school with nursery has been assessed cumulatively with the Proposed Development, as a standalone cumulative scheme and in combination with the aforementioned Plough Road scheme, to understand the impact of the proposed school in isolation. Further details on the assessment approach are set out in ES Volume 1, Chapter 7.
+
+
+# IDENTIFICATION OF IMPACTS, EFFECTS AND EFFECT SIGNIFICANCE
+
+
+## Terminology and Definitions
+
+
+## Reference to 'Impact' and 'Effect'
+
+
+1.88 The terms 'impact' and 'effect' are distinctly different. Having gained an understanding of the likely impact it is then important to know whether the change in environmental or socio-economic conditions results in a significant environmental effect. The impacts of the Proposed Development may or may not result in significant effects on the environment, depending on the sensitivity of the resource or receptor and potentially other
+
+<pageno> Page 16</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+Factors (such as duration). The assessment of the likely significant effects of the development is a requirement identified by Schedule 4 of the EIA Regulations.
+
+## Receptor Sensitivity and Magnitude of Impact
+
+1.89 To achieve a consistent approach across the different technical disciplines addressed within the ES, assessments broadly define the sensitivity of the receptors that could be affected by the Proposed Development and the magnitude of impact or change from the baseline conditions in order to derive the resultant effect.
+
+1.90 Terminology available to describe the sensitivity of receptors and magnitude of impact or change from the baseline conditions is broadly as follows:
+
+* High;
+* Medium;
+* Low;
+* Negligible; and
+* No Impact (in relation to magnitude of impact or change only).
+
+1.91 Each of the technical assessment chapters of the ES (ES Volume 1, Chapters: 6-13) provide further detail on the definition of each of the above terms specific to the topic in question and also provide the criteria, including sources and justifications, for quantifying the different levels of receptor sensitivity and 'impact magnitude'. Where possible, this is based upon quantitative and accepted criteria (for example, national standards for air quality and noise), together with the use of value judgement and expert interpretation.
+
+1.92 Alternatively, some technical assessment chapters differ in the terminology adopted to describe the magnitude of impact or change from the baseline conditions. Where this occurs, the alternative terminology adopted has been clearly set out within the individual ES chapter.
+
+## Identification of the Scale of Effect
+
+1.93 The basis for determining the resultant scale of effect generally takes into account the sensitivity of the receptor and magnitude of impact or change from the baseline conditions, which when combining these two factors into a matrix, can help determine the resultant scale of effect (an example matrix as shown in Table 1.2 – this may be adjusted to suit the technical topic in question).
+
+**Table 1.2 Scale of Effect Matrix**
+
+| Receptor Sensitivity | High | Medium | Low | Negligible |
+|---|---|---|---|---|
+| **High** | Major | Major | Moderate | Minor |
+| **Medium** | Major | Moderate | Minor | Negligible |
+| **Low** | Moderate | Minor | Minor | Negligible |
+| **Negligible** | Minor | Negligible | Negligible | Negligible |
+
+
+1.94 Table 1.3 provides the broad definition of the 'scale' of the resultant effect i.e. definitions of Major, Moderate, Minor and Negligible effects. The definitions in Table 1.3 may be adjusted to suit the technical topic in question; where this is the case revised definitions of effect scale are presented in the technical assessment chapters (ES Volume 1, Chapters: 6-13).
+
+1.95 Where there is 'No Effect' this is stated.
+
+**Table 1.3 Broad Definitions of the Scale of the Effect**
+
+| Scale of Effect | Description |
+|---|---|
+| Major | These effects may represent key factors in the decision-making process. Potentially associated with sites and features of national importance or could be important considerations at a regional or district scale. Major effects may also relate to resources or features which are unique to a receptor and which, if lost, cannot be replaced or relocated. |
+| Moderate | These effects, if adverse, are likely to be important at a local scale and on their own could have a material influence on decision-making. |
+| Minor | These effects may be raised as local issues and may be of relevance in the detailed design of the project but, are unlikely to be critical in the decision-making process. |
+| Negligible | Effects which are beneath levels of perception, within normal bounds of variation or within the margin of forecasting error, these effects are unlikely to influence decision-making, irrespective of other effects. |
+
+1.96 Table 1.4 provides a definition of the 'nature' of the resultant effect.
+
+**Table 1.4 Definition of the Nature of the Effect**
+
+| Nature of Effect | Description |
+|---|---|
+| Adverse | Detrimental or negative effects to an environmental / socio-economic resource or receptor. The quality of the environment is diminished or harmed. |
+| Beneficial | Advantageous or positive effect to an environmental / socio-economic resource or receptor. The quality of the environment is enhanced. |
+| Neutral | The quality of the environment is preserved or sustained or where there is an equal balance of benefit and harm. |
+
+## Geographic Extent of Effect
+
+1.97 The ES (ES Volume 1, Chapters: 6-13) identifies the geographic extent of the identified effects. At a spatial level, 'site' or 'local' effects are those affecting the site and neighbouring receptors, while effects upon receptors in the wider area / district, beyond the vicinity of the site and its neighbours, are at a 'district' level. Effects affecting Greater London are at a 'regional' level, whilst those which affect different parts of the country, or England, are considered being at a 'national' level.
+
+
+## Effect Duration
+
+1.98 For the purposes of the ES, effects that are generated as a result of the construction works (i.e. those that last for this set period of time) will be classed as 'temporary'; these maybe further classified as either 'short term' or 'medium-term' effects depending on the duration of the construction works that generate the effect in question. Effects that result from the completed and operational Proposed Development will be classed as 'permanent' or 'long-term' effects.
+
+1.99 Effects classified as being irreversible are those which are permanent and cannot be revoked.
+
+## Direct and Indirect Effects
+
+1.100 The ES identifies whether the effect is 'direct' (i.e. resulting without any intervening factors) or 'indirect' or 'secondary' (i.e. not directly caused or resulting from something else).
+
+## Residual Effects
+
+1.101 Where mitigation measures are identified to either eliminate or reduce adverse effects, these are explained within the ES, for example either through the design, or will be translated into construction commitments; or operational or managerial standards / procedures.
+
+1.102 The ES then highlights the 'residual' effects (those effects which remain following the implementation of suitable mitigation measures) and classifies these in accordance with the terminology defined above.
+
+## Effect Significance
+
+1.103 Following identification of an effect, the effect scale, nature, geographic extent and duration and whether the effects are direct or indirect, using the above summarised terminology, a clear statement is then made within the ES as to whether the effect is significant or not significant. As a general rule, the following applies:
+
+<pageno> Page 17</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 2: EIA Methodology
+
+* 'Moderate' or 'major' effects are deemed to be 'significant';
+* 'Minor' effects are 'not significant', although they may be a matter of local concern; and
+* 'Negligible' effects are 'not significant' and not a matter of local concern.
+
+1.104 Where this differs for a particular technical assessment, an explanation will be provided within the methodology section of the relevant topic's ES chapter.
+
+## STRUCTURE OF TECHNICAL ASSESSMENTS
+
+1.105 This ES reports on the potential (before mitigation) and residual (after mitigation) environmental effects of the Proposed Development during the enabling and construction works and on subsequent completion and operation. The ES also concludes with a summary of the likely significant beneficial, neutral and adverse environmental effects of the Proposed Development (ES Volume 1, Chapter 15: Likely Significant Effects and Conclusions).
+
+1.106 Each of the environmental topics considered in the EIA has been assigned a separate chapter in ES Volume 1 (Chapter 6 - 13 inclusive). Within each of the ES Volume 1 technical chapters the assessment is presented and reported in the following format:
+* An Introductory Table – setting out the author of the technical topic assessment, identification of relevant appendices, key topic related considerations and consultation as part of the EIA Scoping Report / Opinion;
+* Assessment Methodology – an explanation of the approach to defining the baseline conditions and assessment scenarios and evolved baseline conditions, the approach to undertaking the impact assessment (construction and operation, and any key assumptions made) and the definitions of the nature and scale of effect and what effects are deemed to be significant;
+* Baseline Conditions – a description of the baseline conditions of the site and surrounding area (as relevant to the technical topic in question - may include / be based upon a future baseline);
+* Receptors and Receptor Sensitivity – identification of the existing and introduced (new) receptors on the site and in the surrounding area that may be affected by the Proposed Development and identification of their sensitivity;
+* Potential Effects – an assessment of the likely significant effects of the Proposed Development during the enabling and construction works and on completion, setting out the impacts and effects associated with each aspect of the assessment and an evaluation of their significance against defined criteria without the implementation of mitigation;
+* Mitigation Measures, Monitoring and Residual Effects – a description of the mitigation measures that are being committed to and a summary of the residual effects of the Proposed Development;
+* Site Suitability – a description of site suitability assessments undertaken for the Proposed Development, included where relevant to the technical topic;
+* Assessment of Future Environment – an assessment of the likely significant effects of the Proposed Development in relation to the evolution of the baseline conditions and the assessment of cumulative effects; and
+* Likely Significant Effects – a short statement confirming which residual effects are considered to be significant.
+
+
+## ASSUMPTIONS AND LIMITATIONS
+
+1.107 The principal assumptions that have been made, and any limitations that have been identified, in undertaking the EIA are set out below. Assumptions specifically relevant to each technical topic have been set out in each technical chapter of the ES:
+* Baseline conditions have been established from a variety of sources, including historical data, but due to the dynamic nature of certain aspects of the environment, conditions at the site and surrounding land uses may change;
+* It is assumed that information received from third parties is accurate, complete and up to date;
+* The assessments contained within each of the ES Volume 1 technical chapters are based on a 'reasonable, worst case scenario' that assesses the maximum parameters of development as part of the outline components of the application. Where the maximum parameter is not considered to be a worst-case assessment, this is clearly set out where relevant within the methodologies of the ES Volume 1 technical chapters, where relevant;
+* The assessments contained within each of the technical assessment chapters of the ES (ES Volume 1, Chapters: 6-13) are based on the assumption that mitigation measures are implemented - as set out in application drawings, through regulatory regimes or via the management controls, within ES Volume 1, Chapter 4: The Proposed Development and ES Volume 1, Chapter 5: Enabling and Construction Works, as well as the mitigation and monitoring measures outlined within ES Volume 1, Chapter 16: Environmental Management, Mitigation and Monitoring Schedule. It is assumed that the implementation of the mitigation measures identified in this ES are secured by the TDC, through planning conditions (as appropriate);
+* Enabling and construction works across the site would take place substantially in accordance with the programme of works described in ES Volume 1, Chapter 5: Enabling and Construction Works;
+* The aim of the EIA is not to assess the Proposed Development's compliance/ performance against planning policy, as this is considered within the Planning Statement that accompanies the planning application. Instead, reference is made to relevant national, regional and local policy and guidance to inform the scope of the assessment, the assessment methodologies applied, and the existence of any sensitive receptors to be considered;
+* Where detailed information has not been available, reasonable assumptions have been made, and have been clearly set out, based on the professional experience of the author of the ES Chapter based on other developments of similar type and scale, to enable assessment of likely significant effects; and
+* Consented or reasonably foreseeable cumulative schemes will be implemented substantially in accordance with information that is publicly available and subject to the same regulatory regimes and good practice management controls as this Proposed Development.
+
+<pageno> Page 18</pageno>
+
+```markdown
+# Land West of Chapel Road, Smallfield Environmental Statement: Volume 1
+
+## Chapter 3: Alternatives and Design Evolution
+```
+
+<pageno> Page 19</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+## INTRODUCTION
+
+3.1 This ES chapter summarises the main design alternatives considered by Rydon Homes Limited (the Applicant) and details the environmental considerations (including opportunities and constraints) that have influenced the design.
+
+3.2 A narrative is provided on the evolution of the design, focusing on key design modifications that were made during the design process. Environmental considerations which have influenced the design evolution process are discussed where relevant.
+
+## SITE AND SURROUNDING CONTEXT
+
+3.3 The site covers a total area of approximately 15 hectares (ha) and falls within the administrative boundary of Tandridge District Council (TDC). TDC is a district of Surrey County Council (SCC). The site is centred on Ordnance Survey National Grid Reference TQ 31674 43774.
+
+3.4 The surrounding site context is detailed below and illustrated within Figure 3.1.
+
+3.5 The site is bound by:
+* A cluster of residential properties adjacent to the northeast of the site at the corner of Chapel Road and Rookery Lane;
+* Pastural agricultural land to the north of the site to Rookery Lane;
+* Smallfield Raceway track located approximately 175m northwest of the site boundary;
+* Chapel Road to the east of the site, beyond which are one and two storey residential properties to the east of the site along Chapel Road;
+* The gardens of residential properties along Carey's Close and Careys Wood to the south; and
+* The site is immediately bound by trees, beyond which lies a PROW (481 Burstow Bridleway) to the west of the site. Agricultural uses lie beyond the PROW Bridleway. Two story residential properties are located to the southwest of the site along Hayes Walk.
+
+3.6 The majority of site which lies to the north of Careys Wood, comprises a pastural agricultural field with hedgerows and vegetation defining each boundary. Access to the site is currently via a gateway located along Chapel Road.
+
+3.7 The site is designated as Green Belt.
+
+3.8 Historic development of Smallfield was sporadic and the focused centre of the village was not formed util the mid-20th century. Consequently, the majority of the housing within the village is less than one hundred years old and estate built.
+
+3.9 Building heights within Smallfield are generally two storeys throughout the village, with a large amount of single storey houses within specific streets. Many of the houses have had loft conversions since being built and there are therefore several three storey buildings presenting as two storey properties.
+
+## Environmental Context
+
+### Water Resources and Flood Risk
+
+3.10 The site is located in Flood Zone 1, meaning the site has a low probability of flooding from rivers/seas.
+
+3.11 The site has a 'Low' risk (0.1% to 1%) of flooding from surface water.
+
+3.12 The site is not located within a groundwater Source Protection Zone (SPZ) and no SPZ's are located within 2km of the site. It does not fall withing a Drinking Water Safeguard Zone (groundwater) however, the site does fall within a Drinking Water Safeguard Zone (surface water).
+
+3.13 An 'ordinary watercourse' is located along part of the northern boundary of the site. The watercourse flows in a westerly direction until it meets the Weatherhill Stream (located approximately 140m east of the site).
+
+3.14 Burstow Stream is located approximately 1.1km to the west of the site.
+
+3.15 There are no groundwater abstractions on the site, or within a 2km radius of the site. The site is not within a groundwater management area.
+
+3.16 The closest 'main river' is the Weatherhill Stream, located approximately 140m east of the site. The Weatherhill stream is a tributary to the 'main river' named the Burstow Stream which is located approximately 1.1.km west of the site.
+
+3.17 Smallfield has historically and continues to be affected by flooding, with much of Smallfield located within Flood Zone 3, with a 'High' risk (1% or more) of flooding from surface water.
+
+3.18 Although the site has not experienced historic flooding, Smallfield has experienced extensive flooding, which is exasperated by the number of fluvial and surface water flow paths converging into the village from multiple directions and topography within and around the village which restricts the free discharge of this water. Records indicate that Smallfield experienced flooding in September 1968, November 1974, and during the winter of 2013/14. In all three flood events, flooding was as a result of the fluvial channel exceeding its capacity. Data from the winter 2013/14 floods indicate that approximately 150 properties were affected across Smallfield as a result of flooding. Other recorded flood events in Smallfield include The Great Flood of 1968, 1974, June 2019. Many of these flood events are recorded as being the result of river channels exceeding their capacity.
+
+### Air Quality
+
+3.19 The site is not located within an Air Quality Management Area (AQMA).
+
+3.20 TDC operate a series of diffusion tubes and publish data annually. TDC identifies one diffusion tube located in Godstone (TD10) on the High Street, approximately 8.35km from the site. The closest council owned diffusion tubes to the site are TD19 and TD26. There are no NO2 monitoring locations within 300m of the site. TD19 is located approximately 365m to the west of the site. TD26 is approximately 740m southwest of the site.
+
+3.21 The nearest major road is the M23 located approximately 750m west of the site. Gatwick Airport is located approximately 3.6km west of the site.
+
+3.22 There have been no recorded exceedances of the annual NO2 objective at either of the diffusion monitoring sites since 2015, with measured concentrations well below the objective.
+
+### Ecology and Biodiversity
+
+3.23 The site does not fall within boundaries of any Special Areas of Conservation (SAC), Specially Protected Areas (SPA), Ramsar sites, Sites of Special Scientific Interest (SSSI), National Nature reserves (NNR) or Local Nature Reserves (LNR).
+
+3.24 The majority of the site comprises improved grassland, with small areas of shrub, vegetation, bounded by hedgerows and trees. The Weatherhill Stream is located along the northwest boundary.
+
+3.25 The site falls within the SSSI Impact Risk Zone to the Mole Gap to Reigate Escarpment (SAC), Hedgecourt (SSSI) and Blindley Heath (SSSI).
+
+3.26 The site falls within a Countryside Stewardship Agreement Management Area (Middle Tier).
+
+3.27 The nearest Site of Importance Nature conservation is located approximately 660m northeast from the site.
+
+### Built Heritage and Conservation Areas
+
+3.28 The site is not located in a Conservation Area, not does it contain any listed buildings.
+
+3.29 The nearest conservation areas (CA) to the site is the Burstow small historic village CA (approximately 6 hectares) and the Outwood CA (village centred on Outwood Common and Grade I listed Outwood Mill) (approximately 34 hectares).
+
+3.30 The closest listed buildings are Manor Cottage (Grade II, approximately 30m southeast of the site), Barn southwest of Burstow Lodge (Grade II, located approximately 160m north), Burstow Lodge (Grade II, located approximately 230m north), and Twyners Croft (Grade II, located approximately 360m southwest).
+
+3.31 The nearest Scheduled Monument is the Medieval or East Post-Medieval Tannery, Scotchman's Copse located approximately 2km northwest from the site.
+
+<pageno> Page 20</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+3.32 There are several features located north of the site, that are associated with local and national history. These include an anti-tank ditch (north), the site of a former roadblock (northeast), and three pillboxes (northwest).
+3.33 The site does not fall within or adjacent to an Area of High Archaeological Potential (AHAP) or Country Site of Archaeological Importance (CSAI).
+
+## Noise and Vibration
+
+3.34 There is predominantly road traffic noise from the local highway network and the M23 (500m west), to the west of Smallfield. Noise from aircraft arriving and departing from Gatwick Airport to the west of Smallfield.
+3.35 There is a potential for limited noise impacts from the 'Smallfield Raceway' approximately 170m from the site.
+3.36 Nearby noise sensitive receptors include but are not limited to residential dwellings on Chapel Road, Rookery Lane / Rookery Hill, Careys Wood / Carey's Close, and Hayes Walk.
+
+## Traffic and Transport
+
+3.37 Two bus stops are located along Chapel Road serving bus services 315 and 612. There are a number of other bus stops within close proximity of the site, served by bus services 324, 434, 422, and 624. The nearest railway station is Horley, located approximately 3.15km southwest from the site, with services to Central London, Peterborough, Bedford and Horsham.
+3.38 On-street parking within the centre of the village causes congestion and safety concerns. Chapel Road does not have a footpath on both sides of the road in all places and there are no suitable crossing facilities.
+3.39 A number of the key roads and junctions do not operate efficiently and can pose safety concerns for pedestrians and other drivers where insufficient crossing points exist.
+3.40 Two national cycle network routes (NCR 20 and NCR 21) are located within the surrounding area, with NCR 21 passing underneath the South Terminal of Gatwick. Public Rights of Way (PROW) are located to the west of the site, including Footpath 482 and Bridleway 481.
+
+## Ground Conditions
+
+3.41 The site comprises of Weald Clay Formation (Mudstone) bedrock deposits, a small segment to the southwest is overlayed by superficial river terrace deposits (undifferentiated), comprising of sand and gravel.
+3.42 The site lies within an area of medium risk from Unexploded Ordnance (UXO) and not within a Radon Affected area (less than 1% of properties are above the action level).
+3.43 The site is not located within a Nitrate Vulnerable Zone (NVZ).
+3.44 There are two records of potential contaminative historical and current land uses on the site. The World War Two (WW2) Pillbox, within the north western extent of the site; and two pylons currently within the northern half of the site.
+3.45 Based on previous land uses within the site and within a 250m radius of the site, contaminates such as Polycyclic Aromatic Hydrocarbons (PAHs), other hydrocarbons, asbestos and heavy metals could all be present on the site, specifically in the northwest of the site.
+3.46 There are no borehole records across the site. The nearest borehole (TQ34SW1) is located 150m north of the site and extends to a depth of 106m showing the following geological sequence: Brown Clay (4.9m thick), Grey Clay (51.8m thick) and hard grey clay (50.0m thick). No groundwater was identified in the borehole record.
+
+## Aviation
+
+3.47 Gatwick Airport is located approximately 3.6km southwest of the site is located within the Gatwick Airport Safeguarding Area.
+3.48 The Proposed Development has been set to a maximum height of three storeys (74.34m AOD), and therefore falls below any maximum height requirements within the Safeguarding area.
+
+## Landscape and Visual Impact Assessment
+
+3.49 Throughout construction suitable measures have been implemented including maximum crane heights and standard methods of avoidance of light pollution and glare.
+3.50 The site does not lie within any statutory protected views.
+3.51 The site lies within area SMA013 (Tandridge Landscape Capacity and Sensitivity Study 2016) which recognises the site's contribution to the landscape setting of the village, and also the containment in the wider landscape. The site provides a semi-open rural aspect to the settlement on the west side of Chapel Road on the northern approach to Smallfield. The site also lies within a Historic Landscape due to its field patters (Historic Landscape Reference: BO066).
+3.52 The site is located within The South Nutfield to Swaynesland Low Weald Farmland Landscape Character Area (WF3), under the Landscape Character Area Assessment¹. The South Nutfield to Swaynesland Low Weald Farmland Character Area is an extensive area of low weald farmland which stretches from Horley and Redhill in the west, to the county boundary with Kent in the east. It is defined by the change in underlying geology to the north from clays to greensand, rising to the high weald to the south and the county boundary to the east. Settlement to the west including Earlswood, South Earlswood, Salfords, and Horley, form an almost continuous line of settlements along the A23 and define the extent of the character area to the west.
+3.53 The character area encloses the settlements of Smallfield, Outwood, South Godstone, Blindley Heath, and Lingfield, and adjoins South Nutfield and the south of Oxted. The boundary follows recognisable features such as roads and field boundaries. The area is outside the Surrey Hills.
+
+
+## Social Infrastructure
+
+3.54 The nearest education facility is Burstow Primary and Nursery School, located approximately 310m south of the site.
+3.55 The nearest secondary schools include Oakwood School (approximately 2.80km west), The Gatwick School (approximately 5.40km southwest), Hazelwick School (approximately 6.60km southwest), Imberhorne School (approximately 7.40km southeast) and Reigate School (approximately 7.50km northwest).
+3.56 The nearest health infrastructure is the NHS General Practice (GP) Surgeries Smallfield Surgery (approximately 380m south of the site), Birchwood Medical Practice (approximately 3.45km west) and Wayside Medical Practice (approximately 7.40km northwest). East Surrey Hospital is located approximately 5.70km northwest of the site. Dentistree Dental Practice is located approximately 3.20km southwest of the site and Horley and Gatwick Dental Centre is located approximately 3.45km southwest.
+3.57 Social infrastructure within the Smallfield area and surrounding the site is presented within Figure 3.2.
+
+## Planning Designations
+
+3.58 The site does not lie within any dedicated site allocation, within adopted policies (Tandridge District Core Strategy and Local Plan Part 2).
+
+
+¹ Surrey County Council. Landscape Character Assessment (2015). Available at: Landscape Character Assessment - Surrey County Council (surreycc.gov.uk)
+
+<pageno> Page 21</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+## Figure 3.1 Existing Site and Surrounding Context
+
+**Key**
+
+* The Site
+* Site of Nature Conservation Importance (SNCI)
+* Area of High Archaeological Potential
+* Motorway
+* Listed Building
+* Scheduled Monument
+* Medical Facilities
+* Education Facilities
+* Bus Stop
+
+**Figure Notes:** dashed circle indicates an approximate 1km radius from the site.
+
+<pageno> Page 22</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+## Figure 3.2 Social Infrastructure Surrounding the Site
+
+**(Image)**
+
+## ALTERNATIVES ANALYSIS
+
+3.59 The following sections review the alternatives to the Proposed Development that have been considered by the Applicant (as relevant), including:
+
+* The Do-Nothing / No Development Alternative;
+* Alternative Sites; and
+* Alternative Designs and Design Evolution.
+
+### Do-Nothing / No Development Alternative
+
+3.60 The Do-Nothing / No Development Alternative refers to the option of leaving the site in its current state.
+
+3.61 Doing nothing across the site would not be desirable. As part of the proposal, the Applicant is providing extensive flood alleviation measures to tackle flooding issues within the Smallfield area, housing provision and the existing road network around the site is currently considered unsafe. The Proposed Development tackles these issues whilst also bringing forward residential provision to allow for feasibility across the scheme in addition to allocating an area of the site for future education use.
+
+3.62 The Do-Nothing option on the site has therefore not been considered in further detail as the site represents an opportunity to be redeveloped to provide the provision of a mixed tenure housing provision (including affordable housing), flood alleviation measures, land allocated for education, new transport infrastructure and landscaping works.
+
+### Alternative Sites
+
+3.63 As the Applicant has an option agreement on the site, alternative sites or locations for the Proposed Development have not been considered by the Applicant. As detailed above, the site offers the opportunity to redevelop the site bringing about benefits for the local area including flood alleviation measures and provision of 270 new homes.
+
+
+## Alternative Designs
+
+3.64 The 'Design Evolution' section of this ES chapter sets out the key design considerations which have guided the evolution of the Proposed Development. The design has evolved as a result of these starting principles. No wholescale alternative designs have been developed, which differ from these starting principles, however, the design of the Proposed Development has emerged and evolved in response to collaboration and feedback from the pre-application consultation process (both in terms of the public consultation process and the pre-application discussions with the TDC and SCC) as well as design development, and through technical and environmental design analysis of the scheme.
+
+3.65 The following sub-sections of this ES chapter therefore describe the design evolution processes undertaken by the Applicant's design team. The sub sections are structured around the main design considerations and the key design changes made throughout the design evolution process.
+
+3.66 It is pertinent to note that the Applicant was previously pursuing a three-site approach (upon which the EIA Scoping Report was based). At this moment in time Burstow Primary School have confirmed that there is still the long term ambition to move to the site. However, there are other more immediate challenges which means that they are unable to confirm a timescale. As such, it has been decided to progress solely with the proposals on the land west of Chapel Road. This ES chapter is therefore based on the design evolution of the land west of Chapel Road (i.e. the site).
+
+
+## DESIGN EVOLUTION
+
+## Key Design Considerations
+
+### Site Environmental Opportunities and Constraints
+
+3.67 The opportunities and constraints across the site have influenced the overall design evolution and the final design of the Proposed Development (presented within ES Volume 1, Chapter 4: The Proposed Development).
+
+#### Opportunities and Constraints
+
+3.68 The Proposed Development will provide a large proportion of affordable housing to the area, this will be delivered through a variety of housing types and tenure mixes. Refer to ES Volume 1, Chapter 4: The Proposed Development for details of the illustrative housing mix across the Proposed Development.
+
+3.69 The existing pedestrian routes along Chapel Road do not provide suitable crossing points or footways. The Proposed Development is therefore exploring options to tackle this and improve and widen the crossing and footways within the area.
+
+3.70 Within the Proposed Development, there is the opportunity to divert surface water runoff from the north of the village away from the Weatherhill Stream via a channel located within Chapel Road. There has also been the provision of attenuation basins in the site to capture runoff from the whole of the site.
+
+3.71 Although the site is located within Flood Zone 1, with a low probability of flooding, parts of Smallfield are located within areas at risk of flooding. This has been a key consideration within the emerging design proposals. Details of specific embedded mitigation are included within ES Volume 1, Chapter 4: The Proposed Development.
+
+3.72 Electricity pylons: The northern portion of the site currently hosts existing electricity pylons which will remain. Residential housing needs to be situated at least 9m away for the electricity pylons which has therefore influenced the overall layout of the residential homes across the site.
+
+3.73 Trees: There are many mature trees which align the site's boundaries, and these will need to be retained and protected throughout the construction works.
+
+3.74 Refer to Figure 3.3 for the constraints across the site.
+
+<pageno> Page 23</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+## Figure 3.3 Constraints Map
+
+## 3.75
+A series of concept 'layers' outline the key design principles proposed for the site, placed in a hierarchical order in terms of their importance to the success of the site.
+
+## Figure 3.4 Concept Design Layers
+
+SITE BOUNDARY LINE
+PROW - BRIDLEWAY
+PROW - FOOTPATH
+RELATIONSHIP TO NEIGHBOURING PROPERTIES
+EXISTING WATER/STREAM
+WIDER VIEWS OF COUNTRYSIDE TO THE NORTH
+
+SPOT LEVEL (AOD)
+LEVEL CONTOUR
+DIRECTION OF TOPOGRAPHIC INCREASE
+LISTED BUILDING OR STRUCTURE
+OVERHEAD LINES AND 10m EASEMENT FROM CABLES
+ELECTRICITY CABLE AND EASEMENT
+
+EXISTING TREE OR TREE GROUPING
+TREE OR GROUP ROOT PROTECTION AREA
+DESIGNATED GREEN BELT LAND AREA
+DESIGNATED ANCIENT WOODLAND AREA
+PROPOSED VEHICULAR ACCESS
+
+
+Base Plan
+Green Framework
+Existing Trees
+Access and Desire Lines
+Existing Public Right of Way
+Potential Desire Lines Across Site
+Potential Pedestrian Access
+Potential Vehicle Access
+
+Northern Amenity Open Space
+Western Corridor
+Green Corridor
+Parkland to Edge on Chapel Rd
+Retention of Trees/Screening
+Land Uses
+Residential
+Land for School
+
+Potential Key Spaces
+Character and Identity
+Nodal Points/Key Spaces
+Chapel Road Frontage
+Northern Edge
+Western Corridor Frontage
+Green Corridor
+Internal Residential Streets
+
+<pageno> Page 24</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+## Consultation
+
+3.76 Throughout the design process, discussions were held with the TDC, SCC Highways / Flooding / Place Planning, Burstow Parish Council, Burstow School (and Governors), Councillors and Ward Councillors, Public Consultation, Design South East, Smallfield Flood Action Group and local residents.
+
+3.77 A full list of consultation undertaken is provided within the Statement of Community Involvement which is being submitted alongside the planning application.
+
+3.78 The following list details the timeline of meetings and consultation held during the design process.
+
+*Tandridge District Council:*
+
+* 2 February 2022: Initial Meeting within TDC Planning (hosted online);
+* 17 March 2022: Agreement of pre-application material (hosted online);
+* 1 April 2022: Pre-Application Meeting;
+* 4 April 2022: Site Visit including a walk on the school premises;
+* 13 May 2022: Pre-Application Meeting;
+* 9 September 2022: Pre-Application Meeting;
+
+*Surrey County Council*
+
+* 24 November 2021: Surrey County Council Road Safety - Velocity and Rydon Homes initial meeting with SCC Road Safety regarding initial concept for project and to discuss the road safety proposals for Wheelers Lanes and Redehall Road prepared by Surrey;
+* 23 June 2022: Pre-Application Meeting;
+* 6 September: Pre-Application Meeting;
+
+*Surrey County Council Flooding*
+
+* 17 March 2022: Discussion on Smallfield issues and potential strategy;
+* 27 June 2022: Discussion on proposals for flood alleviation;
+* 30 August 2022: Discussion on final proposals;
+
+*Surrey County Place Planning*
+
+* 2 December 2021: Introduction to the proposal and proposed approach;
+* 4 January 2022: Discussion on school place requirements;
+* 10 January 2022: Email from SCC stating that according to currently projections, they would not warrant additional capacity at this state but would welcome a design that would allowed for expansion, if required;
+* 24 January 2022: Discussion regarding evolving proposals and the engagement with the School. Asset Management keen to understand timescales as there is a pressing need for special education buildings / school. The anticipated timescales did not work;
+* 15 February 2022: Discussion on the proposal and location of the school within Smallfield;
+* 29 April 2022: Update on the school design and requirements for education in Smallfield;
+* 23 August 2022: Update on final school design - drawings provided for more detailed review;
+* 14 February 2023: Discussion regarding Burstow Primary School Programme;
+* 8 June 2023: Discussion regarding education need for Surrey as a whole and Burstow Primary School;
+
+*Parish Council*
+
+* 26 January 2022: Initial meeting with brief presentation to Clerk and Chair. Arrangements made for whole Parish Council meeting;
+* 8 February 2022: Presentation to the full Parish Council;
+* 8 June 2022: Booking of future engagement events; and
+* 28 June 2022: Presentation to the Parish Council in a closed meeting;
+* 12 September 2022: Invitation to final public consultation;
+
+Ward councillors were updated between February and July 2022.
+
+
+*Other Meeting and Engagement*
+
+* 3 and 5 March 2022 Public Exhibition: The public exhibition was advertised through a mailshot sent to 1,667 addresses in and around Smallfield, and through a project website. The exhibition was attended by over 200 individuals during the two days. Information boards were displayed, explain the vision for the project and A3 plans were also made available for participants to review. Feedback forms were returned by 70 residents. The feedback was analysed and has been fed into the design development process;
+* 22 March 2022: Meeting with local residents about activities to the north of the site;
+* 5 April 2022: Meeting with the landowner to the west;
+* 30 June 2022: Meeting with Design South East;
+* 14-16 July 2022 Exhibitions: this was attended by over 100 individuals during the two days. Feedback forms were retuned by 13 residents. The feedback has been analysed and it has fed into the design development process, ahead of the last round of consultation taken place in September;
+* 10 August 2022: Meeting Design South East;
+* 19 August 2022: Meeting with adjacent landowners to discuss proposals:
+* 23 August 2022: Meeting with adjacent landowners to discuss proposals;
+* W.C. 29 August- Smallfield Flood Action group;
+* 21 September 2022: Public Webinar;
+* 12 October 2022: Meeting with adjacent landowners to discuss proposals; and
+* June 2021 to July 2022: Consultation with Burstow Primary School regarding provision of space secured for future education.
+
+
+## Initial Scheme Proposals
+
+3.79 The Proposed Development has been subject to extensive design discussions and initially included the delivery of a school as part of the planning application (refer to Paragraph 3.66). The evolution of the school design is included in the chapter below to demonstrate that the area of land is suitable for a 3 FE Primary School with Nursery (630 pupils + 52 nursery). These design discussions and the analysis of the site, the surrounding context and the opportunities and constraints have resulted in numerous design options being explored which test the site layout, in order to assist in determining the most appropriate design for the site.
+
+3.80 The initial design concept is illustrated by image one within Figure 3.7. The land reserved for education to the north of the site was considered to be located too far away for the centre of Smallfield.
+
+3.81 Within image two of Figure 3.7, the land reserved for education being positioned in the southeastern corner of the scheme was considered to block a large proportion of frontage onto Chapel Road.
+
+3.82 The preferred location of the land reserved for education has been broadly taken forward to that displayed within image three of Figure 3.7, with the land reserved for education located along the southern edge of the site, with the residential properties located in the centre to northern edge. This option was also considered to allow for a dual access to the land reserved for education from the bridleway linking Weatherhill Road and The Cravens.
+
+3.83 Figure 3.7 demonstrates the Illustrative Scheme presented within the Design South East Workshop 1 in June 2022 after the chosen initial design concept (image 3) was taken forward.
+
+<pageno> Page 25</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+**Figure 3.7** Initial Design Concepts for the Proposed Development
+
+**Figure 3.8** Illustrative Scheme the Proposed Development Presented During Design South East Workshop - June 2022
+
+## 3.84 Comments received by the Design South East Review Panel from the first workshop included:
+
+* Improving permeability and connections;
+* The consideration of how new open spaces and play areas will be used;
+* Review relation of housing with pylons - consideration of the opportunities to reduce visual prominence of the pylons; consideration of landscape and Sustainable Drainage Systems (SuDS) around the base of the pylons to provide a buffer;
+* Re-consideration of the green corridor to possibly provide a diagonal route between the land reserved for education and northwest corner;
+* Create a green corridor along the land reserved for education boundary rather than backing onto properties;
+* Consider more than one vehicle entrance;
+* Create a more formal grid pattern to the framework plan incorporating a green grid with alternative character to streets; and
+* Review location of bus stop along Chapel Road.
+
+## 3.85 Subsequently and to address those comments raised after Design South East Panel in June 2022, the Applicant and their design team responded with three revised framework plan options which proposed the following alterations which were presented at the Design South East Workshop 2 in August 2022 (as shown in Figure 3.9, Figure 3.10 and Figure 3.11):
+
+1. The land secured for education was relocated closer to Chapel Road.
+2. The green space to the north of the site allowed for a direct green route from open space to the north along a boulevard from the land secured for education;
+3. The equipped play area was relocated opposite the land secured for education so that it is accessible for any future school children associated with the land secured for education;
+4. Green corridor running east-west along the northern edge of the land for education linking with the street network moving north;
+5. The grid pattern for the residential properties was aligned with the access points from Chapel Road;
+6. A new 'Y' shaped northern access off Chapel Road was provided to allow for a transition from the rural character and the start of the built up area travelling south along Chapel Road;
+7. A landscaped Chapel Road green approach was provided to further reduce the impact of pylon base with planting creating a greater separation distance between the pylons and the residential properties;
+8. The routes to the northwest direct views away from the northwest pylon and houses will be sighted 'side on' and road could stop short to reduce dominance;
+9. Revised basins along the western edge and southwestern corner allowing for pedestrian / cycle link between bridleway and east west green corridor;
+10. Housing extended toward western edge to improve surveillance over green corridor and access to bridle way. There is also the potential to incorporate swale between trees and houses link attenuation along the boundary; and
+11. Further deviation provided to building line along western edge to create variance and improve spaces.
+
+<pageno> Page 26</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+**Figure 3.9** Revisited Design Option A – August 2022
+
+**Figure 3.10** Revisited Design Option B - August 2022
+
+<pageno> Page 27</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+**Figure 3.11** Revisited Design Option C - August 2022
+
+3.86 Comments received by the Design South East Review Panel from the second workshop included:
+
+* Climate adaptation measures should be considered in the design of buildings, landscape and public spaces;
+* To reduce the rigidity of the grid layout, the streets could have a different treatment at the edge of the site to provide a more informal interface with the landscape;
+* Consider the use of bunds around the sustainable drainage ponds which risks appearing engineered and artificial and explore how the landform can be sculpted in a naturalistic way to be visually appealing while performing its drainage functions;
+* Consider how the ponds could be used when dry and design them for particular uses and activities;
+
+
+* Consider whether access to ponds can be provided safely via a jetty or similar structure;
+* Access to the housing arrangement in the southwestern corner of the site will require careful detailing to ensure the street is not used as a place for turning, potentially through the use of a continuous pedestrian crossing over the junction and / or a gate;
+* Consider closing the eastern north-south green corridor to through traffic and designing it with a pedestrian and cyclist focus to ensure that it is not used as the main traffic artery between the land reserved for education and the vehicular entrances to the site;
+* Further consideration to ensure the main north-south pedestrian route and the access to the land reserved for education are properly coordinated to create an attractive and legible gateway to the land reserved for education;
+* Consider how the green corridors will provide an attractive, safe and quite space while allowing access for cars and for parking provision;
+* Explore alternative parking arrangements as on-plot parking which requires crossovers for private drives will limit the number of street trees that are possible;
+* Consider improvement of the northern vehicular access point to ensure the junction radius is as small as possible and explore whether the junction could be angled rather than at a 90 degree angle with Chapel Road;
+* Pedestrian access at the northern access point could be angled to align with the desire line from Chapel Road towards the northern open space;
+* Consider addition of an informal pedestrian crossing of Chapel Road at the northern access point to help slow traffic; and
+* Consider addition of an internal pedestrian route running parallel to Chapel Road with a shared surface lane of variable width for pedestrians and cyclists, which will also allow vehicle access for residents of homes fronting onto Chapel Road.
+
+
+3.87 Subsequently and to address those comments raised after Design South East Panel in August 2022, the Applicant and their design team responded with the following alterations and comments:
+
+* Planting areas throughout the scheme will be designed with drought in mind. Native species or cultivars of native species will be specified in order to further help possible local conditions;
+* Proposed character areas were added to the scheme to provide a differing treatment to suit their setting and ensure a typology based approach to character;
+* Gradients for the ground that ties the basins into the existing land could be reduced where feasible to help blend the drainage basins more uniformly into the existing landscape;
+* The attenuation basins will be 'outline' basins meaning that all surface water runoff from the development flows through them for water quality purposes. Walkways will be provided around each basin for maintenance and amenity purposes, allowing for residents to walk around them. When the basins are dry, they will form part public open space;
+* The layout of the southwestern corner of the site has changed with the addition of a 'private gate' proposed, which will reduce vehicle speeds crossing the pedestrian route ensuring vehicles have to stop at the junction and turning will not be possible;
+* Alternative options for the eastern north-south green corridor were reviewed to change the route to pedestrian only, however, it was felt that this change had a detrimental impact on the overall street framework and hierarchy of streets, and therefore the design team decided to keep this as a dual-purpose street for vehicles as well as pedestrians. Cross sections of the street can be seen in ES Volume 1, Chapter 4: The Proposed Development, demonstrating how pedestrians and cycles can move along the street independently to traffic and have priority over vehicles;
+* For the dual-purpose green streets, limitations to crossovers have been proposed with alternative parking strategies such as parking courts or rear / side parking, which would reduce crossovers;
+
+<pageno> Page 28</pageno>
+
+• Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+• The improvement of the northern access point will be detained in future Reserved Matters Applications;
+• The pedestrian access at the northern access point has been angled to align with the desire line from Chapel Road towards the northern open space and an informal pedestrian crossing of Chapel Road at the northern access point has been added; and
+• An internal pedestrian route running parallel to Chapel Road with a shared surface lane of variable width for pedestrians and cyclists, which will also allow vehicle access for residents of homes fronting onto Chapel Road.
+
+3.88 As a result of the development design options through the design workshop process and public engagement, the design team settled on a final Framework Masterplan that would be used for the basis of the Outline planning application, on which the Parameter plans and the Illustrative Scheme would be based.
+
+3.89 The Applicant has subsequently decided to remove the detailed design of the school from the planning application, and instead secure the land for future education uses, with designs to be established via a subsequent planning application. The land identified for education use can be seen in Figure 3.12.
+
+3.90 The key design principles proposed in the Framework Masterplan included the following (as shown in Figure 3.12):
+1. Northern arrival into development - creation of northern gateway into Smallfield;
+2. Secondary vehicle access into development from Chapel Road;
+3. Creation of new pedestrian route within existing verge along western side of Chapel Road;
+4. Pedestrian arrival point into site - creation of landscaped space with opportunities for play, outside of gates to land reserved for education;
+5. Land identified for education use;
+6. Development area for new residential homes - central development parcels to provide higher density;
+7. Development area for new residential homes - northern development parcels to provide lower density;
+8. Public open space with dual function providing Sustainable Drainage features across open space;
+9. Pedestrian arrival point into site - from bridleway to west, creation of landscaped space incorporating Sustainable Drainage features;
+10. Green buffer along western edge respecting mature tree line and providing opportunities for Sustainable Drainage features;
+11. Green movement corridor - between Chapel Road/ land reserved for education pedestrian access and bridleway access;
+12. Green movement corridor - between Chapel Road / land reserved for education pedestrian access and public open space.
+
+<pageno> Page 29</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+## ENVIRONMENTAL CONSIDERATIONS AND DESIGN INFLUENCE
+
+### Ecology and Biodiversity
+
+3.91 Planting will comprise strong emphasis on native species and the creation of new habitats to contribute to biodiversity net gain, though the creation of a grassy mosaic, including tussocky damp meadow grass, with gentle slight depressions for water (when inundated), native trees and scrub groups, as well as fruiting trees and a mixture of trees that help ensure there is a soft transition from the village towards the wooded ridge to the north (at Outwood).
+
+3.92 The retention of hedgerows throughout the site has been a key design consideration. The Proposed Development has ensured that a majority of the existing hedgerows are retained. During the evolution of the design of the Proposed Development, it was identified that the removal of minor sections of the hedgerow that runs along the eastern boundary would be required to facilitate site access. New hedgerow planting of a length / area greater than that lost is to be included within the Proposed Development based around native species of local provenance.
+
+3.93 In addition, the removal of Cherry Laurel, an invasive species, from the hedgerow that runs along the southern boundary is proposed as part of the landscaping proposals.
+
+3.94 Additionally, the proposals include the planting of new trees throughout the site and generally improving the quality of tree provision and increasing the amount of landscaping across the site.
+
+
+### Flooding and Drainage
+
+3.95 Consideration of the issue of flooding within Smallfield has been an important factor in the evolution of the design of the Proposed Development. The village of Smallfield has regularly experienced flooding issues, as detailed in the 'Environmental Context section above. Advanced discussions have been had with both Surrey County Council and Thames Water as part of the pre-application process. In order to overcome the existing local challenges and to help deliver improvements within the area, the following challenges and opportunities have been identified:
+
+* Opportunity to divert surface water runoff from the north of the village away from the Weatherhill Stream catchment through flood alleviation in the north of the site. This would reduce the amount of surface water entering the combined sewers and help steer flooding away from certain residential properties.
+* Provision of attenuation basins on the site to capture runoff of the land and ensure that there is reduction in peak flow of water leaving the site.
+
+3.96 In order to assess and demonstrate the potential impact of the flood alleviation scheme proposed, a comparison of a recent flood event in 2013 as a "Do Nothing" scenario was undertaken with the same event including the flood alleviation as a "Defended" scenario. This comparison, as shown in Figure 3.12, demonstrates the benefits of implementing the proposed scheme.
+
+3.97 In the winter of 2013/2014, several storm events occurred in relatively quick succession. The Burstow rain gauge recorded 76mm of rainfall over the 23rd and 24th December 2013. The SCC Section 19 report suggests that this magnitude of rainfall would equate to approximately a 3.33% (1 in 30) Annual Probability (AP) flood event.
+
+3.98 Rainfall data was obtained from the Met Office for this event and a Direct Rainfall model was produced to recreate the flooding that was experienced in Smallfield during the Dec 23rd to Dec 24th event. The maximum extent of flooding under the "Do Nothing" scenario correlates well with the Environment Agency's recorded flood outline for the same event which was mapped at the time from anecdotal evidence. The "Defended" scenario estimates the impact of the same flood if mitigation measures on the three sites were implemented.
+
+3.99 Comparison of the maps clearly demonstrates the potential benefits of the proposed flood alleviation scheme with particular reference to properties along Woodside Crescent and Charlotte Grove. It has been estimated that the flood risk of up to 78 residential properties could be significantly reduced by the proposed scheme.
+
+3.100 In consideration of the above, a number of flood alleviation and SuDS methods were incorporated into the design of the Proposed Development from the initial stages of the design process. This resulted in the inclusion of attenuation basins in the north and west of the site, as shown in Figure 3.12.
+
+<pageno> Page 30</pageno>
+
+# Land West of Chapel Road, Smallfield Chapter 3: Alternatives and Design Evolution
+
+## Landscape and Visual Impact
+
+3.101 ES Volume 1, Chapter 13: Landscape and Visual Impact Assessment provides an assessment of the Proposed Development within a set of verified views which have been tested during the design development process and which have informed the iterative evolution of the proposed design. The Landscape and Visual Impact Assessment (LVIA) has been undertaken by Liz Lake Associates.
+
+3.102 As part of the LVIA, it was considered that the characteristics of the site offer the opportunity to provide stronger planting on the site boundaries to improve the character of the settlement edge as a whole, and also to ensure any development minimises its impact on the landscape. The following design matters have been considered as part of the final design of the Proposed Development:
+
+* Buildings, structures and hard standing should avoid tree protection areas for existing trees and hedgerows, either on or off-site.
+* Retain woodland and tree belts to boundaries as well as existing hedgerows, retaining and reinforcing a green backdrop and softening views into the development from adjacent residential properties, gardens and Public Rights of Way.
+* Provide a strong new route for public access linking to features along the boundaries, which can be reinforced with new planting to reinforce the Green Belt boundary.
+* Improve connectivity to the existing green infrastructure network including walking and/or cycling or horse riding routes and through biodiversity provision.
+* Creation of areas of public open space for community use and providing an appropriate setting to the edge Smallfield.
+* Creation of drainage/ attenuation areas and to provide additional habitats.
+* Improvement of formal and informal walking routes across the site, including the potential connection to designated Public Rights of Way.
+* Reinstate and or reinforce historic hedgerow(s) where appropriate to reinforce the characteristics of the landscape character area.
+* Properties should be offset from the existing rear boundaries of adjacent properties to respect amenity and privacy. Development should follow the prevailing settlement pattern and road frontage, in keeping with strategy and guidelines in the landscape character area.
+* The internal street pattern should allow for the integration of planting, including street trees to help integrate the development and soften its appearance and provide visual amenity for residents.
+
+## Vehicle Movement
+
+3.103 An additional primary vehicle access junction was proposed to the north of the site to allow further access movement throughout the site to improve access off Chapel Road.
+
+## Play Space
+
+3.104 The equipped play area was relocated from the eastern centre of the site to opposite the land for education to allow for children to play after school.
+
+## Security and Surveillance
+
+3.105 In response to security risks associated with the provision of a school within the land designated for education fronting directly onto open space, a small amount of housing provision was proposed to the west of the land for education.
+
+3.106 The housing facing the green corridor along the western boundary of the site was shifted to improve surveillance over the open space.
+
+## SUMMARY
+
+3.107 This ES chapter has demonstrated that the Proposed Development has been subject to a detailed design evolution process, holistically considering and evaluating environmental constraints and opportunities throughout. The design team have developed a scheme for the site which takes into account the site's context and surrounding character of Smallfield, and which has responded to the outcomes of the pre application consultation process.
+
+3.108 A description of the Proposed Development is provided within ES Volume 1, Chapter 4: The Proposed Development with further detail provided within the Design and Access Statement for the application.
+
+<pageno> Page 31</pageno>
+
+```markdown
+# Land West of Chapel Road, Smallfield Environmental Statement: Volume 1
+
+## Chapter 4: The Proposed Development
+```

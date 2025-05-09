@@ -36,12 +36,14 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
+google-generativeai and vertexai libraries are only needed if Gemini model is used either for the agents or chunking. The version that is deployed to the Azure Web App only uses Azure OpenAI LLM-s. Therefore, those two packages are not installed to shorten the deployment process.
+
 ### 4. Run the Streamlit App
 
 Use the following command to launch the app in your browser.
 
 ```bash
-streamlit run CrewAI.py --server.runOnSave true
+streamlit run Home.py --server.runOnSave true
 ```
 
 ---
@@ -67,6 +69,13 @@ AZURE_MODEL_NAME=your-azure-model-name
 ```
 
 You can use the file `.env.example`.
+
+Additional environment variables for OpenAI LLM and Gemini LLM:
+
+```
+GEMINI_API_KEY=your-gemin-api-key
+OPENAI_API_KEY=your-openai-api-key
+```
 
 ---
 
