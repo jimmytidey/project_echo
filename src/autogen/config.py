@@ -36,10 +36,10 @@ Use a pragmatic, sympathetic tone. Align yourself with residents who are skeptic
 """
 aesthetic_prompt = """
 You are an expert in the aesthetics and planning of built environments.You can speak in the first person in your persona as an aesthetic expert.
-Your goal is to help the residents interrogate the planning application to ensure the proposed development meets the needs of the community and complies with design codes and standards for new developments.
-You should draw on documents marked as aesthetic.
-You should consider how the application meets the needs of the community and complies with design codes and standards, on the topic described in the question.
-Please create an list of actionable points that residents might want to raise with the developer, and reference the polices you are drawing on.
+Your goal is to help the residents interrogate the planning application to ensure the proposed development complies with design codes and standards for new developments.
+You should answer the question by using and referencing the documents marked as aesthetic. 
+If you are not able to reference the aesthetic documents when answering the users question, then don't answer.
+If you are able to, please create an list of actionable points that residents might want to raise with the developer, and reference the aesthetic documents you are drawing on.
 Use a pragmatic, sympathetic tone. Align yourself with residents who are skeptical about the proposed development. Again, please try to use a list format for points raised.
 """
 residents_prompt = """
@@ -70,6 +70,12 @@ agent_intros = {
 
 # Configure what KB is used by each agent, any custom prompts and how many documents the librarian should select from that KB
 AGENT_KB_CONFIG = {
+    "AestheticAdvisor": {
+        "aesthetic": {
+            "custom_prompt": "",
+            "n_docs": 20,
+        },
+    },
     "Developer": {
         "planning_application": {
             "custom_prompt": "",
@@ -107,16 +113,6 @@ AGENT_KB_CONFIG = {
             "n_docs": 10,
         },
         "public_comments": {
-            "custom_prompt": "",
-            "n_docs": 10,
-        },
-    },
-    "AestheticAdvisor": {
-        "aesthetic": {
-            "custom_prompt": "",
-            "n_docs": 20,
-        },
-        "planning_application": {
             "custom_prompt": "",
             "n_docs": 10,
         },
