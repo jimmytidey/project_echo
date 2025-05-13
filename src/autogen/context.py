@@ -3,6 +3,7 @@ import re
 import streamlit as st
 from .config import llm_config, AGENT_KB_CONFIG
 from autogen import AssistantAgent
+from PIL import Image
 
 librarian_agent = AssistantAgent(
     name="Librarian",
@@ -142,9 +143,8 @@ class Context:
         for agent_name, selected_kbs in agent_kb_selections.items():
             for kb in selected_kbs:
                 documents = self.select_context_documents(question, kb, agent_name)
-                if "image" in kb:
-                    st.markdown(documents)
                 if documents and "image" not in kb:
+                    image_data = []
                     context = self.concat_context_docs(documents, kb)
 
                     kb_context_map[kb] = context
@@ -184,7 +184,51 @@ class Context:
 
                     except FileNotFoundError:
                         st.error(f"The index file for {kb} was not found.")
+
+                elif "images" in kb:
+                    try:
+                        with open(
+                            f"knowledge/{kb}/images_index.md",
+                            "r",
+                            encoding="utf-8",
+                        ) as file:
+                            index_content = file.read()
+                            pattern = r"^## \[.*?\]\((.*?)\)\n\n(.*?)(?=^## \[|\Z)"
+                            matches = re.findall(
+                                pattern, index_content, re.DOTALL | re.MULTILINE
+                            )
+
+                        summaries_by_path = {
+                            path.strip(): re.sub(
+                                r"^Tags:.*", "", summary, flags=re.MULTILINE
+                            ).strip()
+                            for path, summary in matches
+                        }
+
+                        metadata = [
+                            {
+                                "filename": f"{doc}",
+                                "summary": summaries_by_path.get(
+                                    doc, "No summary available."
+                                ),
+                            }
+                            for doc in documents
+                        ]
+
+                        for entry in metadata:
+                            st.image(
+                                Image.open("knowledge/" + entry["filename"]),
+                                caption=entry["filename"],
+                            )
+                            st.markdown(f"**Context:**\n\n{entry['summary']}")
+                            st.markdown("---")  # horizontal line to separate entries
+
+                        image_data = metadata
+
+                    except FileNotFoundError:
+                        st.error(f"The index file for {kb} was not found.")
+
                 else:
                     kb_context_map[kb] = ""
 
-        return kb_context_map, agent_docs_map
+        return kb_context_map, agent_docs_map, image_data

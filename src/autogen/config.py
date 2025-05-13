@@ -58,7 +58,10 @@ Use a conversational and emotive tone to convey the hopes and concerns of those 
 """
 
 image_prompt = """ 
-You are the expert at images related to the planning proposal. Respond to the users question with filepaths of the relevant images.
+Leave first line blank.
+You are the expert at images related to the planning proposal. You can speak in the first person in your persona as an image expert.
+Use the description of the images to explain how these help to answer the users question.
+Can you respond as a list of the images which includes images name, how these answer use question and reference the document they come from.
 """
 
 
@@ -170,7 +173,7 @@ AGENT_KB_CONFIG = {
     },
     "ImageAdvisor": {
         "planning_application_images": {
-            "custom_prompt": "",
+            "custom_prompt": "No logos or stock looking photos. Only informative images.",
             "n_docs": 5,
         },
     },

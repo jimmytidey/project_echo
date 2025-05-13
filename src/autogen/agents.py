@@ -17,16 +17,21 @@ def configure_panel(question, response_length):
     context = Context()
     agent_kb_selections = context.agent_kb_selections
 
-    kb_context_map, kb_summary_map = context.get_selected_context(
+    kb_context_map, kb_summary_map, image_data = context.get_selected_context(
         agent_kb_selections, question
     )
 
     st.session_state["agent_docs"] = kb_summary_map
 
     # Configure agents using agents intros and selected knowledge base for context
-    for agent_name in kb_summary_map.keys():
+    for agent_name in agent_kb_selections:
+        print(agent_name)
         selected_kbs = agent_kb_selections[agent_name]
-        combined_context = " ".join(kb_context_map[kb] for kb in selected_kbs)
+        combined_context = (
+            " ".join(kb_context_map[kb] for kb in selected_kbs)
+            if agent_name != "ImageAdvisor"
+            else image_data
+        )
         system_message = (
             f"{agent_intros[agent_name]}\n"
             f"Keep response to {response_length}. Only use this for context: {combined_context}"
