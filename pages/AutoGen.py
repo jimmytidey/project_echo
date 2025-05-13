@@ -14,8 +14,10 @@ st.logo(
 )
 st.set_page_config(page_title="Sequential Focus Group", layout="centered")
 
-st.title("🧠 Virtual Focus Group (Sequential)")
-st.write("Ask a question, and each participant will respond.")
+st.title("🧠 Virtual Focus Group")
+st.markdown(
+    """ This prototype explores using a conversation with a team of experts to explore planning documentation for a proposed development in the village of Smallfields in Surrey. """
+)
 
 selection_methods = {"Round Robin": "round_robin", "Random": "random"}
 
