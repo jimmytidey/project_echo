@@ -49,7 +49,7 @@ class PDFToImages:
                         "page": page_num + 1,
                         "image_filename": image_filename,
                         "image_path": str(image_path),
-                        "surrounding_text": page_text.strip()[-100:],
+                        "surrounding_text": page_text.strip()[-200:],
                     }
                 )
 
