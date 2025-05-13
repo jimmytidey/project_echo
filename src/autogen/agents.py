@@ -24,7 +24,7 @@ def configure_panel(question, response_length):
     st.session_state["agent_docs"] = kb_summary_map
 
     # Configure agents using agents intros and selected knowledge base for context
-    for agent_name in agent_kb_selections:
+    for agent_name in kb_summary_map.keys():
         selected_kbs = agent_kb_selections[agent_name]
         combined_context = " ".join(kb_context_map[kb] for kb in selected_kbs)
         system_message = (
