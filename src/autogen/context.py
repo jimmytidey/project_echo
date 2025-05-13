@@ -55,8 +55,13 @@ class Context:
     def select_context_documents(self, question: str, document_type, agent_name):
         # Read index.md
         try:
+            if agent_name == "ImageAdvisor":
+                filepath = f"knowledge/{document_type}/images_index.md"
+            else:
+                filepath = f"knowledge/{document_type}_semantic_chunks/index.md"
+
             with open(
-                f"knowledge/{document_type}_semantic_chunks/index.md",
+                filepath,
                 "r",
                 encoding="utf-8",
             ) as file:
@@ -137,7 +142,9 @@ class Context:
         for agent_name, selected_kbs in agent_kb_selections.items():
             for kb in selected_kbs:
                 documents = self.select_context_documents(question, kb, agent_name)
-                if documents:
+                if "image" in kb:
+                    st.markdown(documents)
+                if documents and "image" not in kb:
                     context = self.concat_context_docs(documents, kb)
 
                     kb_context_map[kb] = context

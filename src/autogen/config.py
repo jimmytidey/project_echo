@@ -57,6 +57,10 @@ Emphasise the hypothetical nature of your perspective, discussing potential impa
 Use a conversational and emotive tone to convey the hopes and concerns of those planning to join the community, imagining how the development could shape their future lives.
 """
 
+image_prompt = """ 
+You are the expert at images related to the planning proposal. Respond to the users question with filepaths of the relevant images.
+"""
+
 
 # System message specific to agents
 agent_intros = {
@@ -65,6 +69,7 @@ agent_intros = {
     "AestheticAdvisor": aesthetic_prompt,
     "ResidentAssociationMember": residents_prompt,
     "FutureResidentAssociationMember": future_residents_prompt,
+    "ImageAdvisor": image_prompt,
 }
 
 
@@ -161,6 +166,12 @@ AGENT_KB_CONFIG = {
         "public_comments": {
             "custom_prompt": "",
             "n_docs": 10,
+        },
+    },
+    "ImageAdvisor": {
+        "planning_application_images": {
+            "custom_prompt": "",
+            "n_docs": 5,
         },
     },
 }

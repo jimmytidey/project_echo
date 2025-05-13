@@ -22,8 +22,21 @@ class PDFToImages:
             for img_index, img in enumerate(images):
                 xref = img[0]
                 base_image = doc.extract_image(xref)
+
                 image_bytes = base_image["image"]
                 image_ext = base_image["ext"]
+                width = base_image["width"]
+                height = base_image["height"]
+
+                # Skip small images (likely logos or decorative icons)
+                if (width < 100 or height < 100) or len(
+                    image_bytes
+                ) < 10 * 1024:  # 10KB
+                    print(
+                        f" Skipped image on page {page_num + 1} of {pdf_path.name} - {width}x{height}, {len(image_bytes) // 1024}KB"
+                    )
+                    continue
+
                 image_filename = f"page{page_num + 1}_img{img_index + 1}.{image_ext}"
                 image_path = image_output_dir / image_filename
 
@@ -36,7 +49,7 @@ class PDFToImages:
                         "page": page_num + 1,
                         "image_filename": image_filename,
                         "image_path": str(image_path),
-                        "surrounding_text": page_text.strip(),  # new!
+                        "surrounding_text": page_text.strip()[-100:],
                     }
                 )
 

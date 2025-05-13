@@ -47,13 +47,11 @@ class ImageIndexer:
         index_path = output_dir / "images_index.md"
 
         index_content = []
-        for data in image_data:
-            entry = f"### {data['image_filename']}\n"
-            entry += f"- **PDF**: {data['pdf']}\n"
-            entry += f"- **Page**: {data['page']}\n"
-            entry += f"- **Image Path**: {data['image_path']}\n"
-            entry += f"- **Surrounding Text**: {data['surrounding_text']}\n"
-            entry += "\n"
+        for data in image_data[:20]:
+            description = self.describe_image(data["image_path"])
+            entry = (
+                f"## [{data['image_path']}]({data['image_path']})\n\n{description}\n"
+            )
             index_content.append(entry)
 
         with index_path.open("w", encoding="utf-8") as f:
