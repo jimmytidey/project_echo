@@ -105,6 +105,12 @@ class Context:
         if isinstance(response, dict):
             response = response["content"]
 
+        if response is None:
+            st.warning(
+                "Librarian failed to retrieve relevant documents. Please try again."
+            )
+            st.stop()
+
         try:
             response = response.strip().strip("```json").strip("```")
             documents = json.loads(response)
