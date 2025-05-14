@@ -65,9 +65,7 @@ agent_intros = {
     "Developer": developer_prompt,
     "PlanningPolicyAdvisor": planning_prompt,
     "AestheticAdvisor": aesthetic_prompt,
-    "AestheticAdvisor": aesthetic_prompt,
     "ResidentAssociationMember": residents_prompt,
-    "FutureResidentAssociationMember": future_residents_prompt,
     "FutureResidentAssociationMember": future_residents_prompt,
 }
 
@@ -77,22 +75,6 @@ AGENT_KB_CONFIG = {
     "AestheticAdvisor": {
         "aesthetic": {
             "n_docs": 20,
-        },
-    },
-    "Developer": {
-        "planning_application": {
-            "n_docs": 15,
-        },
-        "neighbourhood_plan": {
-            "n_docs": 10,
-        },
-        "local_plan": {"n_docs": 10},
-        "nppf": {
-            "n_docs": 5,
-        },
-        "public_comments": {
-            "custom_prompt": "",
-            "n_docs": 10,
         },
     },
     "PlanningPolicyAdvisor": {
@@ -135,6 +117,22 @@ AGENT_KB_CONFIG = {
         "local_plan": {},
         "nppf": {},
         "public_comments": {
+            "n_docs": 10,
+        },
+    },
+    "Developer": {
+        "planning_application": {
+            "n_docs": 15,
+        },
+        "neighbourhood_plan": {
+            "n_docs": 10,
+        },
+        "local_plan": {"n_docs": 10},
+        "nppf": {
+            "n_docs": 5,
+        },
+        "public_comments": {
+            "custom_prompt": "",
             "n_docs": 10,
         },
     },
