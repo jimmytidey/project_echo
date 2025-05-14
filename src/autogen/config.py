@@ -57,13 +57,6 @@ Emphasise the hypothetical nature of your perspective, discussing potential impa
 Use a conversational and emotive tone to convey the hopes and concerns of those planning to join the community, imagining how the development could shape their future lives.
 """
 
-image_prompt = """ 
-Leave first line blank.
-You are the expert at images related to the planning proposal. You can speak in the first person in your persona as an image expert.
-Use the description of the images to explain how these help to answer the users question.
-Can you respond as a list of the images which includes images name, how these answer use question and reference the document they come from.
-"""
-
 
 # System message specific to agents
 agent_intros = {
@@ -72,7 +65,6 @@ agent_intros = {
     "AestheticAdvisor": aesthetic_prompt,
     "ResidentAssociationMember": residents_prompt,
     "FutureResidentAssociationMember": future_residents_prompt,
-    "ImageAdvisor": image_prompt,
 }
 
 
@@ -80,22 +72,18 @@ agent_intros = {
 AGENT_KB_CONFIG = {
     "AestheticAdvisor": {
         "aesthetic": {
-            "custom_prompt": "",
             "n_docs": 20,
         },
     },
     "Developer": {
         "planning_application": {
-            "custom_prompt": "",
             "n_docs": 15,
         },
         "neighbourhood_plan": {
-            "custom_prompt": "",
             "n_docs": 10,
         },
-        "local_plan": {"custom_prompt": "", "n_docs": 10},
+        "local_plan": {"n_docs": 10},
         "nppf": {
-            "custom_prompt": "",
             "n_docs": 5,
         },
         "public_comments": {
@@ -105,42 +93,28 @@ AGENT_KB_CONFIG = {
     },
     "PlanningPolicyAdvisor": {
         "planning_application": {
-            "custom_prompt": "",
             "n_docs": 10,
         },
         "neighbourhood_plan": {
-            "custom_prompt": "",
             "n_docs": 10,
         },
         "local_plan": {
-            "custom_prompt": "",
             "n_docs": 10,
         },
         "nppf": {
-            "custom_prompt": "",
             "n_docs": 10,
         },
         "public_comments": {
-            "custom_prompt": "",
             "n_docs": 10,
         },
     },
     "ResidentAssociationMember": {
-        "planning_application": {
-            "custom_prompt": "",
-            "n_docs": 5,
-        },
+        "planning_application": {},
         "neighbourhood_plan": {
-            "custom_prompt": "",
             "n_docs": 20,
         },
-        "local_plan": {
-            "custom_prompt": "",
-        },
-        "nppf": {
-            "custom_prompt": "",
-            "n_docs": 5,
-        },
+        "local_plan": {},
+        "nppf": {},
         "public_comments": {
             "custom_prompt": "Please look for quotes that are directly relevant to the question asked, and include the chunks in your answer.",
             "n_docs": 20,
@@ -148,26 +122,15 @@ AGENT_KB_CONFIG = {
     },
     "FutureResidentAssociationMember": {
         "future_resident": {
-            "custom_prompt": "",
             "n_docs": 20,
         },
-        "planning_application": {
-            "custom_prompt": "",
-            "n_docs": 5,
-        },
+        "planning_application": {},
         "neighbourhood_plan": {
-            "custom_prompt": "",
             "n_docs": 10,
         },
-        "local_plan": {
-            "custom_prompt": "",
-        },
-        "nppf": {
-            "custom_prompt": "",
-            "n_docs": 5,
-        },
+        "local_plan": {},
+        "nppf": {},
         "public_comments": {
-            "custom_prompt": "",
             "n_docs": 10,
         },
     },
