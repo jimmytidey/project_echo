@@ -102,12 +102,16 @@ class Context:
             messages=messages, response_format="json"
         )
 
+        if isinstance(response, dict):
+            response = response["content"]
+
         try:
-            return json.loads(response.strip().strip("```json").strip("```"))
+            response = response.strip().strip("```json").strip("```")
+            documents = json.loads(response)
+            return documents
         except json.JSONDecodeError:
             st.error("Failed to parse the assistant's response as JSON.")
             st.text(response)
-            return []
 
     def concat_context_docs(self, documents, document_type):
         """Concatenates the context documents into a single string."""
@@ -191,8 +195,8 @@ class Context:
                 else:
                     agent_context.append({"knowledge_base": kb, "context": ""})
 
-                if agent_name == "ImageAdvisor":
-                    continue
-                agent_context_map[agent_name] = agent_context
+            if agent_name == "ImageAdvisor":
+                continue
+            agent_context_map[agent_name] = agent_context
 
         return agent_context_map, agent_docs_map, image_data
