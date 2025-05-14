@@ -67,7 +67,7 @@ def create_group_chat(question, selected_method, response_length, use_images):
         allow_repeat_speaker=False,
         # speaker_selection_method="random",
         speaker_selection_method=selected_method,
-        max_round=8,
+        max_round=len(personas_agents) + 1,
         select_speaker_message_template=autogen.GroupChat.select_speaker_message_template,
     )
 
