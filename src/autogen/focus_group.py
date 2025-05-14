@@ -22,12 +22,11 @@ class FocusGroup:
         question: str,
         selected_method: str,
         response_length: int,
+        use_images: bool,
     ):
         if question:
             manager = create_group_chat(
-                question,
-                selected_method,
-                response_length,
+                question, selected_method, response_length, use_images
             )
             if "agent_docs" in st.session_state:
                 st.markdown("### 📁 Documents Used by Each Agent")

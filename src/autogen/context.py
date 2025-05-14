@@ -136,7 +136,7 @@ class Context:
 
         return context
 
-    def get_selected_context(self, agent_kb_selections, question):
+    def get_selected_context(self, agent_kb_selections, question, use_images):
         kb_context_map = {}
         agent_docs_map = {}
 
@@ -185,7 +185,7 @@ class Context:
                     except FileNotFoundError:
                         st.error(f"The index file for {kb} was not found.")
 
-                elif "images" in kb:
+                elif "images" in kb and use_images is True:
                     try:
                         with open(
                             f"knowledge/{kb}/images_index.md",
@@ -214,14 +214,17 @@ class Context:
                             }
                             for doc in documents
                         ]
-
-                        for entry in metadata:
-                            st.image(
-                                Image.open("knowledge/" + entry["filename"]),
-                                caption=entry["filename"],
-                            )
-                            st.markdown(f"**Context:**\n\n{entry['summary']}")
-                            st.markdown("---")  # horizontal line to separate entries
+                        st.markdown("### 🖼️ Images Used by All Agents")
+                        with st.expander("🔍 Image Context Used"):
+                            for entry in metadata:
+                                st.image(
+                                    Image.open("knowledge/" + entry["filename"]),
+                                    caption=entry["filename"],
+                                )
+                                st.markdown(f"**Description:**\n\n{entry['summary']}")
+                                st.markdown(
+                                    "---"
+                                )  # horizontal line to separate entries
 
                         image_data = metadata
 
