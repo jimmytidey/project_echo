@@ -35,7 +35,7 @@ def configure_panel(question, response_length, use_images):
 
         # If images are being used, let agents reference images in their response
         images_context = (
-            f"\nAnd you can reference the images descriptions to answer the question: {image_data}."
+            f"\nAnd use the following images descriptions to answer the question and reference the image name: {image_data}."
             if use_images
             else ""
         )
