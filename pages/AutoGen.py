@@ -13,6 +13,7 @@ st.logo(
     icon_image="assets/logo.png",
 )
 st.set_page_config(page_title="Sequential Focus Group", layout="centered")
+use_images = st.sidebar.toggle("Include images for context", value=True)
 
 st.title("🧠 Virtual Focus Group")
 st.markdown(
@@ -31,4 +32,4 @@ question = st.text_area("Enter your question:")
 
 if st.button("Run focus group") and question and selected_method:
     fg = FocusGroup()
-    fg.run_chat(question, selected_method, response_length=150)
+    fg.run_chat(question, selected_method, response_length=150, use_images=use_images)

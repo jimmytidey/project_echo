@@ -1,8 +1,8 @@
 import streamlit as st
-from src.autogen.context import Context
 from autogen import UserProxyAgent
 from src.autogen.agents import moderator_agent
 from src.autogen.group_chat_manager import create_group_chat
+from PIL import Image
 
 
 class FocusGroup:
@@ -22,14 +22,27 @@ class FocusGroup:
         question: str,
         selected_method: str,
         response_length: int,
+        use_images: bool,
     ):
         if question:
             manager = create_group_chat(
-                question,
-                selected_method,
-                response_length,
+                question, selected_method, response_length, use_images
             )
-            if "agent_docs" in st.session_state:
+            if st.session_state.get("image_data"):
+                st.markdown("### 🖼️ Images Used by All Agents")
+                with st.expander("🔍 Image Context Used"):
+                    for entry in st.session_state["image_data"]:
+                        try:
+                            st.image(
+                                Image.open("knowledge/" + entry["filename"]),
+                                caption=entry["filename"],
+                            )
+                            st.markdown(f"**Description:**\n\n{entry['summary']}")
+                            st.markdown("---")
+                        except FileNotFoundError:
+                            st.warning(f"The file {entry['filename']} was not found.")
+                            st.markdown("---")
+            if st.session_state.get("agent_docs"):
                 st.markdown("### 📁 Documents Used by Each Agent")
                 for agent_name, docs in st.session_state["agent_docs"].items():
                     with st.expander(f"🔍 {agent_name} - Documents Used"):
