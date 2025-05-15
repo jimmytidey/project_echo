@@ -32,12 +32,16 @@ class FocusGroup:
                 st.markdown("### 🖼️ Images Used by All Agents")
                 with st.expander("🔍 Image Context Used"):
                     for entry in st.session_state["image_data"]:
-                        st.image(
-                            Image.open("knowledge/" + entry["filename"]),
-                            caption=entry["filename"],
-                        )
-                        st.markdown(f"**Description:**\n\n{entry['summary']}")
-                        st.markdown("---")
+                        try:
+                            st.image(
+                                Image.open("knowledge/" + entry["filename"]),
+                                caption=entry["filename"],
+                            )
+                            st.markdown(f"**Description:**\n\n{entry['summary']}")
+                            st.markdown("---")
+                        except FileNotFoundError:
+                            st.error(f"The file {entry['filename']} was not found.")
+                            st.markdown("---")
             if st.session_state.get("agent_docs"):
                 st.markdown("### 📁 Documents Used by Each Agent")
                 for agent_name, docs in st.session_state["agent_docs"].items():

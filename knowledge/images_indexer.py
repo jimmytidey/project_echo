@@ -47,8 +47,10 @@ class ImageIndexer:
         index_path = output_dir / "images_index.md"
 
         index_content = []
-        for data in image_data[:100]:
+        for data in image_data:
             description = self.describe_image(data["image_path"])
+            if "logo" in description:
+                continue
             entry = (
                 f"## [{data['image_path']}]({data['image_path']})\n\n{description}\n"
             )
