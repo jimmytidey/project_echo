@@ -57,7 +57,7 @@ def configure_panel(question, response_length, use_images):
     personas_agents = list(personas_agents_dict.values())
 
     if not personas_agents:
-        st.warning(
+        st.error(
             "No relevant documents found for this question. Please try a different question."
         )
         st.stop()

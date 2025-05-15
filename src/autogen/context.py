@@ -106,7 +106,7 @@ class Context:
             response = response["content"]
 
         if response is None:
-            st.warning(
+            st.error(
                 "Librarian failed to retrieve relevant documents. Please try again."
             )
             st.stop()
@@ -134,7 +134,7 @@ class Context:
                         + f"\n\n---------- \n\nDocument type: {document_type} \n\n "
                     )
             except FileNotFoundError:
-                st.error(f"The file '{doc}' was not found.")
+                st.warning(f"The file '{doc}' was not found.")
         return context
 
     def get_selected_context(self, agent_kb_selections, question, use_images):

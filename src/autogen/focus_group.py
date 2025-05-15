@@ -40,7 +40,7 @@ class FocusGroup:
                             st.markdown(f"**Description:**\n\n{entry['summary']}")
                             st.markdown("---")
                         except FileNotFoundError:
-                            st.error(f"The file {entry['filename']} was not found.")
+                            st.warning(f"The file {entry['filename']} was not found.")
                             st.markdown("---")
             if st.session_state.get("agent_docs"):
                 st.markdown("### 📁 Documents Used by Each Agent")
