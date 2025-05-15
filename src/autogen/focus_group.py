@@ -2,7 +2,7 @@ import streamlit as st
 from autogen import UserProxyAgent
 from src.autogen.agents import moderator_agent
 from src.autogen.group_chat_manager import create_group_chat
-from PIL import Image
+from PIL import Image, UnidentifiedImageError
 
 
 class FocusGroup:
@@ -41,6 +41,11 @@ class FocusGroup:
                             st.markdown("---")
                         except FileNotFoundError:
                             st.warning(f"The file {entry['filename']} was not found.")
+                            st.markdown("---")
+                        except UnidentifiedImageError:
+                            st.warning(
+                                f"The file {entry['filename']} could not be opened."
+                            )
                             st.markdown("---")
             if st.session_state.get("agent_docs"):
                 st.markdown("### 📁 Documents Used by Each Agent")
