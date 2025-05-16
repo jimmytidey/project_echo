@@ -51,9 +51,8 @@ class ImageIndexer:
             description = self.describe_image(data["image_path"])
             if "logo" in description:
                 continue
-            entry = (
-                f"## [{data['image_path']}]({data['image_path']})\n\n{description}\n"
-            )
+            image_path = Path(data["image_path"]).as_posix()
+            entry = f"## [{image_path}]({image_path})\n\n{description}\n"
             # SURROUNDING TEXT{data['surrounding_text']}\n"
             index_content.append(entry)
 

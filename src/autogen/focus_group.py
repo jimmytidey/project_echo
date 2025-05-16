@@ -34,22 +34,18 @@ class FocusGroup:
                 with st.expander("🔍 Image Context Used"):
                     for entry in st.session_state["image_data"]:
                         try:
-                            image_path = Path(entry["filename"]).as_posix()
+                            image_path = Path("knowledge") / Path(entry["filename"])
                             st.image(
-                                Image.open(Path("knowledge") / image_path),
+                                Image.open(image_path),
                                 caption=f"{Path(entry['filename'])}",
                             )
                             st.markdown(f"**Description:**\n\n{entry['summary']}")
                             st.markdown("---")
                         except FileNotFoundError:
-                            st.warning(
-                                f"The file {Path('knowledge') / image_path} was not found."
-                            )
+                            st.warning(f"The file {image_path} was not found.")
                             st.markdown("---")
                         except UnidentifiedImageError:
-                            st.warning(
-                                f"The file {Path('knowledge') / image_path} could not be opened."
-                            )
+                            st.warning(f"The file {image_path} could not be opened.")
                             st.markdown("---")
             if st.session_state.get("agent_docs"):
                 st.markdown("### 📁 Documents Used by Each Agent")
