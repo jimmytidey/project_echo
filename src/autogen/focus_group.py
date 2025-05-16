@@ -3,6 +3,7 @@ from autogen import UserProxyAgent
 from src.autogen.agents import moderator_agent
 from src.autogen.group_chat_manager import create_group_chat
 from PIL import Image, UnidentifiedImageError
+from pathlib import Path
 
 
 class FocusGroup:
@@ -34,7 +35,7 @@ class FocusGroup:
                     for entry in st.session_state["image_data"]:
                         try:
                             st.image(
-                                Image.open("knowledge/" + entry["filename"]),
+                                Image.open(Path("knowledge") / Path(entry["filename"])),
                                 caption=entry["filename"],
                             )
                             st.markdown(f"**Description:**\n\n{entry['summary']}")
