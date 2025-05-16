@@ -36,16 +36,18 @@ class FocusGroup:
                         try:
                             st.image(
                                 Image.open(Path("knowledge") / Path(entry["filename"])),
-                                caption=entry["filename"],
+                                caption=f"{Path(entry['filename'])}",
                             )
                             st.markdown(f"**Description:**\n\n{entry['summary']}")
                             st.markdown("---")
                         except FileNotFoundError:
-                            st.warning(f"The file {entry['filename']} was not found.")
+                            st.warning(
+                                f"The file {Path('knowledge') / Path(entry['filename'])} was not found."
+                            )
                             st.markdown("---")
                         except UnidentifiedImageError:
                             st.warning(
-                                f"The file {entry['filename']} could not be opened."
+                                f"The file {Path('knowledge') / Path(entry['filename'])} could not be opened."
                             )
                             st.markdown("---")
             if st.session_state.get("agent_docs"):
