@@ -77,7 +77,6 @@ if question and response_length:
                 used_files = []
                 for agent_name, state in enabled_responses.items():
                     if state:
-                        print(agent_name)
                         used_files.append(f"{agent_name}.md")
                         used_agents.append(agent_name)
                         used_tasks.append(f"{agent_name}_Expertise")

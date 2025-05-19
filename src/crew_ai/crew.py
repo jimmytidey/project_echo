@@ -21,7 +21,7 @@ class CrewAi:
 
         crew_context = CrewContext()
         self.planning_ks = crew_context.get_knowledge(
-            question, document_type="planning_info"
+            question, document_type="planning_application"
         )
         self.public_ks = crew_context.get_knowledge(
             question, document_type="public_comments"
