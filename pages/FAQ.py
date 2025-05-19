@@ -31,8 +31,12 @@ if prompt := st.chat_input("Ask your question here..."):
     st.session_state.messages.append({"role": "user", "content": prompt})
 
     # Get response from backend
-    with st.spinner("Loading..."):
-        response = get_answer(prompt)
+    try:
+        with st.spinner("Loading..."):
+            response = get_answer(prompt)
+    except Exception:
+        st.error("Try rephasing or asking a different question.")
+        st.stop()
 
     # Display response
     st.chat_message("assistant").markdown(response)
