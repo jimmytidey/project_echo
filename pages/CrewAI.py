@@ -41,7 +41,7 @@ if "topic" not in st.session_state:
 
 with st.chat_message("assistant"):
     st.markdown(
-        """ This prototype explores using a conversation with a team of experts to explore planning documentation for a proposed development in the village of Smallfields in Surrey. """
+        """ This prototype explores asking a question to a team of experts to explore planning documentation for a proposed development in the village of Smallfields in Surrey. """
     )
 
 if "messages" not in st.session_state:
