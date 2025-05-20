@@ -18,7 +18,6 @@ with st.chat_message("assistant"):
     )
 with st.expander("Unsure of what to ask?"):
     st.markdown(""" Here are some suggestions of what to ask:
-                \n- What are the key elements planned for the new development?
                 \n- How will the development impact local traffic and transportation?
                 \n- What measures are being taken to address flooding concerns?
                 \n- How will the development affect local schools, particularly Burstow Primary School?
