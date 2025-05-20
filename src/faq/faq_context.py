@@ -17,7 +17,7 @@ AZURE_MODEL_NAME = os.getenv("AZURE_MODEL_NAME")
 class FAQContext:
     def __init__(self):
         self.default_librarian_prompt = """
-            User Question: {question}
+            User Question: {question} (if this doesn't make sense on its own, here are the prior questions: {prior_questions})
 
             Below is a list of documents and their summaries:
             {entries}
@@ -70,7 +70,9 @@ class FAQContext:
             st.error(f"The file '{filepath}' was not found.")
             return []
 
-    def select_context_documents(self, question, document_type, group_name):
+    def select_context_documents(
+        self, question, prior_questions, document_type, group_name
+    ):
         path_suffix = (
             "images_index.md"
             if "images" in document_type.lower()
@@ -95,16 +97,17 @@ class FAQContext:
         )
 
         prompt = prompt_template.format(
-            question=question, entries=json.dumps(entries, indent=2), n_docs=n_docs
+            question=question,
+            prior_questions=prior_questions,
+            entries=json.dumps(entries, indent=2),
+            n_docs=n_docs,
         )
-
         response = client.chat.completions.create(
             model=AZURE_MODEL_NAME,
             messages=[{"role": "user", "content": prompt}],
             max_tokens=500,
             temperature=0,
         )
-
         content = (
             response.choices[0].message.content.strip().strip("```json").strip("```")
         )
@@ -128,14 +131,18 @@ class FAQContext:
                 st.warning(f"The file '{doc}' was not found.")
         return context
 
-    def get_selected_context(self, kb_selections, question, use_images):
+    def get_selected_context(
+        self, kb_selections, question, prior_questions, use_images
+    ):
         context_map, docs_map, image_data = {}, {}, []
 
         for name, selected_kbs in kb_selections.items():
             kb_context = []
 
             for kb in selected_kbs:
-                documents = self.select_context_documents(question, kb, name)
+                documents = self.select_context_documents(
+                    question, prior_questions, kb, name
+                )
 
                 if not documents:
                     continue

@@ -23,8 +23,10 @@ def retrieve_context(user_query: str, use_images) -> tuple[str, List[Dict[str, s
 
     kb_selections = faq_context.kb_selections
 
+    prior_questions = [msg["content"] for msg in chat_history if msg["role"] == "user"]
+
     agent_context_map, docs_map, image_data = faq_context.get_selected_context(
-        kb_selections, user_query, use_images
+        kb_selections, user_query, prior_questions, use_images
     )
 
     st.session_state["faq_image_data"] = image_data
