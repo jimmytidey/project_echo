@@ -184,4 +184,4 @@ class FAQContext:
                 continue
             context_map[name] = kb_context
 
-        return context_map, image_data
+        return context_map, docs_map, image_data

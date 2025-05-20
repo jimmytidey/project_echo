@@ -1,7 +1,12 @@
 import streamlit as st
 from src.faq.faq import get_answer, reset_history
 
+from PIL import Image, UnidentifiedImageError
+from pathlib import Path
+
 st.title("Explore the Documentation")
+
+use_images = st.sidebar.toggle("Include images for context", value=True)
 
 # Initialize session state for chat
 if "messages" not in st.session_state:
@@ -13,7 +18,7 @@ with st.chat_message("assistant"):
     )
 with st.expander("Unsure of what to ask?"):
     st.markdown(""" Here are some suggestions of what to ask:
-                \n- What is the scope of the proposed development?
+                \n- What are the key elements planned for the new development?
                 \n- How will the development impact local traffic and transportation?
                 \n- What measures are being taken to address flooding concerns?
                 \n- How will the development affect local schools, particularly Burstow Primary School?
@@ -33,10 +38,37 @@ if prompt := st.chat_input("Ask your question here..."):
     # Get response from backend
     try:
         with st.spinner("Loading..."):
-            response = get_answer(prompt)
+            response = get_answer(prompt, use_images)
     except Exception:
         st.error("Try rephasing or asking a different question.")
         st.stop()
+
+    if st.session_state.get("faq_image_data"):
+        with st.expander("🔍 Image Used"):
+            for entry in st.session_state["faq_image_data"]:
+                try:
+                    image_path = Path("knowledge") / Path(entry["filename"])
+                    st.image(
+                        Image.open(image_path),
+                        caption=f"{Path(entry['filename'])}",
+                    )
+                    st.markdown(f"**Description:**\n\n{entry['summary']}")
+                    st.markdown("---")
+                except FileNotFoundError:
+                    st.warning(f"The file {image_path} was not found.")
+                    st.markdown("---")
+                except UnidentifiedImageError:
+                    st.warning(f"The file {image_path} could not be opened.")
+                    st.markdown("---")
+    if st.session_state.get("faq_agent_docs"):
+        with st.expander("🔍 Documents Used"):
+            for doc in st.session_state["faq_agent_docs"]:
+                if not doc:
+                    st.markdown("_No documents used._")
+                else:
+                    st.markdown(f"**Filename**: `{doc['filename']}`")
+                    st.markdown(f"**Summary**: {doc['summary']}")
+                    st.markdown("---")
 
     # Display response
     st.chat_message("assistant").markdown(response)
