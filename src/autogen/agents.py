@@ -1,4 +1,6 @@
-from autogen import AssistantAgent, UserProxyAgent
+"""Defines persona agents for focus group and other agents moderator and chunking agent."""
+
+from autogen import AssistantAgent
 from .context import Context
 import streamlit as st
 from .config import llm_config, agent_intros
