@@ -1,3 +1,6 @@
+"""Frontend for crewai focus group.
+Allows users to input question and certain selections."""
+
 import streamlit as st
 import re
 import os

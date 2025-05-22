@@ -1,3 +1,5 @@
+"""Convert pdfs to markdown files for chunking."""
+
 import os
 import io
 import tempfile
@@ -36,7 +38,9 @@ class PDFToMarkdown:
 
         for i in tqdm(range(len(doc)), desc=f"Converting {pdf_path.name}", unit="page"):
             page_pdf = self._extract_page_as_pdf_bytes(doc, i)
-            page_markdown = self._convert_pdf_bytes_to_markdown(page_pdf, page_num=i + 1)
+            page_markdown = self._convert_pdf_bytes_to_markdown(
+                page_pdf, page_num=i + 1
+            )
             markdown_pages.append(page_markdown)
 
         return "\n\n".join(markdown_pages)
@@ -63,17 +67,18 @@ class PDFToMarkdown:
 
         try:
             uploaded_file = genai.upload_file(
-                path=tmp_file_path,
-                display_name=f"page_{page_num}.pdf"
+                path=tmp_file_path, display_name=f"page_{page_num}.pdf"
             )
-            response = self.model.generate_content([
-                uploaded_file,
-                "Please extract the content from this PDF page and format it as Markdown. "
-                "Do not include any other text or formatting. Just the content of the page. "
-                "Do not summarise, please reproduce the full content."
-                "Please do your best to faithfully refelect the structure of the document in the mark down, using heading levels that reflect the structure of the document. (eg. '#heading', '### sub sub heading', etc.)"
-                "In many documents, single digit will be used to represent headings (eg. '1. Title'), and decimals to represent subheadings (eg. '1.1 Subtitle'), and so on."
-            ])
+            response = self.model.generate_content(
+                [
+                    uploaded_file,
+                    "Please extract the content from this PDF page and format it as Markdown. "
+                    "Do not include any other text or formatting. Just the content of the page. "
+                    "Do not summarise, please reproduce the full content."
+                    "Please do your best to faithfully refelect the structure of the document in the mark down, using heading levels that reflect the structure of the document. (eg. '#heading', '### sub sub heading', etc.)"
+                    "In many documents, single digit will be used to represent headings (eg. '1. Title'), and decimals to represent subheadings (eg. '1.1 Subtitle'), and so on.",
+                ]
+            )
             markdown = f"<pageno> Page {page_num}</pageno>\n\n{response.text.strip()}"
             return markdown
         finally:

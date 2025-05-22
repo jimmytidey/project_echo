@@ -1,3 +1,5 @@
+"""Extract images from the pdfs and metadata such as page number and document."""
+
 from pathlib import Path
 import os
 import fitz  # PyMuPDF
@@ -8,6 +10,8 @@ class PDFToImages:
         pass  # Placeholder in case config is added later
 
     def extract_images_from_pdf(self, pdf_path: Path, output_dir: Path) -> list:
+        """From a pdf extract images and metadata such as page number and document.
+        Skip small images."""
         doc = fitz.open(pdf_path)
         image_output_dir = output_dir / pdf_path.stem
         image_output_dir.mkdir(parents=True, exist_ok=True)

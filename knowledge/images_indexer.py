@@ -1,3 +1,5 @@
+"""Indexes extracted images from documents. Creates images_index.md that contains filepaths and description of the images."""
+
 import os
 import re
 from pathlib import Path

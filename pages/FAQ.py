@@ -1,3 +1,6 @@
+"""Frontend for chatbot style assistant to explore documentation.
+Users can ask the Azure OpenAI llm questions about the documentation."""
+
 import streamlit as st
 from src.faq.faq import get_answer, reset_history
 

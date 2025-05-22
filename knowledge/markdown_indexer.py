@@ -1,3 +1,5 @@
+"""Indexes chunks. Creates index.md that contains filepaths and summaries of the chunks."""
+
 import os
 from pathlib import Path
 import google.generativeai as genai

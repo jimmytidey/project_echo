@@ -1,3 +1,15 @@
+"""
+Get knowledge for FAQ assistant based off what is in KB_CONFIG in faq/config.py.
+
+The KB_CONFIG will say what knowledge bases and how many documents it should get use as its knowledge +
+any custom prompts. An librarian agent will take this information and search though the index.md file that contains filepaths
+and summaries of the chunked documents, and return filepaths for most relevant documents to answer the users based on the summaries.
+The contents of these relevant documents are then returned and concatenated into a single string that in added to the prompt
+as context to answer the question.
+
+A similar thing can be done for images.
+"""
+
 import json
 import re
 import os
@@ -44,6 +56,7 @@ class FAQContext:
     def set_librarian_prompt(
         self, group_name, document_type, prompt_template, n_docs=5
     ):
+        """Sets librarian prompt based on what is set for the knowledge in KB_CONFIG."""
         self.custom_librarian_prompts.setdefault(group_name, {})[document_type] = (
             prompt_template
         )
@@ -73,6 +86,7 @@ class FAQContext:
     def select_context_documents(
         self, question, prior_questions, document_type, group_name
     ):
+        """Gives librarian specific prompt for documents/images and returns list of relevant documents/images to answer the user's question."""
         path_suffix = (
             "images_index.md"
             if "images" in document_type.lower()
@@ -134,6 +148,22 @@ class FAQContext:
     def get_selected_context(
         self, kb_selections, question, prior_questions, use_images
     ):
+        """Retrives context based on user question and KB_CONFIG.
+
+        Returns:
+        - context_map (dict): A dictionary mapping Documents to a list of context dictionaries,
+                                    containing 'knowledge_base' and 'context' keys.
+                                    The context for is then fed into the prompt for responding to users question.
+
+        - docs_map (dict): A dictionary mapping Documents to a list of summary dictionaries,
+                                    containing 'filename' and 'summary' keys.
+                                    The filenames and summaries will be displayed in UI for documents
+                                    used to answer the question.
+
+        - image_data (list): A list of dictionaries for images used, containing 'filename' and 'summary' keys.
+                                The images and summary (description of images) will be displayed in UI.
+                                The summaries will be fed into the response prompt as context for the question.
+        """
         context_map, docs_map, image_data = {}, {}, []
 
         for name, selected_kbs in kb_selections.items():
