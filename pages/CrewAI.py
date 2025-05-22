@@ -44,14 +44,14 @@ with st.chat_message("assistant"):
         """ This prototype explores asking a question to a team of experts to explore planning documentation for a proposed development in the village of Smallfields in Surrey. """
     )
 
-if "messages" not in st.session_state:
-    st.session_state.messages = []
+if "crew_messages" not in st.session_state:
+    st.session_state.crew_messages = []
 
 if question := st.chat_input("Type a new question..."):
     # Show user message
     with st.chat_message("user"):
         st.markdown(question)
-    st.session_state.messages.append({"role": "user", "content": question})
+    st.session_state.crew_messages.append({"role": "user", "content": question})
 
 response_length = st.sidebar.number_input(
     "Choose how many words each response should be:", value=150
