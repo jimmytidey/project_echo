@@ -1,3 +1,8 @@
+"""Get context for experts in crewai panel to answer question.
+
+For each knowledge base fed into get_knowledge, librarian agent will find the relevant documents to answer the users question
+and concatenate these chunks together to be fed into agents knowledge as a StringKnowledgeSource."""
+
 import re
 import os
 import json
@@ -21,6 +26,7 @@ class CrewContext:
         )
 
     def select_context_documents(self, question: str, document_type: str):
+        """Using crewai a librarian agent will select the relavent documents based on users question and return a list of filepaths."""
         # Read index.md
         try:
             with open(
@@ -76,6 +82,7 @@ class CrewContext:
         return documents
 
     def concat_context_docs(self, documents: list, document_type):
+        """Concatenates the relevant context documents into a single string."""
         context = ""
 
         for doc in documents:
@@ -94,6 +101,8 @@ class CrewContext:
         return context
 
     def get_knowledge(self, question: str, document_type):
+        """Retrieves relevant documents to answer users for a specific knowledge base and returns this knowledge as a single
+        StringKnowledgeSource to be used in crewai by an agent."""
         documents = self.select_context_documents(question, document_type)
         context = self.concat_context_docs(documents, document_type)
 

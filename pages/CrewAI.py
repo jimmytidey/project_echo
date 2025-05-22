@@ -1,3 +1,6 @@
+"""Frontend for crewai focus group.
+Allows users to input question and certain selections."""
+
 import streamlit as st
 import re
 import os
@@ -41,17 +44,17 @@ if "topic" not in st.session_state:
 
 with st.chat_message("assistant"):
     st.markdown(
-        """ This prototype explores using a conversation with a team of experts to explore planning documentation for a proposed development in the village of Smallfields in Surrey. """
+        """ This prototype explores asking a question to a team of experts to explore planning documentation for a proposed development in the village of Smallfields in Surrey. """
     )
 
-if "messages" not in st.session_state:
-    st.session_state.messages = []
+if "crew_messages" not in st.session_state:
+    st.session_state.crew_messages = []
 
 if question := st.chat_input("Type a new question..."):
     # Show user message
     with st.chat_message("user"):
         st.markdown(question)
-    st.session_state.messages.append({"role": "user", "content": question})
+    st.session_state.crew_messages.append({"role": "user", "content": question})
 
 response_length = st.sidebar.number_input(
     "Choose how many words each response should be:", value=150
@@ -77,7 +80,6 @@ if question and response_length:
                 used_files = []
                 for agent_name, state in enabled_responses.items():
                     if state:
-                        print(agent_name)
                         used_files.append(f"{agent_name}.md")
                         used_agents.append(agent_name)
                         used_tasks.append(f"{agent_name}_Expertise")

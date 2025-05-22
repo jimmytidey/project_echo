@@ -1,3 +1,5 @@
+"""Combines all the agents, tasks and knowledge to make up the crew."""
+
 import os
 from crewai import Agent, Crew, Process, Task, LLM
 from crewai.project import CrewBase, agent, crew, task
@@ -21,7 +23,7 @@ class CrewAi:
 
         crew_context = CrewContext()
         self.planning_ks = crew_context.get_knowledge(
-            question, document_type="planning_info"
+            question, document_type="planning_application"
         )
         self.public_ks = crew_context.get_knowledge(
             question, document_type="public_comments"

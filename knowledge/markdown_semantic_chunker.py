@@ -1,8 +1,11 @@
+"""Chunks markdown files. To allow these to be read into llm."""
+
 import os
 import json
 import shutil
 from openai import OpenAI
 from typing import List, Dict
+
 
 class MarkdownSemanticChunker:
     def __init__(self, api_key: str = None, model: str = "gpt-4-1106-preview"):
@@ -25,7 +28,7 @@ class MarkdownSemanticChunker:
             messages=[
                 {"role": "system", "content": "You are a helpful assistant."},
                 {"role": "user", "content": prompt},
-                {"role": "user", "content": "\n\nText to analyze:\n\n" + markdown_text}
+                {"role": "user", "content": "\n\nText to analyze:\n\n" + markdown_text},
             ],
             temperature=1,
             response_format={"type": "json_object"},
@@ -62,7 +65,12 @@ class MarkdownSemanticChunker:
 
         break_points = response_data.get("break_points", [])
         if not break_points:
-            return [{"chunk": markdown_text.strip(), "summary": "Entire document as a single chunk."}]
+            return [
+                {
+                    "chunk": markdown_text.strip(),
+                    "summary": "Entire document as a single chunk.",
+                }
+            ]
 
         split_strings = [bp["split_string"] for bp in break_points]
         summaries = [bp["section_summary"] for bp in break_points]
@@ -74,8 +82,10 @@ class MarkdownSemanticChunker:
             chunks = chunks[:min_len]
             summaries = summaries[:min_len]
 
-        return [{"chunk": chunk, "summary": summary} for chunk, summary in zip(chunks, summaries)]
-    
+        return [
+            {"chunk": chunk, "summary": summary}
+            for chunk, summary in zip(chunks, summaries)
+        ]
 
     def process_directory(self, input_dir: str, output_dir: str):
         """
@@ -89,7 +99,9 @@ class MarkdownSemanticChunker:
                 if file.lower().endswith(".md"):
                     input_path = os.path.join(root, file)
                     relative_path = os.path.relpath(input_path, input_dir)
-                    output_base = os.path.splitext(os.path.join(output_dir, relative_path))[0]
+                    output_base = os.path.splitext(
+                        os.path.join(output_dir, relative_path)
+                    )[0]
                     output_dirname = os.path.dirname(output_base)
                     os.makedirs(output_dirname, exist_ok=True)
 
@@ -121,13 +133,19 @@ class MarkdownSemanticChunker:
                             for idx, result in enumerate(results):
                                 chunk_filename = f"chunk_{idx + 1}.md"
                                 chunk_path = os.path.join(chunk_folder, chunk_filename)
-                                with open(chunk_path, "w", encoding="utf-8") as out_file:
-                                    out_file.write(f"# Summary\n{result['summary']}\n\n")
-                                    out_file.write(result['chunk'])
+                                with open(
+                                    chunk_path, "w", encoding="utf-8"
+                                ) as out_file:
+                                    out_file.write(
+                                        f"# Summary\n{result['summary']}\n\n"
+                                    )
+                                    out_file.write(result["chunk"])
                         else:
                             # Save the single chunk directly
                             with open(output_path, "w", encoding="utf-8") as out_file:
-                                out_file.write(f"# Summary\n{results[0]['summary']}\n\n")
-                                out_file.write(results[0]['chunk'])
+                                out_file.write(
+                                    f"# Summary\n{results[0]['summary']}\n\n"
+                                )
+                                out_file.write(results[0]["chunk"])
                     except Exception as e:
                         print(f"Error processing {input_path}: {e}")
