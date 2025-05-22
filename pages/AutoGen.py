@@ -1,3 +1,6 @@
+"""Frontend for autogen focus group.
+Allows users to input question and certain selections."""
+
 import streamlit as st
 from src.autogen.group_chat_manager import create_group_chat
 

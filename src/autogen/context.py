@@ -1,9 +1,22 @@
+"""
+Get knowledge for each persona agent based off what AGENT_KB_CONFIG in autogen/config.py.
+
+For each agent the AGENT_KB_CONFIG will say what knowledge base and how many documents they should get as their knowledge +
+any custom prompts. An librarian agent will take this information and search though the index.md file that contains filepaths
+and summaries of the chunked documents, and return filepaths for most relevant documents to answer the users based on the summaries.
+The contents of these relevant documents are then returned and concatenated into a single string that in added to that agents prompt
+as context to answer the question.
+
+A similar thing can be done for images but this gives them as context to all the persona agents.
+"""
+
 import json
 import re
 import streamlit as st
 from .config import llm_config, AGENT_KB_CONFIG
 from autogen import AssistantAgent
 
+# Librarian is defined here, to avoid circular imports with agents.py
 librarian_agent = AssistantAgent(
     name="Librarian",
     system_message="You are an assistant that selects relevant documents based on a user's question and provided content.",
@@ -43,7 +56,7 @@ class Context:
     def set_librarian_prompt(
         self, agent_name, document_type, prompt_template, n_docs=5
     ):
-        """Sets librarian prompt based on agent name and what is set for their knowledge in agent config."""
+        """Sets librarian prompt based on agent name and what is set for their knowledge in AGENT_KB_CONFIG."""
         self.custom_librarian_prompts.setdefault(agent_name, {})[document_type] = (
             prompt_template
         )
@@ -120,7 +133,7 @@ class Context:
             st.text(response)
 
     def concat_context_docs(self, documents, document_type):
-        """Concatenates the context documents into a single string."""
+        """Concatenates the relevant context documents into a single string."""
         context = ""
         for doc in documents:
             try:
@@ -138,16 +151,24 @@ class Context:
         return context
 
     def get_selected_context(self, agent_kb_selections, question, use_images):
-        """Retrives context for each agent based on user question and agent config.
+        """Retrives context for each agent based on user question and AGENT_KB_CONFIG.
 
         Returns:
-        - agent_context_map (dict): A dictionary mapping agents to list of context dictionaries,
+        - agent_context_map (dict): A dictionary mapping agents to a list of context dictionaries,
                                     containing 'knowledge_base' and 'context' keys.
-        - agent_docs_map (dict): A dictionary mapping agents to list of summary dictionaries,
+                                    The context for each agent is then fed into their prompt.
+
+        - agent_docs_map (dict): A dictionary mapping agents to a list of summary dictionaries,
                                     containing 'filename' and 'summary' keys.
+                                    The filenames and summaries will be displayed in UI for documents
+                                    used by that agent.
+
         - image_data (list): A list of dictionaries for images used by all the agents,
                                 containing 'filename' and 'summary' keys.
-        """
+                                The images and summary (description of images) will be displayed in UI.
+                                The summaries will be fed into the agents prompt as context for the question.
+                                This is not agent specific."""
+
         agent_context_map, agent_docs_map, image_data = {}, {}, []
 
         for agent_name, selected_kbs in agent_kb_selections.items():

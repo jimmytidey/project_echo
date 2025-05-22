@@ -1,3 +1,11 @@
+"""Configure settings for the focus group - agent specific prompts and agents knowledge.
+
+llm_config: Set llm model from reading variables from .env file
+agent_intros: This is prompt given to a persona agent, that is specific to their character.
+AGENT_KB_CONFIG: Configure the knowledge for each agent - which knowledge bases they should use, how many docs from each knowledge base
+                    and any custom prompts the libririan should use specific to that agent and knowledge base.
+"""
+
 import os
 
 from dotenv import load_dotenv

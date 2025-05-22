@@ -1,4 +1,8 @@
-# Configure what KB is used, any custom prompts and how many documents should be selected from that KB
+"""Configures the knowledge to be used by assistant in FAQ to answer the users question.
+
+Can configure what knowledge bases are used, how many documents and any custom prompts for that knowledge base.
+The same can be done for images."""
+
 KB_CONFIG = {
     "Documents": {
         "planning_application": {

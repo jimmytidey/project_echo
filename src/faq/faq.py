@@ -1,3 +1,7 @@
+"""Defines all the logic to answer users question in the FAQ.
+
+This involves getting the context/knowledge from faq_context, building the prompt and then asking the llm this question."""
+
 import os
 import streamlit as st
 from typing import List, Dict
@@ -19,20 +23,23 @@ chat_history: List[Dict[str, str]] = []
 
 
 def retrieve_context(user_query: str, use_images) -> tuple[str, List[Dict[str, str]]]:
+    """Get the context to answer the question from faq_context.
+
+    Store document summaries and image descriptions in session state to display in UI."""
     faq_context = FAQContext()
 
     kb_selections = faq_context.kb_selections
 
     prior_questions = [msg["content"] for msg in chat_history if msg["role"] == "user"]
 
-    agent_context_map, docs_map, image_data = faq_context.get_selected_context(
+    context_map, docs_map, image_data = faq_context.get_selected_context(
         kb_selections, user_query, prior_questions, use_images
     )
 
     st.session_state["faq_image_data"] = image_data
     st.session_state["faq_agent_docs"] = docs_map["Documents"]
 
-    chunks = agent_context_map["Documents"]
+    chunks = context_map["Documents"]
 
     return chunks, image_data
 
@@ -40,6 +47,9 @@ def retrieve_context(user_query: str, use_images) -> tuple[str, List[Dict[str, s
 def build_messages(
     user_input: str, context: str, images_data: List[Dict[str, str]], use_images: bool
 ) -> List[Dict[str, str]]:
+    """Build prompt for llm. Ask llm to answer question using context gathered in faq_context.
+
+    If include images is selected then also use image descriptions to answer the question."""
     messages = [
         {
             "role": "system",
@@ -62,6 +72,7 @@ def build_messages(
 
 
 def get_answer(user_input: str, use_images: bool) -> str:
+    """Give prompt to llm and add user input and llm response to chat history to be displayed in UI."""
     context, images_data = retrieve_context(user_input, use_images)
 
     messages = build_messages(user_input, context, images_data, use_images)
@@ -81,4 +92,5 @@ def get_answer(user_input: str, use_images: bool) -> str:
 
 
 def reset_history():
+    """Function to clear chat history. To be used when user wants to start a new conversation."""
     chat_history.clear()
