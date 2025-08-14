@@ -1,8 +1,16 @@
-__import__("pysqlite3")
 import sys
+import platform
 
-sys.modules["sqlite3"] = sys.modules.pop("pysqlite3")
+# Convert the detected OS to lowercase for a case-insensitive check
+detected_os = platform.system().lower()
 
+# If on Mac, create an alias for pysqlite3 to use the built-in sqlite3
+if detected_os == "darwin":
+  sys.modules["pysqlite3"] = __import__("sqlite3")
+# Otherwise, on Linux/Windows, ensure sqlite3 uses the newer pysqlite3
+else:
+  __import__("pysqlite3")
+  sys.modules["sqlite3"] = sys.modules.pop("pysqlite3")
 
 import streamlit as st
 
