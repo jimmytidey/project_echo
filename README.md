@@ -13,14 +13,26 @@ Project Echo is made up of 3 demos:
 
 Follow these steps to set up and run the project locally.
 
-### 1. Clone the Repository
+### 1. Create an SSH Key Pairing (Your Machine + Github Pairing)
+
+If you want to use the TPX Impact organisation repos on Github you need to use the SSH protocol to authenticate and connect to the TPX Github repos.
+
+Github has easy to follow documentation with step-by-step instructions. Follow the steps [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh) to create an SSH key on your TPX machine and add the public key to your Github SSH keys.
+
+### 2. Clone the Repository
+
+After you've generated your SSH key and added your public key to your Github keys, you can clone the repo by running the below command. It is recommended that you run the command within a local repo (folder) that you created for this project.
 
 ```bash
 git clone git@github.com:tpximpact/project-echo-ui.git
-cd project-echo-ui
 ```
 
-### 2. Create a Virtual Environment
+After cloning, the new 'project-echo' folder will be created within your path and you can navigate to it by running the change directory command in your terminal.
+
+```bash
+cd project-echo-ui
+```
+### 3. Create a Virtual Environment
 
 It’s strongly recommended to use a virtual environment.
 
@@ -36,7 +48,7 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-### 3. Install Dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -44,7 +56,9 @@ pip install -r requirements.txt
 
 google-generativeai and vertexai libraries are only needed if Gemini model is used either for the agents or chunking. The version that is deployed to the Azure Web App only uses Azure OpenAI LLM-s. Therefore, those two packages are not installed to shorten the deployment process.
 
-### 4. Run the Streamlit App
+The sqlite3-binary does not provide a wheel file for Macbooks with ARM64 chips. The good thing is that Macs come with a modern version of Sqlite built into Python so we don't need to install it.
+
+### 5. Run the Streamlit App
 
 Use the following command to launch the app in your browser.
 
@@ -75,6 +89,13 @@ AZURE_MODEL_NAME=your-azure-model-name
 ```
 
 You can use the file `.env.example`.
+
+For development of the POC we are using the [tpx-playground-echo](https://portal.azure.com/#@tpximpact.com/resource/subscriptions/f6778ba3-3d90-4828-ade5-974b3a1da918/resourceGroups/RG-IAC-TPX-AI-PLAYGROUND-ECHO-DEV/providers/Microsoft.CognitiveServices/accounts/tpx-playground-echo/overview) resource group:
+
+- You can find the api key and base within the Resource Management menu.
+- You can open the resource group's Azure AI Foundry page and navigate to deployments to find the name and the model version of the deployed models.
+
+If you don't have access to TPX Azure and the resource group you'll have to request it. A key contact for this, at the time of writing this document, is Duncan Heron.
 
 Additional environment variables for OpenAI LLM and Gemini LLM:
 
