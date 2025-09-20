@@ -1,109 +1,86 @@
-"""Get context for experts in crewai panel to answer question.
+"""
+Minimal Chainlit + CrewAI librarian
+- Asks the user for a document type and a topic/question
+- Reads knowledge/{document_type}_semantic_chunks/index.md
+- Uses a CrewAI Agent to pick up to 5 relevant file paths
 
-For each knowledge base fed into get_knowledge, librarian agent will find the relevant documents to answer the users question
-and concatenate these chunks together to be fed into agents knowledge as a StringKnowledgeSource."""
+Run:
+  pip install chainlit crewai python-dotenv
+  export OPENAI_API_KEY=...
+  chainlit run app.py
+"""
 
-import re
-import os
-import json
-import streamlit as st
-from dotenv import load_dotenv
-from crewai import Agent, Crew, Task, LLM
-from crewai.knowledge.source.string_knowledge_source import StringKnowledgeSource
+from pathlib import Path
+import re, json
+import chainlit as cl
+from crewai import Agent, Task, Crew, Process, LLM
 
 
-class CrewContext:
-    # Add explicit LLM configuration
-    def __init__(self):
-        load_dotenv()
+def parse_index(document_type: str):
+    p = Path(f"knowledge/{document_type}_semantic_chunks/index.md")
+    text = p.read_text(encoding="utf-8")
+    pattern = r"^## \[.*?\]\((.*?)\)\s*\n\n(.*?)(?=^## \[|\Z)"
+    matches = re.findall(pattern, text, re.DOTALL | re.MULTILINE)
+    entries = []
+    for path, raw in matches:
+        summary = re.sub(r"^Tags:.*", "", raw, flags=re.IGNORECASE | re.MULTILINE).strip()
+        entries.append({"path": path.strip(), "summary": summary})
+    return entries
 
-        self.llm = LLM(
-            model="azure/" + os.getenv("AZURE_MODEL_NAME"),
-            api_key=os.getenv("AZURE_API_KEY"),
-            base_url=os.getenv("AZURE_API_BASE"),
-            api_version=os.getenv("AZURE_API_VERSION"),
-            temperature=0.1,
-        )
 
-    def select_context_documents(self, question: str, document_type: str):
-        """Using crewai a librarian agent will select the relavent documents based on users question and return a list of filepaths."""
-        # Read index.md
-        try:
-            with open(
-                f"knowledge/{document_type}_semantic_chunks/index.md",
-                "r",
-                encoding="utf-8",
-            ) as file:
-                index_content = file.read()
+@cl.on_chat_start
+async def start():
+    doc_type = await cl.AskUserMessage("Document type (e.g., architecture)?", timeout=600).send()
+    if not doc_type:
+        await cl.Message("No document type provided.").send()
+        return
 
-                pattern = r"^## \[.*?\]\((.*?)\)\n\n(.*?)(?=^## \[|\Z)"
-                matches = re.findall(pattern, index_content, re.DOTALL | re.MULTILINE)
+    question = await cl.AskUserMessage("What topic or question?", timeout=600).send()
+    if not question:
+        await cl.Message("No topic provided.").send()
+        return
 
-                entries = []
-                for path, raw_summary in matches:
-                    summary = re.sub(
-                        r"^Tags:.*", "", raw_summary, flags=re.IGNORECASE | re.MULTILINE
-                    ).strip()
-                    entries.append({"path": path.strip(), "summary": summary})
+    try:
+        entries = parse_index(doc_type)
+    except Exception as e:
+        await cl.Message(f"Couldn't read index.md for '{doc_type}': {e}").send()
+        return
 
-        except FileNotFoundError:
-            st.error("The file 'index.md' was not found.")
-            return
+    llm = LLM(model="gpt-4o-mini")
+    librarian = Agent(
+        role="Librarian",
+        goal="Select relevant documents.",
+        backstory="Expert at matching questions to document summaries.",
+        llm=llm,
+        allow_delegation=False,
+    )
 
-        librarian = Agent(
-            role="Librarian",
-            goal="Select relevant documents based on a user's question.",
-            backstory="You are an expert at selecting relevant documents based on a user's question and provided content.",
-            llm=self.llm,
-        )
+    desc = (
+        f"User Question: {question}\n\n"
+        f"Documents (path + summary):\n{json.dumps(entries, ensure_ascii=False)}\n\n"
+        "Return up to 5 relevant file paths from the list, as a JSON array of strings only."
+    )
 
-        context_task = Task(
-            description=f"""
-                User Question: {question}
+    task = Task(
+        description=desc,
+        expected_output="JSON array of up to 5 file path strings.",
+        agent=librarian,
+    )
 
-                    Below is a list of documents and their summaries:
-                    {json.dumps(entries, indent=2)}
+    crew = Crew(agents=[librarian], tasks=[task], process=Process.sequential)
+    result = await cl.make_async(crew.kickoff)()
 
-                    Based on the summaries, return a list (up to 5) of the most relevant document file paths to the question. Only choose from the paths in the list above.
-            """,
-            expected_output="""
-                A list (up to 5) of the most relevant document file paths to the question. Format your response as a machine readble JSON array without any other text.
-            """,
-            agent=librarian,
-        )
+    try:
+        paths = json.loads(result)
+    except Exception:
+        m = re.search(r"\[(?:\s*\".*?\"\s*,?)+\]", result or "", re.DOTALL)
+        paths = json.loads(m.group(0)) if m else []
 
-        crew = Crew(agents=[librarian], tasks=[context_task], verbose=True)
+    if not isinstance(paths, list):
+        paths = []
 
-        crew.kickoff()
-
-        output = context_task.output.raw
-        documents = json.loads(output)
-
-        return documents
-
-    def concat_context_docs(self, documents: list, document_type):
-        """Concatenates the relevant context documents into a single string."""
-        context = ""
-
-        for doc in documents:
-            try:
-                with open(
-                    f"knowledge/{document_type}_semantic_chunks/{doc}",
-                    "r",
-                    encoding="utf-8",
-                ) as file:
-                    doc_content = file.read()
-                    context += doc_content + "\n\n \n\n"
-            except FileNotFoundError:
-                st.error(f"The file '{doc}' was not found.")
-                continue
-
-        return context
-
-    def get_knowledge(self, question: str, document_type):
-        """Retrieves relevant documents to answer users for a specific knowledge base and returns this knowledge as a single
-        StringKnowledgeSource to be used in crewai by an agent."""
-        documents = self.select_context_documents(question, document_type)
-        context = self.concat_context_docs(documents, document_type)
-
-        return StringKnowledgeSource(content=context)
+    paths = paths[:5]
+    if paths:
+        await cl.Message("Selected files:\n" + "\n".join(f"- {p}" for p in paths)).send()
+    else:
+        await cl.Message("No matching files returned.").send()
